@@ -55,7 +55,7 @@ export const ru: Dict = {
         solution:
           "Система сама опрашивает источники, отсеивает вакансии, рекламу и спам, оценивает заявку с помощью ИИ с жёстким лимитом расходов и присылает свежие заказы в Telegram с кнопками. Отмеченные заявки попадают в CRM на Google Таблицах.",
         stack: ["Node.js", "SQLite", "Telegram Bot API", "Google Sheets API", "DeepSeek"],
-        images: ["/cases/lead-radar/panel.png"],
+        images: ["/cases/lead-radar/telegram.png"],
       },
       {
         id: "mp-pulse",
