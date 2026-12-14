@@ -1,17 +1,25 @@
 import type { Dict, Lang } from "@/content/types";
 import { Card, Section } from "./ui";
+import { DemoLeadForm } from "./DemoLeadForm";
 
 export function Demos({ d }: { d: Dict; lang: Lang }) {
-  const blocks = [d.demos.lead, d.demos.assistant, d.demos.booking];
+  const { lead, assistant, booking } = d.demos;
   return (
     <Section id="demos" title={d.demos.title} subtitle={d.demos.subtitle}>
       <div className="grid gap-6 lg:grid-cols-3">
-        {blocks.map((b) => (
-          <Card key={b.title}>
-            <h3 className="text-lg font-semibold">{b.title}</h3>
-            <p className="mt-2 text-sm text-zinc-400">{b.text}</p>
-          </Card>
-        ))}
+        <Card data-demo="lead" className="relative">
+          <h3 className="text-lg font-semibold">{lead.title}</h3>
+          <p className="mb-5 mt-2 text-sm text-zinc-400">{lead.text}</p>
+          <DemoLeadForm t={lead} demoMode={d.demos.demoMode} />
+        </Card>
+        <Card data-demo="assistant">
+          <h3 className="text-lg font-semibold">{assistant.title}</h3>
+          <p className="mt-2 text-sm text-zinc-400">{assistant.text}</p>
+        </Card>
+        <Card data-demo="booking">
+          <h3 className="text-lg font-semibold">{booking.title}</h3>
+          <p className="mt-2 text-sm text-zinc-400">{booking.text}</p>
+        </Card>
       </div>
     </Section>
   );
