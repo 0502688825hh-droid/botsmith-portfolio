@@ -2,6 +2,7 @@ import type { Dict, Lang } from "@/content/types";
 import { Card, Section } from "./ui";
 import { DemoLeadForm } from "./DemoLeadForm";
 import { DemoAssistant } from "./DemoAssistant";
+import { DemoBooking } from "./DemoBooking";
 
 export function Demos({ d, lang }: { d: Dict; lang: Lang }) {
   const { lead, assistant, booking } = d.demos;
@@ -20,7 +21,8 @@ export function Demos({ d, lang }: { d: Dict; lang: Lang }) {
         </Card>
         <Card data-demo="booking">
           <h3 className="text-lg font-semibold">{booking.title}</h3>
-          <p className="mt-2 text-sm text-zinc-400">{booking.text}</p>
+          <p className="mb-5 mt-2 text-sm text-zinc-400">{booking.text}</p>
+          <DemoBooking t={booking} demoMode={d.demos.demoMode} />
         </Card>
       </div>
     </Section>

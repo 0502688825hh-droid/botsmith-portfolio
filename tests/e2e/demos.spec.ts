@@ -19,3 +19,20 @@ test("assistant answers a suggested question from the demo FAQ", async ({ page }
   await card.getByRole("button", { name: "Сколько стоит чистка?" }).click();
   await expect(card.locator('[data-from="bot"]')).toContainText("$60");
 });
+
+test("booking demo: service → slot → name → confirmation with chosen data", async ({ page }) => {
+  await page.goto("/en#demos");
+  const card = page.locator('[data-demo="booking"]');
+  const b = en.demos.booking;
+  await card.locator("label", { hasText: b.services[1] }).click();
+  await card.locator("label", { hasText: b.slots[2] }).click();
+  await expect(card.getByRole("radio", { name: b.services[1] })).toBeChecked();
+  await expect(card.getByRole("radio", { name: b.slots[2] })).toBeChecked();
+  await card.getByLabel(b.name).fill("Maria");
+  await card.getByRole("button", { name: b.confirm }).click();
+  const done = card.getByTestId("booking-done");
+  await expect(done).toContainText(b.done);
+  await expect(done).toContainText(b.services[1]);
+  await expect(done).toContainText(b.slots[2]);
+  await expect(done).toContainText("Maria");
+});
