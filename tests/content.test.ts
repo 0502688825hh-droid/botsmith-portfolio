@@ -1,0 +1,47 @@
+import { describe, expect, it } from "vitest";
+import { ru } from "@/content/ru";
+import { en } from "@/content/en";
+import { getDict } from "@/content";
+
+function deepKeys(value: unknown, prefix = ""): string[] {
+  if (Array.isArray(value)) {
+    return value.flatMap((item, i) => deepKeys(item, `${prefix}[${i}]`));
+  }
+  if (value && typeof value === "object") {
+    return Object.entries(value).flatMap(([k, v]) => [
+      `${prefix}.${k}`,
+      ...deepKeys(v, `${prefix}.${k}`),
+    ]);
+  }
+  return [];
+}
+
+function strings(value: unknown): string[] {
+  if (typeof value === "string") return [value];
+  if (Array.isArray(value)) return value.flatMap(strings);
+  if (value && typeof value === "object") return Object.values(value).flatMap(strings);
+  return [];
+}
+
+describe("content", () => {
+  it("content keys match", () => {
+    expect(deepKeys(ru)).toEqual(deepKeys(en));
+  });
+
+  it("no empty strings", () => {
+    for (const s of [...strings(ru), ...strings(en)]) {
+      expect(s.trim().length).toBeGreaterThan(0);
+    }
+  });
+
+  it("getDict returns the right language", () => {
+    expect(getDict("ru")).toBe(ru);
+    expect(getDict("en")).toBe(en);
+  });
+
+  it("case ids and published flags are identical across languages", () => {
+    expect(ru.cases.items.map((c) => [c.id, c.published])).toEqual(
+      en.cases.items.map((c) => [c.id, c.published]),
+    );
+  });
+});

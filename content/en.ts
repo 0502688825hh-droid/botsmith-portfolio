@@ -1,0 +1,129 @@
+import type { Dict } from "./types";
+
+export const en: Dict = {
+  meta: {
+    title: "Botsmith — bots, AI assistants and automation",
+    description:
+      "We build Telegram bots, AI assistants and business automation in 3–7 days. A free working demo on your data comes first.",
+  },
+  nav: { cases: "Work", demos: "Demos", services: "Services", process: "Process", contact: "Contact" },
+  hero: {
+    badge: "Bots · AI · Automation",
+    title: "Bots, AI assistants and automation in 3–7 days",
+    subtitle:
+      "First we show you a working demo built on your data — for free. Like it? We build the full version. Everything by chat, no long calls.",
+    ctaPrimary: "Try the demos",
+    ctaSecondary: "Message on Telegram",
+  },
+  cases: {
+    title: "Our work",
+    subtitle: "Real, working projects only. No made-up numbers.",
+    labels: { problem: "Problem", solution: "What we built", stack: "Stack" },
+    items: [
+      {
+        id: "lead-radar",
+        published: true,
+        title: "Lead Radar — project leads delivered to Telegram",
+        problem:
+          "Development requests are scattered across dozens of Telegram channels, forums and sites. By the time you find one manually, others have already replied.",
+        solution:
+          "The system polls the sources, filters out job vacancies, self-promotion and spam, scores each request with AI under a strict spending cap and sends fresh leads to Telegram with action buttons. Marked leads sync to a Google Sheets CRM.",
+        stack: ["Node.js", "SQLite", "Telegram Bot API", "Google Sheets API", "DeepSeek"],
+        images: [],
+      },
+      {
+        id: "mp-pulse",
+        published: true,
+        title: "Store pulse for Wildberries and Ozon sellers",
+        problem:
+          "A seller runs several marketplace accounts. Ads, prices, stock and unit costs live in different places, and things slip through.",
+        solution:
+          "The bot pulls data from the accounts via official APIs, watches ads, prices and unit costs, and sends a Telegram summary with concrete next actions. Runs on a server, controlled from Telegram.",
+        stack: ["Wildberries API", "Ozon Seller API", "Telegram Bot API", "Server"],
+        images: [],
+      },
+      {
+        id: "leadfactory",
+        published: true,
+        title: "LeadFactory — a dashboard of freelance and tender projects",
+        problem:
+          "Projects from freelance boards and tenders come in different formats: missing budgets, closed listings, account-only access.",
+        solution:
+          "The dashboard collects projects from open sources, checks each public page, keeps budgets in the platform's currency, flags risks and drafts a proposal. A human sends it.",
+        stack: ["Python", "Playwright", "SQLite", "Web dashboard"],
+        images: [],
+      },
+      {
+        id: "client-bot",
+        published: false,
+        title: "Client bot",
+        problem: "Will be added with the client's permission.",
+        solution: "Will be added with the client's permission.",
+        stack: ["Telegram Bot API"],
+        images: [],
+      },
+    ],
+  },
+  demos: {
+    title: "Try it yourself",
+    subtitle: "Three live demos. A solution for your business works the same way.",
+    demoMode: "Demo mode: no notification was sent; this shows what would happen.",
+    lead: {
+      title: "Website form → spreadsheet → Telegram",
+      text: "A customer submits a request — it's checked, saved and instantly delivered to the owner in Telegram.",
+      name: "Name",
+      contact: "Telegram or email",
+      task: "What do you need?",
+      submit: "Send request",
+      sending: "Sending…",
+      tooMany: "Too many requests in a row. Please try again in an hour.",
+      error: "Couldn't send. Check the fields and try again.",
+      steps: ["Request received", "Checked for spam", "Saved to the spreadsheet", "Notification sent to Telegram"],
+    },
+    assistant: {
+      title: "AI assistant for your website",
+      text: "Answers customers 24/7 from your business materials and invites them to leave a request.",
+      businessNote: "Demo business: “Smile Demo” dental clinic (fictional).",
+      placeholder: "Ask, e.g.: how much is a cleaning?",
+      send: "Ask",
+      suggestions: ["How much is a cleaning?", "What are your hours?", "Where are you located?"],
+    },
+    booking: {
+      title: "Appointment booking",
+      text: "Customers pick a service and a time themselves; the owner gets the booking in Telegram.",
+      service: "Service",
+      slot: "Time",
+      name: "Your name",
+      confirm: "Book",
+      done: "You're booked",
+      again: "Book again",
+      services: ["Haircut", "Manicure", "Consultation"],
+      slots: ["Tomorrow 10:00", "Tomorrow 14:00", "Day after tomorrow 12:00"],
+    },
+  },
+  services: {
+    title: "Services and pricing",
+    items: [
+      { title: "Telegram bot or AI assistant", price: "from $300", text: "Customer replies, bookings, orders, handing leads to your team." },
+      { title: "Automation", price: "from $200", text: "Requests, spreadsheets, CRM, notifications, reports — no manual work." },
+      { title: "Mini app or dashboard", price: "from $500", text: "Calculators, client portals, dashboards on top of Google Sheets." },
+      { title: "Startup MVP", price: "from $2000", text: "A landing page and web app to test your idea with real users." },
+    ],
+  },
+  process: {
+    title: "How we work",
+    steps: [
+      { title: "Free demo", text: "Describe the task — in 1–2 days we show a working demo on your data." },
+      { title: "50% upfront", text: "Like the demo? We fix the scope, timeline and price." },
+      { title: "Delivery", text: "We build the full version, you review it and pay the rest." },
+      { title: "Support", text: "We help with tweaks and the launch." },
+    ],
+  },
+  contact: {
+    title: "Let's discuss your task",
+    text: "Message us on Telegram or by email: what you need and for what business. We'll reply with a plan and a timeline.",
+    telegram: "Message on Telegram",
+    email: "Send an email",
+  },
+  footer: { note: "Botsmith — bots and automation development." },
+};
