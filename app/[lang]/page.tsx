@@ -2,6 +2,7 @@ import { notFound } from "next/navigation";
 import { getDict, isLang } from "@/content";
 import { Header } from "@/components/Header";
 import { Hero } from "@/components/Hero";
+import { Solutions } from "@/components/Solutions";
 import { Cases } from "@/components/Cases";
 import { Marquee } from "@/components/Marquee";
 import { Capabilities } from "@/components/Capabilities";
@@ -23,6 +24,7 @@ export default async function Page({ params }: PageProps<"/[lang]">) {
         <Marquee items={d.marquee} />
         <Capabilities d={d} />
         <Cases d={d} />
+        <Solutions d={d} />
         <Demos d={d} lang={lang} />
         <Services d={d} />
         <Process d={d} />

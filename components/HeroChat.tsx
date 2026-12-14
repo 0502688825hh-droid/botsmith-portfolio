@@ -1,13 +1,20 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import type { Dict } from "@/content/types";
 
 type Chat = Dict["hero"]["chat"];
 
 // Plays the scripted conversation once per loop: client message, bot "typing", bot reply, lead card...
 export function HeroChat({ chat }: { chat: Chat }) {
-  const total = chat.messages.length;
+  return <TelegramChat chat={chat} messages={chat.messages} />;
+}
+
+export function TelegramChat({ chat, messages, compact = false }: {
+  chat: Chat; messages: Chat["messages"]; compact?: boolean;
+}) {
+  const root = useRef<HTMLDivElement>(null);
+  const total = messages.length;
   const [shown, setShown] = useState(total);
   const [typing, setTyping] = useState(false);
 
@@ -17,28 +24,36 @@ export function HeroChat({ chat }: { chat: Chat }) {
     const wait = (ms: number) => new Promise((r) => setTimeout(r, ms));
     async function play() {
       while (!cancelled) {
-        setShown(0);
+        setShown(compact ? 1 : 0);
         await wait(700);
-        for (let i = 0; i < total && !cancelled; i++) {
-          if (chat.messages[i].from !== "client") {
+        for (let i = compact ? 1 : 0; i < total && !cancelled; i++) {
+          if (messages[i].from !== "client") {
             setTyping(true);
-            await wait(1100);
+            await wait(compact ? 400 : 1100);
             setTyping(false);
           }
           setShown(i + 1);
-          await wait(1300);
+          await wait(compact ? 500 : 1300);
         }
+        if (compact) return;
         await wait(5000);
       }
     }
-    void play();
+    const observer = new IntersectionObserver(([entry]) => {
+      if (entry.isIntersecting) {
+        observer.disconnect();
+        void play();
+      }
+    });
+    if (root.current) observer.observe(root.current);
     return () => {
+      observer.disconnect();
       cancelled = true;
     };
-  }, [chat.messages, total]);
+  }, [messages, compact, total]);
 
   return (
-    <div className="glow-border relative w-full max-w-[400px] rounded-[28px] p-1 shadow-[0_40px_120px_-30px_rgb(109_75_255/0.7)]">
+    <div ref={root} className={compact ? "mt-4 rounded-2xl border border-line" : "glow-border relative w-full max-w-[400px] rounded-[28px] p-1 shadow-[0_40px_120px_-30px_rgb(109_75_255/0.7)]"}>
       <div className="overflow-hidden rounded-[24px] bg-[#0a0f2a]">
         <div className="flex items-center gap-3 border-b border-line/70 px-5 py-4">
           <div className="grid h-10 w-10 place-items-center rounded-full bg-gradient-to-br from-forge to-spark font-display text-sm font-bold text-white">
@@ -49,11 +64,13 @@ export function HeroChat({ chat }: { chat: Chat }) {
             <p className="text-xs text-spark">{typing ? chat.typing : chat.status}</p>
           </div>
         </div>
-        <div className="flex h-[360px] flex-col justify-end gap-3 px-4 py-5 text-sm sm:h-[400px]" aria-live="off">
-          {chat.messages.slice(0, shown).map((m, i) => {
+        <div className={compact ? "flex flex-col gap-2 p-3 text-sm" : "flex h-[360px] flex-col justify-end gap-3 px-4 py-5 text-sm sm:h-[400px]"} aria-live="off">
+          {messages.map((m, i) => {
+            if (!compact && i >= shown) return null;
+            const animation = i >= shown ? "invisible" : "pop-in";
             if (m.from === "client") {
               return (
-                <p key={i} className="pop-in ml-10 self-end whitespace-pre-line rounded-2xl rounded-br-md bg-forge px-4 py-2.5 text-white">
+                <p key={i} className={`${animation} ml-10 self-end whitespace-pre-line rounded-2xl rounded-br-md bg-forge px-4 py-2.5 text-white`}>
                   {m.text}
                 </p>
               );
@@ -73,12 +90,12 @@ export function HeroChat({ chat }: { chat: Chat }) {
               );
             }
             return (
-              <p key={i} className="pop-in mr-10 self-start whitespace-pre-line rounded-2xl rounded-bl-md bg-white/[0.07] px-4 py-2.5 text-zinc-200">
+              <p key={i} className={`${animation} mr-10 self-start whitespace-pre-line rounded-2xl rounded-bl-md bg-white/[0.07] px-4 py-2.5 text-zinc-200`}>
                 {m.text}
               </p>
             );
           })}
-          {typing ? (
+          {typing && !compact ? (
             <p className="flex gap-1 self-start rounded-2xl bg-white/[0.07] px-4 py-3" aria-hidden="true">
               <span className="typing-dot h-1.5 w-1.5 rounded-full bg-zinc-300" />
               <span className="typing-dot h-1.5 w-1.5 rounded-full bg-zinc-300" />

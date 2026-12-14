@@ -48,7 +48,7 @@ export const en: Dict = {
     items: [
       {
         id: "lead-radar",
-        result: "40+ relevant orders every day, with no manual searching.",
+        result: "Over 70 relevant orders every day, with no manual searching.",
         published: true,
         title: "Lead Radar — project leads delivered to Telegram",
         problem:
@@ -92,6 +92,141 @@ export const en: Dict = {
         images: [],
       },
     ],
+  },
+  solutions: {
+    title: "Ready-made solutions by industry",
+    example: "Example solution",
+    task: "What it automates",
+    quote: "Timeline and starting price",
+    days: "days",
+    filters: [
+      "All",
+      "Bots",
+      "AI",
+      "Websites",
+      "Automation"
+    ],
+    items: [
+      {
+        title: "Beauty salon",
+        task: "Bookings and reminders",
+        tags: [1],
+        service: 0,
+        messages: [
+          { from: "client", text: "Any openings for a haircut?" },
+          { from: "bot", text: "Tomorrow afternoon. Book it?" },
+          { from: "client", text: "Yes, remind me in the morning." },
+          { from: "bot", text: "Booked! I’ll send a reminder." }
+        ]
+      },
+      {
+        title: "Dental clinic",
+        task: "AI replies using the clinic’s price list",
+        tags: [2],
+        service: 0,
+        messages: [
+          { from: "client", text: "How much is a cleaning?" },
+          { from: "bot", text: "Which type do you need?" },
+          { from: "client", text: "Ultrasonic." },
+          { from: "bot", text: "Here’s the price and what’s included." }
+        ]
+      },
+      {
+        title: "Auto repair",
+        task: "Appointments and repair updates",
+        tags: [1, 4],
+        service: 0,
+        messages: [
+          { from: "client", text: "Can I book an inspection?" },
+          { from: "bot", text: "Booked! I’ll keep you posted." },
+          { from: "client", text: "How’s the car?" },
+          { from: "bot", text: "Inspection done. Here’s the quote." }
+        ]
+      },
+      {
+        title: "WB / Ozon seller",
+        task: "Sales and inventory reports",
+        tags: [4],
+        service: 1,
+        messages: [
+          { from: "client", text: "What should I reorder?" },
+          { from: "bot", text: "Blankets are running low on Ozon." },
+          { from: "client", text: "Show stock by warehouse." },
+          { from: "bot", text: "Here’s the report for both stores." }
+        ]
+      },
+      {
+        title: "Real estate",
+        task: "Website matches and CRM leads",
+        tags: [3, 4],
+        service: 2,
+        messages: [
+          { from: "client", text: "I’d like a flat near the park." },
+          { from: "bot", text: "Here are listings from our site." },
+          { from: "client", text: "Can I see the studio?" },
+          { from: "bot", text: "Request logged. An agent will call." }
+        ]
+      },
+      {
+        title: "Online school",
+        task: "AI tutoring and assignment review",
+        tags: [1, 2],
+        service: 0,
+        messages: [
+          { from: "client", text: "How do I submit my work?" },
+          { from: "bot", text: "Send a link to your project." },
+          { from: "client", text: "Here it is." },
+          { from: "bot", text: "Got it! Add a conclusion to finish." }
+        ]
+      },
+      {
+        title: "Restaurant and delivery",
+        task: "Website menu orders in Telegram",
+        tags: [1, 3],
+        service: 0,
+        messages: [
+          { from: "client", text: "I chose pasta on the site." },
+          { from: "bot", text: "Got your cart. Delivery or pickup?" },
+          { from: "client", text: "Pickup, please." },
+          { from: "bot", text: "Order sent! I’ll ping you when ready." }
+        ]
+      },
+      {
+        title: "B2B sales",
+        task: "Lead research and email drafts",
+        tags: [2, 4],
+        service: 0,
+        messages: [
+          { from: "client", text: "Find furniture wholesalers." },
+          { from: "bot", text: "List ready. Draft emails?" },
+          { from: "client", text: "Yes, tailor them to each catalog." },
+          { from: "bot", text: "Drafts ready for review." }
+        ]
+      }
+    ]
+  },
+  estimate: {
+    title: "How much will my project cost?",
+    options: [
+      "Bot",
+      "AI",
+      "CRM / spreadsheet",
+      "Website",
+      "Payments",
+      "Admin panel"
+    ],
+    markets: [
+      "Global · USD",
+      "United States · USD",
+      "Canada · CAD",
+      "Australia · AUD"
+    ],
+    market: "Market",
+    note: "Estimate based on our service rates, from shared setup to separate modules. We’ll confirm scope and timing in Telegram.",
+    localNote: "Estimate based on web development rates and exchange rates from December 2026. Final price depends on scope.",
+    empty: "Select a feature to get an estimate",
+    discuss: "Discuss on Telegram",
+    intro: "Hi! I’d like to discuss a project."
   },
   demos: {
     title: "Try it yourself",

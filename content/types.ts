@@ -36,6 +36,15 @@ export type Dict = {
     labels: { problem: string; solution: string; result: string; stack: string };
     items: CaseItem[];
   };
+  solutions: {
+    title: string; example: string; task: string; quote: string; days: string;
+    filters: string[];
+    items: { title: string; task: string; messages: ChatMessage[]; tags: number[]; service: number }[];
+  };
+  estimate: {
+    title: string; options: string[]; markets: string[]; market: string; note: string;
+    localNote: string; empty: string; discuss: string; intro: string;
+  };
   demos: {
     title: string;
     subtitle: string;

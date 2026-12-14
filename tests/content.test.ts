@@ -55,3 +55,13 @@ describe("case images", () => {
     expect(ru.cases.items.map((c) => c.images)).toEqual(en.cases.items.map((c) => c.images));
   });
 });
+
+it("offers eight example conversations in both languages", () => {
+  for (const d of [ru, en]) {
+    expect(d.solutions.items).toHaveLength(8);
+    for (const item of d.solutions.items) {
+      expect(item.messages.length).toBeGreaterThanOrEqual(3);
+      expect(item.messages.length).toBeLessThanOrEqual(4);
+    }
+  }
+});
