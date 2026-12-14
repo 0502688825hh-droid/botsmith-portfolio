@@ -29,7 +29,7 @@ export const ru: Dict = {
         solution:
           "Система сама опрашивает источники, отсеивает вакансии, рекламу и спам, оценивает заявку с помощью ИИ с жёстким лимитом расходов и присылает свежие заказы в Telegram с кнопками. Отмеченные заявки попадают в CRM на Google Таблицах.",
         stack: ["Node.js", "SQLite", "Telegram Bot API", "Google Sheets API", "DeepSeek"],
-        images: [],
+        images: ["/cases/lead-radar/panel.png"],
       },
       {
         id: "mp-pulse",
@@ -51,7 +51,7 @@ export const ru: Dict = {
         solution:
           "Панель собирает проекты из открытых источников, проверяет публичную страницу, сохраняет бюджет в валюте площадки, отмечает риски и готовит черновик отклика. Отправку делает человек.",
         stack: ["Python", "Playwright", "SQLite", "Веб-панель"],
-        images: [],
+        images: ["/cases/leadfactory/panel.png"],
       },
       {
         id: "client-bot",

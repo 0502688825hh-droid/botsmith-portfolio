@@ -45,3 +45,13 @@ describe("content", () => {
     );
   });
 });
+
+describe("case images", () => {
+  it("every image of a published case exists in public/", async () => {
+    const { existsSync } = await import("node:fs");
+    for (const c of ru.cases.items.filter((c) => c.published)) {
+      for (const img of c.images) expect(existsSync(`public${img}`), img).toBe(true);
+    }
+    expect(ru.cases.items.map((c) => c.images)).toEqual(en.cases.items.map((c) => c.images));
+  });
+});

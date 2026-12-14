@@ -29,7 +29,7 @@ export const en: Dict = {
         solution:
           "The system polls the sources, filters out job vacancies, self-promotion and spam, scores each request with AI under a strict spending cap and sends fresh leads to Telegram with action buttons. Marked leads sync to a Google Sheets CRM.",
         stack: ["Node.js", "SQLite", "Telegram Bot API", "Google Sheets API", "DeepSeek"],
-        images: [],
+        images: ["/cases/lead-radar/panel.png"],
       },
       {
         id: "mp-pulse",
@@ -51,7 +51,7 @@ export const en: Dict = {
         solution:
           "The dashboard collects projects from open sources, checks each public page, keeps budgets in the platform's currency, flags risks and drafts a proposal. A human sends it.",
         stack: ["Python", "Playwright", "SQLite", "Web dashboard"],
-        images: [],
+        images: ["/cases/leadfactory/panel.png"],
       },
       {
         id: "client-bot",
