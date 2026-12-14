@@ -12,3 +12,10 @@ test("lead demo shows all steps and demo-mode note without Telegram env", async 
   for (const step of en.demos.lead.steps) await expect(result).toContainText(step);
   await expect(card.getByTestId("demo-mode")).toHaveText(en.demos.demoMode);
 });
+
+test("assistant answers a suggested question from the demo FAQ", async ({ page }) => {
+  await page.goto("/ru#demos");
+  const card = page.locator('[data-demo="assistant"]');
+  await card.getByRole("button", { name: "Сколько стоит чистка?" }).click();
+  await expect(card.locator('[data-from="bot"]')).toContainText("$60");
+});

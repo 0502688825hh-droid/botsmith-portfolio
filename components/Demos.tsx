@@ -1,8 +1,9 @@
 import type { Dict, Lang } from "@/content/types";
 import { Card, Section } from "./ui";
 import { DemoLeadForm } from "./DemoLeadForm";
+import { DemoAssistant } from "./DemoAssistant";
 
-export function Demos({ d }: { d: Dict; lang: Lang }) {
+export function Demos({ d, lang }: { d: Dict; lang: Lang }) {
   const { lead, assistant, booking } = d.demos;
   return (
     <Section id="demos" title={d.demos.title} subtitle={d.demos.subtitle}>
@@ -14,7 +15,8 @@ export function Demos({ d }: { d: Dict; lang: Lang }) {
         </Card>
         <Card data-demo="assistant">
           <h3 className="text-lg font-semibold">{assistant.title}</h3>
-          <p className="mt-2 text-sm text-zinc-400">{assistant.text}</p>
+          <p className="mb-5 mt-2 text-sm text-zinc-400">{assistant.text}</p>
+          <DemoAssistant t={assistant} lang={lang} />
         </Card>
         <Card data-demo="booking">
           <h3 className="text-lg font-semibold">{booking.title}</h3>
