@@ -40,7 +40,7 @@ export const ru: Dict = {
         solution:
           "Бот собирает данные из кабинетов через официальные API, следит за рекламой, ценами и себестоимостью и присылает в Telegram сводку с конкретными действиями. Работает на сервере, управляется из Telegram.",
         stack: ["Wildberries API", "Ozon Seller API", "Telegram Bot API", "Сервер"],
-        images: [],
+        images: ["/cases/mp-pulse/telegram.png"],
       },
       {
         id: "leadfactory",

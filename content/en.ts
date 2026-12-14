@@ -40,7 +40,7 @@ export const en: Dict = {
         solution:
           "The bot pulls data from the accounts via official APIs, watches ads, prices and unit costs, and sends a Telegram summary with concrete next actions. Runs on a server, controlled from Telegram.",
         stack: ["Wildberries API", "Ozon Seller API", "Telegram Bot API", "Server"],
-        images: [],
+        images: ["/cases/mp-pulse/telegram.png"],
       },
       {
         id: "leadfactory",
