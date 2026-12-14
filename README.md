@@ -25,4 +25,9 @@ npm run build     # сборка
 - `public/cases/<id>/` — скриншоты проектов (без чужих личных данных), затем пути в `content/ru.ts` и `content/en.ts` → `images`.
 
 ## Публикация
-Vercel: импортировать репозиторий GitHub, добавить переменные из раздела «Настройки», нажать Deploy.
+Сайт: https://botsmith-portfolio.vercel.app (Vercel, аккаунт владельца, проект botsmith1/botsmith-portfolio).
+Vercel НЕ связан с GitHub, поэтому после изменений публиковать вручную:
+```
+npx vercel deploy --prod --yes
+```
+Переменные (`TELEGRAM_BOT_TOKEN`, `TELEGRAM_CHAT_ID`, `DEEPSEEK_API_KEY`) — в Vercel: Project → Settings → Environment Variables, затем повторить команду выше.

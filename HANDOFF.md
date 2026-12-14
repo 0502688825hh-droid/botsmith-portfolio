@@ -1,5 +1,6 @@
 # HANDOFF
-- 14.12.2026, Claude Code, ветка `feat/portfolio-site`: готовы T01, T02, T03, T05, T06, T07. Тесты: 19 unit + 12 e2e, сборка и линтер чистые.
-- Демо работают без ключей (демо-режим). С `TELEGRAM_BOT_TOKEN`/`TELEGRAM_CHAT_ID` в `.env.local` заявки приходят в Telegram; с `DEEPSEEK_API_KEY` ассистент отвечает ИИ (лимит 20/IP/день, 300/день всего).
-- Контакты заполнены 14.12. Ждём: публикация на Vercel (T08), разрешение клиента на кейс бота.
-- Следующий шаг: T04 (когда будут скриншоты), затем T08 (деплой на Vercel).
+- 14.12.2026, Claude Code: все задачи T01–T08 готовы. Сайт опубликован: https://botsmith-portfolio.vercel.app
+- Обновление сайта: `npx vercel deploy --prod --yes` (Vercel не связан с GitHub). Код также в GitHub: 0502688825hh-droid/botsmith-portfolio.
+- Демо в демо-режиме (без ключей). Чтобы заявки шли в Telegram — добавить TELEGRAM_BOT_TOKEN/TELEGRAM_CHAT_ID в Vercel.
+- Ждём: разрешение клиента на кейс бота (content/*.ts → client-bot.published).
+- Отложенные мелочи из ревью: ошибка Telegram показывается как «демо-режим»; переносы строк в имени в уведомлении; пометка «ИИ» у ответов; лимит размера запроса; лимиты в памяти (на Vercel примерные).
