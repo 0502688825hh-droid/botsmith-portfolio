@@ -15,7 +15,7 @@ export function Cases({ d }: { d: Dict }) {
                 alt={c.title}
                 width={800}
                 height={500}
-                className="mb-5 aspect-[16/10] w-full rounded-lg border border-line object-cover object-top"
+                className="mb-5 aspect-[16/10] w-full rounded-lg border border-line object-cover object-left-top"
               />
             ) : null}
             <h3 className="text-lg font-semibold">{c.title}</h3>
