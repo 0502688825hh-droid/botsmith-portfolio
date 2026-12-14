@@ -10,7 +10,7 @@ function normalize(q: string): string {
   return q.toLowerCase().replace(/ё/g, "е").replace(/[^\p{L}\p{N}\s-]/gu, " ");
 }
 
-export function matchFaq(q: string, _lang: Lang): FaqItem | null {
+export function matchFaq(q: string): FaqItem | null {
   const text = normalize(q);
   const words = text.split(/\s+/).filter(Boolean);
   let best: FaqItem | null = null;
@@ -28,7 +28,7 @@ export function matchFaq(q: string, _lang: Lang): FaqItem | null {
 }
 
 function scripted(q: string, lang: Lang) {
-  const item = matchFaq(q, lang);
+  const item = matchFaq(q);
   return { text: item ? item.answer[lang] : FALLBACK[lang], mode: "scripted" as const };
 }
 

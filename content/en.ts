@@ -9,7 +9,7 @@ export const en: Dict = {
   nav: { cases: "Work", demos: "Demos", services: "Services", process: "Process", contact: "Contact" },
   hero: {
     badge: "Bots · AI · Automation",
-    title: "Bots, AI assistants and automation in 3–7 days",
+    title: "Bots, AI assistants and automation in 3\u2060–\u20607 days",
     subtitle:
       "First we show you a working demo built on your data — for free. Like it? We build the full version. Everything by chat, no long calls.",
     ctaPrimary: "Try the demos",

@@ -1,17 +1,19 @@
 "use client";
 
 import type { MouseEvent } from "react";
+import { useRouter } from "next/navigation";
 import type { Lang } from "@/content/types";
 
 export function LangSwitch({ lang }: { lang: Lang }) {
   const other: Lang = lang === "ru" ? "en" : "ru";
   const href = `/${other}`;
+  const router = useRouter();
 
   function onClick(e: MouseEvent<HTMLAnchorElement>) {
     const hash = window.location.hash;
     if (!hash) return;
     e.preventDefault();
-    window.location.assign(`${href}${hash}`);
+    router.push(`${href}${hash}`);
   }
 
   return (

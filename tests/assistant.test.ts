@@ -14,15 +14,15 @@ afterEach(() => {
 
 describe("matchFaq", () => {
   it("finds the cleaning price in Russian and English", () => {
-    expect(matchFaq("Сколько стоит чистка?", "ru")?.id).toBe("cleaning");
-    expect(matchFaq("How much is a cleaning?", "en")?.id).toBe("cleaning");
+    expect(matchFaq("Сколько стоит чистка?")?.id).toBe("cleaning");
+    expect(matchFaq("How much is a cleaning?")?.id).toBe("cleaning");
   });
   it("finds hours and location", () => {
-    expect(matchFaq("Во сколько вы работаете?", "ru")?.id).toBe("hours");
-    expect(matchFaq("Where are you located?", "en")?.id).toBe("location");
+    expect(matchFaq("Во сколько вы работаете?")?.id).toBe("hours");
+    expect(matchFaq("Where are you located?")?.id).toBe("location");
   });
   it("returns null for off-topic questions", () => {
-    expect(matchFaq("Кто выиграл чемпионат мира?", "ru")).toBeNull();
+    expect(matchFaq("Кто выиграл чемпионат мира?")).toBeNull();
   });
 });
 
