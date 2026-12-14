@@ -49,11 +49,20 @@ describe("content", () => {
 describe("case images", () => {
   it("every image of a published case exists in public/", async () => {
     const { existsSync } = await import("node:fs");
-    for (const c of ru.cases.items.filter((c) => c.published)) {
+    for (const c of [...ru.cases.items, ...en.cases.items].filter((c) => c.published)) {
       for (const img of c.images) expect(existsSync(`public${img}`), img).toBe(true);
     }
-    expect(ru.cases.items.map((c) => c.images)).toEqual(en.cases.items.map((c) => c.images));
+    for (const c of en.cases.items.filter(c => c.published)) {
+      expect(c.images[0]).not.toEqual(ru.cases.items.find(r => r.id === c.id)?.images[0]);
+    }
   });
+});
+
+it("includes creative and programming services in both languages", () => {
+  for (const d of [ru, en]) {
+    expect(JSON.stringify(d.services)).toContain("3D");
+    expect(JSON.stringify(d.services)).toContain("Python");
+  }
 });
 
 it("offers eight example conversations in both languages", () => {

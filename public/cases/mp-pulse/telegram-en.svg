@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="550" viewBox="0 0 800 550" font-family="Arial, sans-serif">
+  <rect x="0" y="0" width="800" height="550" rx="0" fill="#0c1420"/>
+  <rect x="0" y="0" width="800" height="82" rx="0" fill="#152333"/>
+  <circle cx="48" cy="41" r="27" fill="#306cc2"/>
+  <text x="39" y="50" fill="white" font-size="26" font-weight="700">M</text>
+  <text x="92" y="37" fill="white" font-size="25" font-weight="700">Marketplace Pulse</text>
+  <text x="92" y="63" fill="#a9bdd0" font-size="18" font-weight="400">Telegram bot</text>
+  <text x="585" y="49" fill="#75caff" font-size="17" font-weight="700">ENGLISH PREVIEW</text>
+  <rect x="22" y="100" width="756" height="430" rx="12" fill="#192a3b"/>
+  <text x="48" y="140" fill="#75caff" font-size="25" font-weight="700">13 Dec 2026 · 21:00 MSK</text>
+  <text x="48" y="171" fill="#a9bdd0" font-size="20" font-weight="400">Totals since midnight Moscow time</text>
+  <text x="48" y="225" fill="white" font-size="23" font-weight="700">WB Perfect Shop</text>
+  <text x="510" y="225" fill="#61e9c1" font-size="23" font-weight="700">RUB 16,541</text>
+  <text x="48" y="258" fill="#eef6ff" font-size="21" font-weight="400">13 orders · 0 canceled · 20 sales · 0 returns</text>
+  <text x="48" y="286" fill="#a9bdd0" font-size="18" font-weight="400">Net sales after returns</text>
+  <text x="48" y="333" fill="white" font-size="23" font-weight="700">WB Tin Home</text>
+  <text x="510" y="333" fill="#61e9c1" font-size="23" font-weight="700">RUB 42,884</text>
+  <text x="48" y="366" fill="#eef6ff" font-size="21" font-weight="400">31 orders · 2 canceled · 35 sales · 0 returns</text>
+  <text x="48" y="394" fill="#a9bdd0" font-size="18" font-weight="400">Net sales after returns</text>
+  <text x="48" y="441" fill="white" font-size="23" font-weight="700">Ozon EZ Shop</text>
+  <text x="510" y="441" fill="#61e9c1" font-size="23" font-weight="700">RUB 22,588</text>
+  <text x="48" y="474" fill="#eef6ff" font-size="21" font-weight="400">21 FBS shipments · 0 canceled · 24 items</text>
+  <text x="48" y="502" fill="#a9bdd0" font-size="18" font-weight="400">Order value excluding cancellations</text>
+</svg>

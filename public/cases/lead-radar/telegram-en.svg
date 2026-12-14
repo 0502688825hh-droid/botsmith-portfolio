@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="550" viewBox="0 0 800 550" font-family="Arial, sans-serif">
+  <rect x="0" y="0" width="800" height="550" rx="0" fill="#0c1420"/>
+  <rect x="0" y="0" width="800" height="82" rx="0" fill="#152333"/>
+  <circle cx="48" cy="41" r="27" fill="#306cc2"/>
+  <text x="39" y="50" fill="white" font-size="26" font-weight="700">L</text>
+  <text x="92" y="37" fill="white" font-size="25" font-weight="700">Lead Radar</text>
+  <text x="92" y="63" fill="#a9bdd0" font-size="18" font-weight="400">Telegram bot</text>
+  <text x="585" y="49" fill="#75caff" font-size="17" font-weight="700">ENGLISH PREVIEW</text>
+  <rect x="22" y="98" width="756" height="284" rx="12" fill="#192a3b"/>
+  <text x="46" y="136" fill="#75caff" font-size="24" font-weight="700">n8n Community / Projects</text>
+  <text x="520" y="135" fill="#a9bdd0" font-size="20" font-weight="400">6 min ago · 0 replies</text>
+  <text x="46" y="179" fill="white" font-size="25" font-weight="700">[HIRING] Long-term n8n + AI voice developer</text>
+  <text x="46" y="213" fill="#eef6ff" font-size="21" font-weight="400">US home services agency · Remote · Freelance</text>
+  <text x="46" y="245" fill="#eef6ff" font-size="21" font-weight="400">Ongoing work with some overlap with US Eastern time.</text>
+  <text x="46" y="295" fill="#75caff" font-size="21" font-weight="700">Draft reply</text>
+  <text x="46" y="327" fill="#eef6ff" font-size="21" font-weight="400">Hi! Saw your post about your website. I’d be glad to help and</text>
+  <text x="46" y="356" fill="#eef6ff" font-size="21" font-weight="400">can start right away. Happy to discuss details and budget.</text>
+  <rect x="22" y="394" width="247" height="62" rx="12" fill="#213447"/>
+  <text x="42" y="433" fill="white" font-size="21" font-weight="600">Copy reply</text>
+  <rect x="276" y="394" width="247" height="62" rx="12" fill="#213447"/>
+  <text x="296" y="433" fill="white" font-size="21" font-weight="600">Open post</text>
+  <rect x="530" y="394" width="247" height="62" rx="12" fill="#213447"/>
+  <text x="550" y="433" fill="white" font-size="21" font-weight="600">Copy email</text>
+  <rect x="22" y="466" width="247" height="62" rx="12" fill="#255b99"/>
+  <text x="42" y="505" fill="white" font-size="21" font-weight="600">Add to CRM</text>
+  <rect x="276" y="466" width="247" height="62" rx="12" fill="#213447"/>
+  <text x="296" y="505" fill="white" font-size="21" font-weight="600">Mark as contacted</text>
+  <rect x="530" y="466" width="247" height="62" rx="12" fill="#213447"/>
+  <text x="550" y="505" fill="white" font-size="21" font-weight="600">Snooze for a day</text>
+</svg>

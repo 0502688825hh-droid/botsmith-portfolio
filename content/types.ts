@@ -82,7 +82,10 @@ export type Dict = {
       slots: string[];
     };
   };
-  services: { title: string; items: ServiceItem[] };
+  services: {
+    title: string; items: ServiceItem[]; intro: string; more: string; pricing: string;
+    catalog: { title: string; text: string }[];
+  };
   process: { title: string; steps: { title: string; text: string }[] };
   contact: { title: string; text: string; telegram: string; email: string };
   footer: { note: string };

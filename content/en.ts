@@ -14,7 +14,7 @@ export const en: Dict = {
       "While you run your business, a bot answers customers, collects leads and sends reports to Telegram. Launch in 3⁠–⁠7 days, and the first demo on your data is free.",
     ctaPrimary: "Try the demos",
     ctaSecondary: "Message on Telegram",
-    chips: ["Telegram bots", "AI assistants", "Websites", "Automation"],
+    chips: ["Telegram bots", "AI assistants", "Websites", "Automation", "3D graphics", "Images", "Apps"],
     chat: {
       name: "Botsmith Bot",
       status: "bot, online",
@@ -43,7 +43,7 @@ export const en: Dict = {
   },
   cases: {
     title: "Work that is already working",
-    subtitle: "Real projects in daily use. Screenshots taken from the live systems.",
+    subtitle: "Real projects in daily use. These English previews translate selected details from the original Russian screenshots.",
     labels: { problem: "Problem", solution: "What we built", result: "Result", stack: "Stack" },
     items: [
       {
@@ -56,7 +56,7 @@ export const en: Dict = {
         solution:
           "The system polls the sources, filters out job vacancies, self-promotion and spam, scores each request with AI under a strict spending cap and sends fresh leads to Telegram with action buttons. Marked leads sync to a Google Sheets CRM.",
         stack: ["Node.js", "SQLite", "Telegram Bot API", "Google Sheets API", "DeepSeek"],
-        images: ["/cases/lead-radar/telegram.png"],
+        images: ["/cases/lead-radar/telegram-en.svg"],
       },
       {
         id: "mp-pulse",
@@ -68,7 +68,7 @@ export const en: Dict = {
         solution:
           "The bot pulls data from the accounts via official APIs, watches ads, prices and unit costs, and sends a Telegram summary with concrete next actions. Runs on a server, controlled from Telegram.",
         stack: ["Wildberries API", "Ozon Seller API", "Telegram Bot API", "Server"],
-        images: ["/cases/mp-pulse/telegram.png"],
+        images: ["/cases/mp-pulse/telegram-en.svg"],
       },
       {
         id: "leadfactory",
@@ -80,7 +80,7 @@ export const en: Dict = {
         solution:
           "The dashboard collects projects from open sources, checks each public page, keeps budgets in the platform's currency, flags risks and drafts a proposal. A human sends it.",
         stack: ["Python", "Playwright", "SQLite", "Web dashboard"],
-        images: ["/cases/leadfactory/panel.png"],
+        images: ["/cases/leadfactory/panel-en.svg"],
       },
       {
         id: "client-bot",
@@ -266,6 +266,23 @@ export const en: Dict = {
     },
   },
   services: {
+    intro: "We code in almost every programming language, including Python, JavaScript, TypeScript, Java, C#, C++, Go, PHP, Rust, Swift and Kotlin. We can work with your existing codebase or build from scratch.",
+    more: "More services",
+    pricing: "Tell us what you need and share an example. We’ll quote the price and timeline for your project.",
+    catalog: [
+      { title: "3D graphics and animation", text: "Product models, catalog renders, turntable animations and interactive 3D scenes for the web." },
+      { title: "Images and retouching", text: "Custom illustrations, banners, background changes, photo restoration and consistent image sets." },
+      { title: "Marketplace listings", text: "Product galleries, cover images, sizing guides and listing copy for Amazon, Wildberries and Ozon." },
+      { title: "Websites and online stores", text: "Interface design, searchable catalogs, checkout, payment and shipping integrations, and analytics." },
+      { title: "Apps and browser extensions", text: "Mobile apps, desktop tools and browser extensions built around your team’s workflow." },
+      { title: "Software maintenance and APIs", text: "We review existing code, fix bugs, write tests and connect services through APIs." },
+      { title: "AI and document processing", text: "Search internal knowledge bases, extract invoice data and turn meeting transcripts into action lists." },
+      { title: "Data collection and analytics", text: "Public data collection, spreadsheet cleanup, price comparisons and automated Excel and Google Sheets reports." },
+      { title: "Design and presentations", text: "Interface prototypes, sales proposals, investor pitch decks and infographics." },
+      { title: "Writing and localization", text: "Website copy, user guides and video scripts, plus localized interfaces and marketing materials." },
+      { title: "Games and interactive demos", text: "Browser games, quizzes, simulations and product configurators that preview the customer’s choices." },
+      { title: "Deployment and support", text: "Server setup, Docker, automated builds, backups and alerts when a service goes down." },
+    ],
     title: "Services and pricing",
     items: [
       { title: "Telegram bot or AI assistant", price: "from $300", text: "Customer replies, bookings, orders, handing leads to your team." },
