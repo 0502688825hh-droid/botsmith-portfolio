@@ -44,10 +44,11 @@ export const ru: Dict = {
   cases: {
     title: "Работы, которые уже трудятся",
     subtitle: "Настоящие проекты в работе. Скриншоты сняты с живых систем.",
-    labels: { problem: "Задача", solution: "Что сделали", stack: "Технологии" },
+    labels: { problem: "Задача", solution: "Что сделали", result: "Результат", stack: "Технологии" },
     items: [
       {
         id: "lead-radar",
+        result: "Больше 40 подходящих заказов каждый день — без ручного поиска.",
         published: true,
         title: "Lead Radar — поиск заказов с доставкой в Telegram",
         problem:
@@ -59,6 +60,7 @@ export const ru: Dict = {
       },
       {
         id: "mp-pulse",
+        result: "Три кабинета, полные отчёты и управление рекламой в одном боте. Оборот вырос на 80%.",
         published: true,
         title: "Пульс магазина на Wildberries и Ozon",
         problem:
@@ -70,6 +72,7 @@ export const ru: Dict = {
       },
       {
         id: "leadfactory",
+        result: "Больше 100 потенциальных клиентов каждый день.",
         published: true,
         title: "LeadFactory — панель проектов с фриланс-бирж и тендеров",
         problem:

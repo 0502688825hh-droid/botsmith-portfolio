@@ -44,10 +44,11 @@ export const en: Dict = {
   cases: {
     title: "Work that is already working",
     subtitle: "Real projects in daily use. Screenshots taken from the live systems.",
-    labels: { problem: "Problem", solution: "What we built", stack: "Stack" },
+    labels: { problem: "Problem", solution: "What we built", result: "Result", stack: "Stack" },
     items: [
       {
         id: "lead-radar",
+        result: "40+ relevant orders every day, with no manual searching.",
         published: true,
         title: "Lead Radar — project leads delivered to Telegram",
         problem:
@@ -59,6 +60,7 @@ export const en: Dict = {
       },
       {
         id: "mp-pulse",
+        result: "Three seller accounts, full reports and ad management in one bot. Revenue grew by 80%.",
         published: true,
         title: "Store pulse for Wildberries and Ozon sellers",
         problem:
@@ -70,6 +72,7 @@ export const en: Dict = {
       },
       {
         id: "leadfactory",
+        result: "100+ potential clients found every day.",
         published: true,
         title: "LeadFactory — a dashboard of freelance and tender projects",
         problem:

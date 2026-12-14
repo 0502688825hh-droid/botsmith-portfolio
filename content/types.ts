@@ -7,6 +7,7 @@ export type CaseItem = {
   title: string;
   problem: string;
   solution: string;
+  result?: string;
   stack: string[];
   images: string[];
 };
@@ -32,7 +33,7 @@ export type Dict = {
   cases: {
     title: string;
     subtitle: string;
-    labels: { problem: string; solution: string; stack: string };
+    labels: { problem: string; solution: string; result: string; stack: string };
     items: CaseItem[];
   };
   demos: {

@@ -40,6 +40,12 @@ export function Cases({ d }: { d: Dict }) {
                   <dd className="mt-1.5 leading-relaxed text-zinc-300">{c.solution}</dd>
                 </div>
               </dl>
+              {c.result && (
+                <p className="mt-6 rounded-2xl border border-spark/30 bg-spark/10 px-4 py-3 font-semibold leading-snug text-zinc-50">
+                  <span className="mr-2 text-spark">{d.cases.labels.result}:</span>
+                  {c.result}
+                </p>
+              )}
               <ul className="mt-6 flex flex-wrap gap-2" aria-label={d.cases.labels.stack}>
                 {c.stack.map((s) => (
                   <li key={s} className="rounded-lg border border-line bg-panel/70 px-2.5 py-1 text-sm text-zinc-300">
