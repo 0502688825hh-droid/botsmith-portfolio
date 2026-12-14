@@ -1,10 +1,24 @@
+"use client";
+
+import type { MouseEvent } from "react";
 import type { Lang } from "@/content/types";
 
 export function LangSwitch({ lang }: { lang: Lang }) {
   const other: Lang = lang === "ru" ? "en" : "ru";
+  const href = `/${other}`;
+
+  function onClick(e: MouseEvent<HTMLAnchorElement>) {
+    const hash = window.location.hash;
+    if (!hash) return;
+    e.preventDefault();
+    window.location.assign(`${href}${hash}`);
+  }
+
   return (
     <a
-      href={`/${other}`}
+      href={href}
+      hrefLang={other}
+      onClick={onClick}
       data-testid="lang-switch"
       className="rounded-full border border-line px-3 py-1 text-xs font-semibold uppercase text-zinc-300 hover:border-forge hover:text-forge"
     >
