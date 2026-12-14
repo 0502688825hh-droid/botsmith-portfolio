@@ -22,7 +22,7 @@ export function Demos({ d, lang }: { d: Dict; lang: Lang }) {
         <Card data-demo="booking">
           <h3 className="text-lg font-semibold">{booking.title}</h3>
           <p className="mb-5 mt-2 text-sm text-zinc-400">{booking.text}</p>
-          <DemoBooking t={booking} demoMode={d.demos.demoMode} />
+          <DemoBooking t={booking} demoMode={d.demos.demoMode} errors={{ tooMany: lead.tooMany, error: lead.error }} />
         </Card>
       </div>
     </Section>

@@ -36,3 +36,16 @@ test("booking demo: service → slot → name → confirmation with chosen data"
   await expect(done).toContainText(b.slots[2]);
   await expect(done).toContainText("Maria");
 });
+
+test("booking shows an error instead of a confirmation when rate-limited", async ({ page }) => {
+  await page.route("**/api/demo-lead", (r) => r.fulfill({ status: 429, json: { ok: false, error: "rate_limited" } }));
+  await page.goto("/en#demos");
+  const card = page.locator('[data-demo="booking"]');
+  const b = en.demos.booking;
+  await card.locator("label", { hasText: b.services[0] }).click();
+  await card.locator("label", { hasText: b.slots[0] }).click();
+  await card.getByLabel(b.name).fill("Maria");
+  await card.getByRole("button", { name: b.confirm }).click();
+  await expect(card).toContainText(en.demos.lead.tooMany);
+  await expect(card.getByTestId("booking-done")).toHaveCount(0);
+});

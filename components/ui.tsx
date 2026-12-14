@@ -12,7 +12,7 @@ export function Section({ id, title, subtitle, children }: { id: string; title: 
 
 export function Card({ children, className = "", ...rest }: { children: ReactNode; className?: string } & Record<`data-${string}`, string>) {
   return (
-    <div className={`rounded-2xl border border-line bg-panel/80 p-6 ${className}`} {...rest}>
+    <div className={`min-w-0 rounded-2xl border border-line bg-panel/80 p-6 ${className}`} {...rest}>
       {children}
     </div>
   );

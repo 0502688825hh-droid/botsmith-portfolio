@@ -24,17 +24,19 @@ function Choice({ name, options, value, onChange, legend }: { name: string; opti
   );
 }
 
-export function DemoBooking({ t, demoMode }: { t: Dict["demos"]["booking"]; demoMode: string }) {
+export function DemoBooking({ t, demoMode, errors }: { t: Dict["demos"]["booking"]; demoMode: string; errors: { tooMany: string; error: string } }) {
   const [service, setService] = useState("");
   const [slot, setSlot] = useState("");
   const [name, setName] = useState("");
   const [busy, setBusy] = useState(false);
   const [booked, setBooked] = useState<Booked | null>(null);
+  const [error, setError] = useState("");
 
   async function onSubmit(e: FormEvent) {
     e.preventDefault();
     if (!service || !slot || !name.trim()) return;
     setBusy(true);
+    setError("");
     let sent = false;
     try {
       const res = await fetch("/api/demo-lead", {
@@ -42,9 +44,16 @@ export function DemoBooking({ t, demoMode }: { t: Dict["demos"]["booking"]; demo
         headers: { "content-type": "application/json" },
         body: JSON.stringify({ name: name.trim(), contact: "booking demo", task: `Booking: ${service}, ${slot}` }),
       });
+      if (!res.ok) {
+        setBusy(false);
+        return setError(res.status === 429 ? errors.tooMany : errors.error);
+      }
       const data = (await res.json()) as { sent?: boolean };
       sent = Boolean(data.sent);
-    } catch {}
+    } catch {
+      setBusy(false);
+      return setError(errors.error);
+    }
     setBusy(false);
     setBooked({ service, slot, name: name.trim(), sent });
   }
@@ -86,6 +95,7 @@ export function DemoBooking({ t, demoMode }: { t: Dict["demos"]["booking"]; demo
         aria-label={t.name}
         className="w-full rounded-lg border border-line bg-ink px-3 py-2 text-sm outline-none focus:border-forge"
       />
+      {error ? <p className="text-sm text-red-400">{error}</p> : null}
       <button
         type="submit"
         disabled={busy || !service || !slot || !name.trim()}

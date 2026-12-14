@@ -32,3 +32,11 @@ test("root redirects to a language", async ({ page }) => {
   await page.goto("/");
   await expect(page).toHaveURL(/\/(ru|en)$/);
 });
+
+test("header stays pinned to the top after scrolling", async ({ page }) => {
+  await page.goto("/en");
+  await page.mouse.wheel(0, 2500);
+  await page.waitForTimeout(500);
+  const box = await page.locator("header").boundingBox();
+  expect(box?.y ?? 999).toBeLessThanOrEqual(1);
+});
