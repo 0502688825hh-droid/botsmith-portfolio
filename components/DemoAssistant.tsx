@@ -67,7 +67,7 @@ export function DemoAssistant({ t, lang }: { t: Dict["demos"]["assistant"]; lang
           aria-label={t.placeholder}
           className="min-w-0 flex-1 rounded-lg border border-line bg-ink px-3 py-2 text-sm outline-none focus:border-forge"
         />
-        <button type="submit" disabled={busy} className="rounded-lg bg-forge px-4 text-sm font-semibold text-ink hover:bg-forge-soft disabled:opacity-60">
+        <button type="submit" disabled={busy} className="rounded-lg btn-primary px-4 text-sm font-semibold disabled:opacity-60">
           {t.send}
         </button>
       </form>

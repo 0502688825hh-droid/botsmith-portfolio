@@ -12,11 +12,23 @@ export type CaseItem = {
 };
 
 export type ServiceItem = { title: string; price: string; text: string };
+export type ChatMessage = { from: "client" | "bot" | "card"; text: string };
+export type IconName = "bot" | "brain" | "globe" | "bolt" | "radar" | "chart";
 
 export type Dict = {
   meta: { title: string; description: string };
   nav: { cases: string; demos: string; services: string; process: string; contact: string };
-  hero: { badge: string; title: string; subtitle: string; ctaPrimary: string; ctaSecondary: string };
+  hero: {
+    badge: string;
+    title: string;
+    subtitle: string;
+    ctaPrimary: string;
+    ctaSecondary: string;
+    chips: string[];
+    chat: { name: string; status: string; typing: string; messages: ChatMessage[]; buttons: string[] };
+  };
+  marquee: string[];
+  capabilities: { title: string; subtitle: string; items: { icon: IconName; title: string; text: string }[] };
   cases: {
     title: string;
     subtitle: string;

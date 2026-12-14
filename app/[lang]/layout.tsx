@@ -1,11 +1,12 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { Inter } from "next/font/google";
+import { Manrope, Unbounded } from "next/font/google";
 import { getDict, isLang } from "@/content";
 import { LANGS } from "@/content/types";
 import "../globals.css";
 
-const inter = Inter({ subsets: ["latin", "cyrillic"], variable: "--font-inter" });
+const body = Manrope({ subsets: ["latin", "cyrillic"], variable: "--font-body" });
+const display = Unbounded({ subsets: ["latin", "cyrillic"], variable: "--font-display-face", weight: ["500", "700"] });
 
 export function generateStaticParams() {
   return LANGS.map((lang) => ({ lang }));
@@ -26,8 +27,8 @@ export default async function LangLayout({ children, params }: LayoutProps<"/[la
   const { lang } = await params;
   if (!isLang(lang)) notFound();
   return (
-    <html lang={lang} className={`${inter.variable} antialiased scroll-smooth`}>
-      <body className="min-h-screen bg-ink text-zinc-100 font-sans">{children}</body>
+    <html lang={lang} className={`${body.variable} ${display.variable} antialiased scroll-smooth`}>
+      <body className="relative min-h-screen overflow-x-clip bg-ink font-sans text-zinc-100">{children}</body>
     </html>
   );
 }

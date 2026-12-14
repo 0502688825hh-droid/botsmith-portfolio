@@ -67,7 +67,7 @@ export function DemoLeadForm({ t, demoMode }: { t: Dict["demos"]["lead"]; demoMo
       <button
         type="submit"
         disabled={state.kind === "sending"}
-        className="w-full rounded-full bg-forge px-4 py-2.5 text-sm font-semibold text-ink hover:bg-forge-soft disabled:opacity-60"
+        className="w-full rounded-full btn-primary px-4 py-2.5 text-sm font-semibold disabled:opacity-60"
       >
         {state.kind === "sending" ? t.sending : t.submit}
       </button>

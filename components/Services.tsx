@@ -7,11 +7,9 @@ export function Services({ d }: { d: Dict }) {
       <div className="grid gap-4 sm:grid-cols-2">
         {d.services.items.map((s) => (
           <Card key={s.title}>
-            <div className="flex flex-wrap items-baseline justify-between gap-2">
-              <h3 className="text-lg font-semibold">{s.title}</h3>
-              <span className="font-mono text-forge">{s.price}</span>
-            </div>
-            <p className="mt-2 text-sm text-zinc-400">{s.text}</p>
+            <p className="bg-gradient-to-r from-forge-soft to-spark bg-clip-text font-display text-3xl font-bold text-transparent">{s.price}</p>
+            <h3 className="mt-3 text-lg font-semibold">{s.title}</h3>
+            <p className="mt-2 leading-relaxed text-muted">{s.text}</p>
           </Card>
         ))}
       </div>

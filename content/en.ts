@@ -8,16 +8,42 @@ export const en: Dict = {
   },
   nav: { cases: "Work", demos: "Demos", services: "Services", process: "Process", contact: "Contact" },
   hero: {
-    badge: "Bots · AI · Automation",
-    title: "Bots, AI assistants and automation in 3\u2060–\u20607 days",
+    badge: "AI development studio",
+    title: "Bots, AI assistants and websites that work for\u00a0you",
     subtitle:
-      "First we show you a working demo built on your data — for free. Like it? We build the full version. Everything by chat, no long calls.",
+      "While you run your business, a bot answers customers, collects leads and sends reports to Telegram. Launch in 3⁠–⁠7 days, and the first demo on your data is free.",
     ctaPrimary: "Try the demos",
     ctaSecondary: "Message on Telegram",
+    chips: ["Telegram bots", "AI assistants", "Websites", "Automation"],
+    chat: {
+      name: "Botsmith Bot",
+      status: "bot, online",
+      typing: "typing…",
+      messages: [
+        { from: "client", text: "I want website requests to land in my Telegram and a spreadsheet instantly" },
+        { from: "bot", text: "On it. Tomorrow I'll show you a working demo on your data." },
+        { from: "card", text: "🔥 New lead\nAnna, manicure booking\nFriday 2:00 PM, from website" },
+        { from: "bot", text: "Saved to the sheet, the admin was notified and the customer got a confirmation ✅" },
+      ],
+      buttons: ["✅ To CRM", "✏️ Reply"],
+    },
+  },
+  marquee: ["Telegram bots", "AI assistants", "Websites & landing pages", "Lead scraping", "CRM & Google Sheets", "Reports in Telegram", "API integrations", "Workflow automation"],
+  capabilities: {
+    title: "What AI can do when it's set up right",
+    subtitle: "Not a chatbot for the sake of it, but tools that save hours and bring in leads.",
+    items: [
+      { icon: "bot", title: "Answers customers 24/7", text: "A bot on Telegram or your website consults, books and hands hot leads to your team." },
+      { icon: "brain", title: "Reads text like a human", text: "AI reads messages, filters spam, understands what the customer needs and replies in their language." },
+      { icon: "radar", title: "Finds customers for you", text: "Watches channels, forums and job boards and sends fresh requests before competitors see them." },
+      { icon: "chart", title: "Counts and warns", text: "Pulls numbers from accounts and sheets and sends a summary: what's growing, what's on fire, what to do." },
+      { icon: "globe", title: "Websites that sell", text: "Landing pages and mini apps with live forms, payments and analytics." },
+      { icon: "bolt", title: "Kills busywork", text: "Requests, sheets, CRM, notifications and documents connected and running without you." },
+    ],
   },
   cases: {
-    title: "Our work",
-    subtitle: "Real, working projects only. No made-up numbers.",
+    title: "Work that is already working",
+    subtitle: "Real projects in daily use. Screenshots taken from the live systems.",
     labels: { problem: "Problem", solution: "What we built", stack: "Stack" },
     items: [
       {

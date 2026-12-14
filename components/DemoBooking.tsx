@@ -99,7 +99,7 @@ export function DemoBooking({ t, demoMode, errors }: { t: Dict["demos"]["booking
       <button
         type="submit"
         disabled={busy || !service || !slot || !name.trim()}
-        className="w-full rounded-full bg-forge px-4 py-2.5 text-sm font-semibold text-ink hover:bg-forge-soft disabled:opacity-50"
+        className="w-full rounded-full btn-primary px-4 py-2.5 text-sm font-semibold disabled:opacity-50"
       >
         {t.confirm}
       </button>
