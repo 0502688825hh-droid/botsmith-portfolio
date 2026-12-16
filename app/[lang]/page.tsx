@@ -10,6 +10,11 @@ import { Demos } from "@/components/Demos";
 import { Services } from "@/components/Services";
 import { Process } from "@/components/Process";
 import { Contact } from "@/components/Contact";
+import { RoleChat } from "@/components/RoleChat";
+import { Infrastructure } from "@/components/Infrastructure";
+import { AiCatalog } from "@/components/AiCatalog";
+import { Section } from "@/components/ui";
+import { GLAMP_DEMO_URL } from "@/content/contacts";
 
 export default async function Page({ params }: PageProps<"/[lang]">) {
   const { lang } = await params;
@@ -23,9 +28,14 @@ export default async function Page({ params }: PageProps<"/[lang]">) {
         <Hero d={d} />
         <Marquee items={d.marquee} />
         <Capabilities d={d} />
+        <Section id="chat" title={d.roleChat.title} subtitle={d.roleChat.subtitle}>
+          <RoleChat t={d.roleChat} lang={lang} glampUrl={GLAMP_DEMO_URL} />
+        </Section>
         <Cases d={d} />
         <Solutions d={d} />
         <Demos d={d} lang={lang} />
+        <Infrastructure d={d} />
+        <AiCatalog d={d} lang={lang} />
         <Services d={d} />
         <Process d={d} />
         <Contact d={d} />

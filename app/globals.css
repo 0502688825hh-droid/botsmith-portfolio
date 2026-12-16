@@ -131,7 +131,46 @@ body {
   background: rgb(139 108 255 / 0.45);
 }
 
+/* Scroll reveal */
+.reveal {
+  opacity: 0;
+  transform: translateY(28px);
+  transition: opacity 0.7s ease, transform 0.7s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+.reveal.reveal-in {
+  opacity: 1;
+  transform: none;
+}
+
+/* Infrastructure diagram: dashes running along connectors */
+.flow-line {
+  stroke-dasharray: 6 10;
+  animation: flow 1.6s linear infinite;
+}
+@keyframes flow {
+  to {
+    stroke-dashoffset: -32;
+  }
+}
+.pulse-node {
+  animation: pulse-node 2.4s ease-in-out infinite;
+}
+@keyframes pulse-node {
+  50% {
+    box-shadow: 0 0 0 6px rgb(62 230 212 / 0.12), 0 0 40px -6px rgb(62 230 212 / 0.6);
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
+  .reveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+  .flow-line,
+  .pulse-node {
+    animation: none;
+  }
   .aurora::before,
   .aurora::after,
   .marquee-track,

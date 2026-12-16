@@ -1,11 +1,13 @@
 import type { Dict } from "@/content/types";
 import { CONTACT_TELEGRAM } from "@/content/contacts";
 import { HeroChat } from "./HeroChat";
+import { Hero3D } from "./Hero3D";
 
 export function Hero({ d }: { d: Dict }) {
   return (
-    <section className="relative">
+    <section className="relative overflow-hidden">
       <div className="grid-bg absolute inset-0 -z-0" aria-hidden="true" />
+      <Hero3D />
       <div className="relative mx-auto grid max-w-6xl items-center gap-14 px-5 pb-20 pt-16 sm:pt-24 lg:grid-cols-[1.4fr_1fr]">
         <div>
           <span className="inline-flex items-center gap-2 rounded-full border border-forge/40 bg-forge/10 px-3 py-1 text-sm text-forge-soft">
@@ -17,7 +19,7 @@ export function Hero({ d }: { d: Dict }) {
           </h1>
           <p className="mt-6 max-w-xl text-lg leading-relaxed text-muted">{d.hero.subtitle}</p>
           <div className="mt-9 flex flex-wrap gap-3">
-            <a href="#demos" className="btn-primary rounded-full px-7 py-3.5 font-semibold">
+            <a href="#chat" className="btn-primary rounded-full px-7 py-3.5 font-semibold">
               {d.hero.ctaPrimary}
             </a>
             <a

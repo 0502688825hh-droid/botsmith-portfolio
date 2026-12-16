@@ -18,7 +18,7 @@ export type IconName = "bot" | "brain" | "globe" | "bolt" | "radar" | "chart";
 
 export type Dict = {
   meta: { title: string; description: string };
-  nav: { cases: string; demos: string; services: string; process: string; contact: string };
+  nav: { cases: string; demos: string; infra: string; catalog: string; services: string; process: string; contact: string };
   hero: {
     badge: string;
     title: string;
@@ -85,6 +85,22 @@ export type Dict = {
   services: {
     title: string; items: ServiceItem[]; intro: string; more: string; pricing: string;
     catalog: { title: string; text: string }[];
+  };
+  roleChat: {
+    title: string; subtitle: string; roles: string[]; roleLabel: string; toneLabel: string; tones: string[];
+    placeholder: string; send: string; reset: string; left: string; limit: string; tooLong: string; error: string;
+    note: string; scripted: string; ai: string;
+    glamp: { title: string; text: string; cta: string };
+  };
+  infra: {
+    title: string; subtitle: string; example: string;
+    columns: { title: string; items: string[] }[];
+    cards: { title: string; text: string }[];
+    terminal: string[];
+  };
+  aiCatalog: {
+    title: string; subtitle: string; from: string; days: string; discuss: string; message: string; note: string;
+    items: { title: string; text: string; usd: number; days: string }[];
   };
   process: { title: string; steps: { title: string; text: string }[] };
   contact: { title: string; text: string; telegram: string; email: string };
