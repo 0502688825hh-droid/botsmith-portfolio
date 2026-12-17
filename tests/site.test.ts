@@ -34,7 +34,7 @@ describe("new site", () => {
   }
 
   it("home text is in the server HTML", () => {
-    expect(renderSitePage("home", "ru")).toContain("Telegram-боты, ИИ-ассистенты и сайты для бизнеса");
-    expect(renderSitePage("home", "en")).toContain("Telegram bots, AI assistants, and websites for business");
+    expect(renderSitePage("home", "ru")).toContain("Сайты, боты, ИИ и автоматизация для бизнеса");
+    expect(renderSitePage("home", "en")).toContain("Websites, bots, AI and automation for business");
   });
 });

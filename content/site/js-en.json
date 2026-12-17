@@ -785,20 +785,20 @@
  ],
  "home.js": [
   [
-   "Боты",
-   "Bots"
+   "Боты и ИИ",
+   "Bots & AI"
   ],
   [
-   "БОТЫ",
-   "BOTS"
+   "БОТЫ+ИИ",
+   "BOTS+AI"
   ],
   [
-   "Бот, который сам берёт заявки",
-   "A bot that captures leads on its own"
+   "Боты и ИИ, которые работают за вас",
+   "Bots and AI that work for you"
   ],
   [
-   "Отвечает клиентам в Telegram, называет цены и свободные даты, а вам присылает готовую заявку.",
-   "Replies to clients in Telegram, shares prices and open dates, and sends you a ready lead."
+   "Боты в Telegram, WhatsApp, VK и MAX, ИИ-сотрудники и ассистенты: отвечают клиентам, берут заявки и оплату, а вам присылают готовый результат.",
+   "Bots for Telegram, WhatsApp, VK and MAX, AI employees and assistants: they answer customers, take leads and payments and send you the result."
   ],
   [
    "Цена",
@@ -821,44 +821,44 @@
    "Online"
   ],
   [
-   "Радар",
-   "Radar"
+   "Маркетинг",
+   "Marketing"
   ],
   [
-   "РАДАР",
-   "RADAR"
+   "РОСТ",
+   "GROWTH"
   ],
   [
-   "Радар, который ищет клиентов",
-   "A radar that finds clients"
+   "Маркетинг и поиск клиентов",
+   "Marketing and lead generation"
   ],
   [
-   "Следит за Telegram-каналами, форумами и сайтами, убирает спам и присылает вам только живые заказы.",
-   "Monitors Telegram channels, forums, and sites, filters out spam, and sends only real leads."
+   "Реклама, SEO, рассылки, контент и радар заказов из чатов и сайтов. Новые клиенты каждый день, а не только охваты.",
+   "Ads, SEO, mailings, content and an order radar for chats and sites. New customers every day, not just reach."
   ],
   [
-   "Источников",
-   "Sources"
+   "Каналов",
+   "Channels"
   ],
   [
-   "3 вида",
-   "3 types"
+   "10+",
+   "10+"
   ],
   [
-   "Селлерам",
-   "Sellers"
+   "Автоматизация",
+   "Automation"
   ],
   [
-   "СЕЛЛЕР",
-   "SELLER"
+   "CRM",
+   "CRM"
   ],
   [
-   "Вся картина по WB и Ozon",
-   "Full WB & Ozon picture"
+   "Автоматизация и CRM для всех отделов",
+   "Automation and CRM for every department"
   ],
   [
-   "Собирает рекламу, цены и себестоимость в одну сводку и пишет в Telegram, что сделать сегодня.",
-   "Combines ads, prices, and unit costs into one digest and tells you in Telegram what to do today."
+   "Продажи, маркетинг, поддержка, финансы, HR, документы и маркетплейсы: данные сами идут в CRM, отчёт приходит в Telegram.",
+   "Sales, marketing, support, finance, HR, documents and marketplaces: data flows into CRM, the report comes to Telegram."
   ],
   [
    "от $110",
@@ -869,28 +869,28 @@
    "7–10 days"
   ],
   [
-   "Площадки",
-   "Platforms"
+   "Отделов",
+   "Departments"
   ],
   [
-   "2 сразу",
-   "Both at once"
+   "все",
+   "all"
   ],
   [
    "Сайты",
-   "Websites"
+   "Sites"
   ],
   [
    "САЙТЫ",
    "SITES"
   ],
   [
-   "Сайт, который запомнят",
-   "A site people remember"
+   "Сайты и приложения",
+   "Websites and apps"
   ],
   [
-   "Лендинги с 3D и живыми переходами, как на этой странице. Открываются и на телефоне.",
-   "Landing pages with 3D and smooth transitions, like this one. Fast on mobile too."
+   "Лендинги, магазины, веб- и мобильные приложения, мини-приложения Telegram. С 3D и живыми переходами, как на этой странице.",
+   "Landing pages, stores, web and mobile apps, Telegram Mini Apps. With 3D and smooth transitions, like this page."
   ],
   [
    "5–10 дней",

@@ -7,12 +7,19 @@ import path from "node:path";
 const ROOT = path.resolve(import.meta.dirname, "../..");
 const SRC = path.join(ROOT, "docs/new-design/site");
 const pairs = JSON.parse(fs.readFileSync(path.join(ROOT, "content/site/js-en.json"), "utf8"));
+let missing = 0;
+const ruPairs = JSON.parse(fs.readFileSync(path.join(ROOT, "content/site/js-ru.json"), "utf8"));
 const FILES = ["chat.js", "ui.js", "home.js"];
 const fixPaths = (s) => s.replace("'three.min.js'", "'/nd/three.min.js'").replace(/от \$(300|400)\b/g, (_, v) => "от $" + { 300: 100, 400: 110 }[v]);
 
-let missing = 0;
 for (const f of FILES) {
-  const src = fixPaths(fs.readFileSync(path.join(SRC, f), "utf8"));
+  let src = fixPaths(fs.readFileSync(path.join(SRC, f), "utf8"));
+  // правки русских текстов (весь спектр услуг), длинные первыми
+  for (const [from, to] of (ruPairs[f] ?? []).slice().sort((a, b) => b[0].length - a[0].length)) {
+    if (!src.includes(from)) { console.error(`[${f}] ru not found: ${from.slice(0, 80)}`); missing++; continue; }
+    src = src.split(from).join(`\u0000${ruPairs[f].findIndex((p) => p[0] === from)}\u0000`);
+  }
+  src = src.replace(/\u0000(\d+)\u0000/g, (_, i) => ruPairs[f][i][1]);
   fs.mkdirSync(path.join(ROOT, "public/nd/ru"), { recursive: true });
   fs.mkdirSync(path.join(ROOT, "public/nd/en"), { recursive: true });
   fs.writeFileSync(path.join(ROOT, "public/nd/ru", f), src);
