@@ -9,7 +9,7 @@ const subscribe = () => () => {};
 export function LangSwitch({ lang }: { lang: Lang }) {
   const ready = useSyncExternalStore(subscribe, () => true, () => false);
   const other: Lang = lang === "ru" ? "en" : "ru";
-  const href = `/${other}`;
+  const href = `/${other}/demos`;
   const router = useRouter();
 
   function onClick(e: MouseEvent<HTMLAnchorElement>) {

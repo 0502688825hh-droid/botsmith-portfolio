@@ -48,7 +48,7 @@ export const en: Dict = {
     items: [
       {
         id: "lead-radar",
-        result: "Over 70 relevant orders every day, with no manual searching.",
+        result: "Over 100 relevant orders every day, with no manual searching.",
         published: true,
         title: "Lead Radar — project leads delivered to Telegram",
         problem:
@@ -60,7 +60,7 @@ export const en: Dict = {
       },
       {
         id: "mp-pulse",
-        result: "Three seller accounts, full reports and ad management in one bot. Revenue grew by 80%.",
+        result: "Three seller accounts, full reports and ad management in one bot. Revenue grew by 87%.",
         published: true,
         title: "Store pulse for Wildberries and Ozon sellers",
         problem:
@@ -325,7 +325,7 @@ export const en: Dict = {
     ],
     cards: [
       { title: "Turnkey VPS", text: "I pick an affordable server and set up Docker, HTTPS and security. The server is yours, so are the keys." },
-      { title: "Proxy and API access", text: "Stable access to Telegram, AI and marketplace APIs even where they are blocked." },
+      { title: "Proxy and API access", text: "Fast and stable site and API: caching, protection, reverse proxy." },
       { title: "Zero-downtime deploys", text: "Updates ship with one command and your customers never notice." },
       { title: "Monitoring and alerts", text: "If the bot goes down or the disk fills up, I get a Telegram alert before you notice." },
       { title: "Integrations", text: "CRM, spreadsheets, payments, marketplaces, messengers. Data flows where it’s needed." },

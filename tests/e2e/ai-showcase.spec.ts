@@ -4,7 +4,7 @@ import { en } from "../../content/en";
 import { ROLES, MAX_USER_TURNS } from "../../content/roles";
 
 test("role chat: switch business and tone, suggestion and typed message get replies", async ({ page }) => {
-  await page.goto("/ru#chat");
+  await page.goto("/ru/demos#chat");
   const chat = page.getByTestId("role-chat");
   await chat.getByRole("button", { name: ru.roleChat.roles[1] }).click();
   await chat.getByRole("button", { name: ru.roleChat.tones[1] }).click();
@@ -25,7 +25,7 @@ test("role chat: switch business and tone, suggestion and typed message get repl
 });
 
 test("role chat stops after the message limit", async ({ page }) => {
-  await page.goto("/en#chat");
+  await page.goto("/en/demos#chat");
   const chat = page.getByTestId("role-chat");
   await chat.getByRole("button", { name: en.roleChat.tones[2] }).click();
   const input = chat.getByLabel(en.roleChat.placeholder);
@@ -39,7 +39,7 @@ test("role chat stops after the message limit", async ({ page }) => {
 });
 
 test("infrastructure diagram and AI catalog with Telegram links", async ({ page }) => {
-  await page.goto("/ru");
+  await page.goto("/ru/demos");
   await expect(page.getByTestId("infra-diagram")).toBeVisible();
   for (const col of ru.infra.columns) await expect(page.getByTestId("infra-diagram")).toContainText(col.title);
   const cards = page.getByTestId("ai-service");
@@ -51,6 +51,6 @@ test("infrastructure diagram and AI catalog with Telegram links", async ({ page 
 });
 
 test("hero has a 3D canvas on desktop", async ({ page }) => {
-  await page.goto("/en");
+  await page.goto("/en/demos");
   await expect(page.getByTestId("hero-3d")).toBeAttached({ timeout: 15_000 });
 });

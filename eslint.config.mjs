@@ -12,6 +12,10 @@ const eslintConfig = defineConfig([
     "out/**",
     "build/**",
     "next-env.d.ts",
+    // Approved static design and its scripts (copied as-is).
+    "docs/new-design/**",
+    "public/nd/**",
+    "lib/site/pages.gen.ts",
   ]),
 ]);
 

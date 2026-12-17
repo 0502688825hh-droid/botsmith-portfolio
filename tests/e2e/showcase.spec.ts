@@ -1,7 +1,7 @@
 import { expect, test } from "@playwright/test";
 
 test("solutions filter and project estimate", async ({ page }) => {
-  await page.goto("/ru");
+  await page.goto("/ru/demos");
   const section = page.locator("#solutions");
   await expect(section).toBeVisible();
   await expect(section.getByText("Пример решения")).toHaveCount(8);
@@ -22,7 +22,7 @@ test("solutions filter and project estimate", async ({ page }) => {
 test("regional quote, empty selection and reduced motion on mobile", async ({ page }) => {
   await page.setViewportSize({ width: 390, height: 844 });
   await page.emulateMedia({ reducedMotion: "reduce" });
-  await page.goto("/en");
+  await page.goto("/en/demos");
   await expect(page.getByText("Booked! I’ll send a reminder.")).toBeVisible();
   const calc = page.locator("#estimate");
   await calc.getByRole("combobox").selectOption("2");

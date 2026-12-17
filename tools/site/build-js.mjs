@@ -23,7 +23,8 @@ for (const f of FILES) {
       missing++;
       continue;
     }
-    en = en.split(from).join(to);
+    const safe = /['"`]/.test(from) ? to : to.replace(/'/g, "\u2019").replace(/"([^"]*)"/g, "\u201c$1\u201d").replace(/"/g, "\u201d");
+    en = en.split(from).join(safe);
   }
   fs.writeFileSync(path.join(ROOT, "public/nd/en", f), en);
   const left = (en.match(/[А-Яа-яЁё]+/g) ?? []).length;
