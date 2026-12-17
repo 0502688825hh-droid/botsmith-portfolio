@@ -6,7 +6,7 @@ export const en: Record<string, string> = {
   "c.2": "Wildberries & Ozon Analytics in Telegram",
   "c.3": "All solutions",
   "c.4": "Home",
-  "c.5": "from $100",
+  "c.5": "from $110",
   "c.6": "price",
   "c.7": "7–10 days",
   "c.8": "timeline",
@@ -24,10 +24,10 @@ export const en: Record<string, string> = {
   "c.20": "What it costs",
   "c.21": "Custom flow, copy, launch, and testing.",
   "c.22": "Spreadsheet or CRM sync",
-  "c.23": "from $100",
+  "c.23": "from $70",
   "c.24": "If data needs to flow further.",
   "c.25": "Server & monitoring",
-  "c.26": "from $100",
+  "c.26": "from $45",
   "c.27": "So everything runs without your computer.",
   "c.28": "FAQ",
   "c.29": "I'll show you on your business",
@@ -68,7 +68,7 @@ export const en: Record<string, string> = {
   "c.64": "Server Setup & Hardening",
   "c.65": "Website Speed Optimization",
   "c.66": "Botsmith. Bots, websites, and automation for business",
-  "c.67": "from $100",
+  "c.67": "from $150",
   "c.68": "7–14 days",
   "c.69": "Example: company, prices, and dates are fictional. The chat is live—try messaging the bot.",
   "c.70": "Tomorrow, 10:00 AM",
@@ -83,7 +83,7 @@ export const en: Record<string, string> = {
   "c.79": "R",
   "c.80": "from $60",
   "c.81": "Tomorrow, 4:00 PM",
-  "c.82": "from $100",
+  "c.82": "from $40",
   "c.83": "2–4 days",
   "c.84": "initial audit",
   "c.85": "Discuss your task",
@@ -165,8 +165,8 @@ export const en: Record<string, string> = {
   "404.4": "Back to home",
 
   // analitika-wildberries-ozon
-  "analitika-wildberries-ozon.1": "Wildberries & Ozon Analytics in Telegram, from $100",
-  "analitika-wildberries-ozon.2": "A bot pulls orders, ad spend, prices, and unit costs from Wildberries and Ozon and sends a digest to Telegram. From $100 in 7–10 days.",
+  "analitika-wildberries-ozon.1": "Wildberries & Ozon Analytics in Telegram, from $110",
+  "analitika-wildberries-ozon.2": "A bot pulls orders, ad spend, prices, and unit costs from Wildberries and Ozon and sends a digest to Telegram. From $110 in 7–10 days.",
   "analitika-wildberries-ozon.3": "Is this safe for my seller account?",
   "analitika-wildberries-ozon.4": "The bot uses official APIs. Read-only keys are enough for reports, so it can't change anything.",
   "analitika-wildberries-ozon.5": "How many accounts can I connect?",
@@ -205,8 +205,8 @@ export const en: Record<string, string> = {
   "analitika-wildberries-ozon.38": "Factored into every SKU calculation",
 
   // avtomatizaciya-biznes-processov
-  "avtomatizaciya-biznes-processov.1": "Turnkey Business Process Automation, from $100",
-  "avtomatizaciya-biznes-processov.2": "I connect your website, CRM, spreadsheets, inventory, email, and messengers. Documents, reminders, and reports run themselves. From $100.",
+  "avtomatizaciya-biznes-processov.1": "Turnkey Business Process Automation, from $150",
+  "avtomatizaciya-biznes-processov.2": "I connect your website, CRM, spreadsheets, inventory, email, and messengers. Documents, reminders, and reports run themselves. From $150.",
   "avtomatizaciya-biznes-processov.3": "How is this different from no-code builders?",
   "avtomatizaciya-biznes-processov.4": "Builders are great for simple flows. Once you have custom rules, high volume, or steep monthly fees, custom automation pays off. I'll price both options.",
   "avtomatizaciya-biznes-processov.5": "What if a tool has no API?",
@@ -542,8 +542,8 @@ export const en: Record<string, string> = {
   "bot-dlya-max.57": "Edit once, works everywhere",
 
   // bot-dlya-nedvizhimosti
-  "bot-dlya-nedvizhimosti.1": "Real Estate Agency & Realtor Bot, from $100",
-  "bot-dlya-nedvizhimosti.2": "Telegram bot for real estate: qualifies inquiries, matches listings from your database, books viewings, and hands off to a realtor. From $100.",
+  "bot-dlya-nedvizhimosti.1": "Real Estate Agency & Realtor Bot, from $150",
+  "bot-dlya-nedvizhimosti.2": "Telegram bot for real estate: qualifies inquiries, matches listings from your database, books viewings, and hands off to a realtor. From $150.",
   "bot-dlya-nedvizhimosti.3": "Why does pricing start at $500?",
   "bot-dlya-nedvizhimosti.4": "This requires a listing database, filters, and a viewing calendar. If you only need an intake form without matching, a $300 bot is enough.",
   "bot-dlya-nedvizhimosti.5": "Where does the bot pull listings from?",
@@ -1065,7 +1065,7 @@ export const en: Record<string, string> = {
   "bot-dlya-yurista.55": "Bot delivers them to channel subscribers",
 
   // bot-po-zakonu-152-fz
-  "bot-po-zakonu-152-fz.1": "Compliant Bot: Personal Data & Russia's 152-FZ, from $100",
+  "bot-po-zakonu-152-fz.1": "Compliant Bot: Personal Data & Russia's 152-FZ, from $40",
   "bot-po-zakonu-152-fz.2": "Bot and website audit: where the database sits, consent and notifications, what goes to AI. Why a server in Kazakhstan doesn't solve it.",
   "bot-po-zakonu-152-fz.3": "What are the fines in Russia?",
   "bot-po-zakonu-152-fz.4": "As of December 2026, storing Russian citizens' data abroad on collection carries fines of 1–6M RUB for companies and sole proprietors, higher for repeat offenses. Missing Roskomnadzor notification is 100–300k RUB. Exact amounts depend on the case—ask a lawyer.",
@@ -1195,8 +1195,8 @@ export const en: Record<string, string> = {
   "ezhednevnye-otchety-i-ekonomiya.63": "If it has an API or export.",
 
   // ii-assistent-dlya-sayta
-  "ii-assistent-dlya-sayta.1": "Turnkey AI Website Assistant, from $100",
-  "ii-assistent-dlya-sayta.2": "AI assistant for your website: answers visitors from your docs, collects contacts, and hands off to a human when unsure. From $100 in 5–10 days.",
+  "ii-assistent-dlya-sayta.1": "Turnkey AI Website Assistant, from $110",
+  "ii-assistent-dlya-sayta.2": "AI assistant for your website: answers visitors from your docs, collects contacts, and hands off to a human when unsure. From $110 in 5–10 days.",
   "ii-assistent-dlya-sayta.3": "AI makes mistakes—how do you handle that?",
   "ii-assistent-dlya-sayta.4": "It does. That's why it only answers from your knowledge base, cites the source, and pulls prices and terms from an approved list. We test it on your real questions before launch.",
   "ii-assistent-dlya-sayta.5": "Per-reply model usage plus server. I set a hard monthly cap so your bill never spikes unexpectedly.",
@@ -1256,8 +1256,8 @@ export const en: Record<string, string> = {
   "ii-assistent-dlya-sayta.59": "Contact and transcript go straight to your rep.",
 
   // ii-sotrudniki
-  "ii-sotrudniki.1": "AI Employees for Business Instead of Hiring, from $100",
-  "ii-sotrudniki.2": "AI front desk, lead manager, support, and analyst for your business: what they handle, what stays human, and what it saves. From $100.",
+  "ii-sotrudniki.1": "AI Employees for Business Instead of Hiring, from $110",
+  "ii-sotrudniki.2": "AI front desk, lead manager, support, and analyst for your business: what they handle, what stays human, and what it saves. From $110.",
   "ii-sotrudniki.3": "Can it fully replace a staff member?",
   "ii-sotrudniki.4": "An entire role rarely; most of the routine work often. The honest setup: AI handles repetitive tasks, one person reviews and handles edge cases. Don't lay anyone off before testing in production.",
   "ii-sotrudniki.5": "Who is responsible if AI makes a mistake?",
@@ -1349,7 +1349,7 @@ export const en: Record<string, string> = {
   "home.25": "Social media content",
   "home.26": "Prepares topics, copy, and visuals tailored to your business.",
   "home.27": "Server, launch, and monitoring",
-  "home.28": "Deploys your project and alerts you if anything breaks.",
+  "home.28": "Telegram, AI and marketplaces keep working without interruptions: dedicated proxies, backup routes and 24/7 monitoring. If one route goes down, the bot switches to another, and you hear about it first.",
   "home.29": "Process audit & AI roadmap",
   "home.30": "What to hand off to AI, what it pays back, and where to start.",
   "home.31": "Bot personal-data compliance audit",
@@ -1561,8 +1561,8 @@ export const en: Record<string, string> = {
   "resheniya.7": "Tell me what you do. If you don't need a bot, I'll say so.",
 
   // sayt-s-3d-i-animaciey
-  "sayt-s-3d-i-animaciey.1": "Turnkey 3D & Animated Website, from $100",
-  "sayt-s-3d-i-animaciey.2": "Landing page with 3D scenes, smooth transitions, and a lead form. Fast on mobile, built for search. From $100 in 5–10 days.",
+  "sayt-s-3d-i-animaciey.1": "Turnkey 3D & Animated Website, from $110",
+  "sayt-s-3d-i-animaciey.2": "Landing page with 3D scenes, smooth transitions, and a lead form. Fast on mobile, built for search. From $110 in 5–10 days.",
   "sayt-s-3d-i-animaciey.3": "Won't 3D slow the site down?",
   "sayt-s-3d-i-animaciey.4": "Text renders immediately; 3D loads right behind it. On older devices, quality scales down automatically.",
   "sayt-s-3d-i-animaciey.5": "A quick overview of your business, prices, and photos if you have them. I'll handle the copy and 3D scenes.",
@@ -1653,12 +1653,12 @@ export const en: Record<string, string> = {
   "skolko-stoit-telegram-bot.43": "AI Assistant",
   "skolko-stoit-telegram-bot.44": "Understands free text, answers from your materials.",
   "skolko-stoit-telegram-bot.45": "Bot + Website bundle",
-  "skolko-stoit-telegram-bot.46": "from $100",
+  "skolko-stoit-telegram-bot.46": "from $190",
   "skolko-stoit-telegram-bot.47": "Priced as two deliverables, zero bundle markup.",
 
   // uskorenie-sayta
-  "uskorenie-sayta.1": "Website Speed Optimization: Cache, CDN & Reverse Proxy, from $100",
-  "uskorenie-sayta.2": "Speed up your site: reverse proxy, caching, CDN, image compression, edge hosting. Measured before and after. From $100.",
+  "uskorenie-sayta.1": "Website Speed Optimization: Cache, CDN & Reverse Proxy, from $40",
+  "uskorenie-sayta.2": "Speed up your site: reverse proxy, caching, CDN, image compression, edge hosting. Measured before and after. From $40.",
   "uskorenie-sayta.3": "Will a proxy help open blocked websites?",
   "uskorenie-sayta.4": "No, different thing. Here the proxy sits in front of your site to speed it up. I don't set up censorship-bypass proxies—advertising those is fined in Russia.",
   "uskorenie-sayta.5": "How much faster will it get?",
@@ -1723,7 +1723,7 @@ export const en: Record<string, string> = {
 
   // vnedrenie-ii-v-biznes
   "vnedrenie-ii-v-biznes.1": "AI Adoption for Business: Where to Start & What It Costs",
-  "vnedrenie-ii-v-biznes.2": "Process audit, prioritized AI roadmap, ROI math, and a 2–3 week pilot. Zero buzzwords. Audit from $100.",
+  "vnedrenie-ii-v-biznes.2": "Process audit, prioritized AI roadmap, ROI math, and a 2–3 week pilot. Zero buzzwords. Audit from $40.",
   "vnedrenie-ii-v-biznes.3": "What do I get from the audit?",
   "vnedrenie-ii-v-biznes.4": "A process table with hours spent, risk level, automation cost, and payback period. It's yours to keep even if you build with someone else.",
   "vnedrenie-ii-v-biznes.5": "Do we need to train staff?",
@@ -1783,8 +1783,8 @@ export const en: Record<string, string> = {
   "vnedrenie-ii-v-biznes.59": "On your actual tasks, with a cheat sheet.",
 
   // zashchita-i-nastroyka-serverov
-  "zashchita-i-nastroyka-serverov.1": "Turnkey Server Setup & Hardening, from $100",
-  "zashchita-i-nastroyka-serverov.2": "Server setup for your site and bot: closed ports, key-based SSH, backups, updates, access logs, and alerts. From $100.",
+  "zashchita-i-nastroyka-serverov.1": "Turnkey Server Setup & Hardening, from $45",
+  "zashchita-i-nastroyka-serverov.2": "Server setup for your site and bot: closed ports, key-based SSH, backups, updates, access logs, and alerts. From $45.",
   "zashchita-i-nastroyka-serverov.3": "Do you guarantee we won't get hacked?",
   "zashchita-i-nastroyka-serverov.4": "No, and nobody honestly can. The goal is to close common holes, spot trouble early, and recover fast.",
   "zashchita-i-nastroyka-serverov.5": "Will you see our client data?",
@@ -1848,8 +1848,8 @@ export const en: Record<string, string> = {
   "zashchita-i-nastroyka-serverov.63": "With verification and a rollback plan.",
 
   // zayavki-v-crm-i-telegram
-  "zayavki-v-crm-i-telegram.1": "Website Leads to CRM, Sheet & Telegram, from $100",
-  "zayavki-v-crm-i-telegram.2": "Lead routing: website, messengers, marketplaces, and email in one place. Instant Telegram alerts, synced to CRM or spreadsheet. From $100 in 2–5 days.",
+  "zayavki-v-crm-i-telegram.1": "Website Leads to CRM, Sheet & Telegram, from $70",
+  "zayavki-v-crm-i-telegram.2": "Lead routing: website, messengers, marketplaces, and email in one place. Instant Telegram alerts, synced to CRM or spreadsheet. From $70 in 2–5 days.",
   "zayavki-v-crm-i-telegram.3": "Do I even need a CRM?",
   "zayavki-v-crm-i-telegram.4": "If you get under 20 leads a week and have one rep, a spreadsheet is enough. A CRM makes sense once you have more people and stages.",
   "zayavki-v-crm-i-telegram.5": "Which CRMs do you work with?",
