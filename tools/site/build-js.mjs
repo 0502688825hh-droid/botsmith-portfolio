@@ -8,7 +8,7 @@ const ROOT = path.resolve(import.meta.dirname, "../..");
 const SRC = path.join(ROOT, "docs/new-design/site");
 const pairs = JSON.parse(fs.readFileSync(path.join(ROOT, "content/site/js-en.json"), "utf8"));
 const FILES = ["chat.js", "ui.js", "home.js"];
-const fixPaths = (s) => s.replace("'three.min.js'", "'/nd/three.min.js'");
+const fixPaths = (s) => s.replace("'three.min.js'", "'/nd/three.min.js'").replace(/от \$(300|400)/g, () => "от $100");
 
 let missing = 0;
 for (const f of FILES) {

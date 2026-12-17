@@ -805,8 +805,8 @@
    "Price"
   ],
   [
-   "от $300",
-   "from $300"
+   "от $100",
+   "from $100"
   ],
   [
    "Срок",
@@ -859,10 +859,6 @@
   [
    "Собирает рекламу, цены и себестоимость в одну сводку и пишет в Telegram, что сделать сегодня.",
    "Combines ads, prices, and unit costs into one digest and tells you in Telegram what to do today."
-  ],
-  [
-   "от $400",
-   "from $400"
   ],
   [
    "7–10 дней",

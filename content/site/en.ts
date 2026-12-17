@@ -6,7 +6,7 @@ export const en: Record<string, string> = {
   "c.2": "Wildberries & Ozon Analytics in Telegram",
   "c.3": "All solutions",
   "c.4": "Home",
-  "c.5": "from $400",
+  "c.5": "from $100",
   "c.6": "price",
   "c.7": "7–10 days",
   "c.8": "timeline",
@@ -24,7 +24,7 @@ export const en: Record<string, string> = {
   "c.20": "What it costs",
   "c.21": "Custom flow, copy, launch, and testing.",
   "c.22": "Spreadsheet or CRM sync",
-  "c.23": "from $200",
+  "c.23": "from $100",
   "c.24": "If data needs to flow further.",
   "c.25": "Server & monitoring",
   "c.26": "from $100",
@@ -68,13 +68,13 @@ export const en: Record<string, string> = {
   "c.64": "Server Setup & Hardening",
   "c.65": "Website Speed Optimization",
   "c.66": "Botsmith. Bots, websites, and automation for business",
-  "c.67": "from $500",
+  "c.67": "from $100",
   "c.68": "7–14 days",
   "c.69": "Example: company, prices, and dates are fictional. The chat is live—try messaging the bot.",
   "c.70": "Tomorrow, 10:00 AM",
   "c.71": "Tomorrow, 3:00 PM",
   "c.72": "Calculate with your numbers",
-  "c.73": "from $300",
+  "c.73": "from $100",
   "c.74": "5–7 days",
   "c.75": "B",
   "c.76": "Today, 6:00 PM",
@@ -83,7 +83,7 @@ export const en: Record<string, string> = {
   "c.79": "R",
   "c.80": "from $60",
   "c.81": "Tomorrow, 4:00 PM",
-  "c.82": "from $150",
+  "c.82": "from $100",
   "c.83": "2–4 days",
   "c.84": "initial audit",
   "c.85": "Discuss your task",
@@ -165,8 +165,8 @@ export const en: Record<string, string> = {
   "404.4": "Back to home",
 
   // analitika-wildberries-ozon
-  "analitika-wildberries-ozon.1": "Wildberries & Ozon Analytics in Telegram, from $400",
-  "analitika-wildberries-ozon.2": "A bot pulls orders, ad spend, prices, and unit costs from Wildberries and Ozon and sends a digest to Telegram. From $400 in 7–10 days.",
+  "analitika-wildberries-ozon.1": "Wildberries & Ozon Analytics in Telegram, from $100",
+  "analitika-wildberries-ozon.2": "A bot pulls orders, ad spend, prices, and unit costs from Wildberries and Ozon and sends a digest to Telegram. From $100 in 7–10 days.",
   "analitika-wildberries-ozon.3": "Is this safe for my seller account?",
   "analitika-wildberries-ozon.4": "The bot uses official APIs. Read-only keys are enough for reports, so it can't change anything.",
   "analitika-wildberries-ozon.5": "How many accounts can I connect?",
@@ -205,8 +205,8 @@ export const en: Record<string, string> = {
   "analitika-wildberries-ozon.38": "Factored into every SKU calculation",
 
   // avtomatizaciya-biznes-processov
-  "avtomatizaciya-biznes-processov.1": "Turnkey Business Process Automation, from $500",
-  "avtomatizaciya-biznes-processov.2": "I connect your website, CRM, spreadsheets, inventory, email, and messengers. Documents, reminders, and reports run themselves. From $500.",
+  "avtomatizaciya-biznes-processov.1": "Turnkey Business Process Automation, from $100",
+  "avtomatizaciya-biznes-processov.2": "I connect your website, CRM, spreadsheets, inventory, email, and messengers. Documents, reminders, and reports run themselves. From $100.",
   "avtomatizaciya-biznes-processov.3": "How is this different from no-code builders?",
   "avtomatizaciya-biznes-processov.4": "Builders are great for simple flows. Once you have custom rules, high volume, or steep monthly fees, custom automation pays off. I'll price both options.",
   "avtomatizaciya-biznes-processov.5": "What if a tool has no API?",
@@ -270,7 +270,7 @@ export const en: Record<string, string> = {
   "avtomatizaciya-biznes-processov.63": "Activity log and failure alerts.",
 
   // bot-dlya-arendy-avto-i-baykov
-  "bot-dlya-arendy-avto-i-baykov.1": "Car & Bike Rental Bot, from $300",
+  "bot-dlya-arendy-avto-i-baykov.1": "Car & Bike Rental Bot, from $100",
   "bot-dlya-arendy-avto-i-baykov.2": "Telegram bot for car and bike rentals: shows available vehicles, calculates multi-day rates, takes bookings, and reminds about returns.",
   "bot-dlya-arendy-avto-i-baykov.3": "How should we handle client documents?",
   "bot-dlya-arendy-avto-i-baykov.4": "The bot can ask for a license photo, but it must be stored carefully and not kept long. What you collect depends on local laws.",
@@ -331,8 +331,8 @@ export const en: Record<string, string> = {
   "bot-dlya-arendy-avto-i-baykov.59": "The bot offers an extension and shows the total",
 
   // bot-dlya-avtoservisa
-  "bot-dlya-avtoservisa.1": "Auto Shop Bot: Booking & Repair Status, from $300",
-  "bot-dlya-avtoservisa.2": "Telegram bot for auto shops: books diagnostics, sends estimates for approval, and notifies when the car is ready. From $300 in 5–7 days.",
+  "bot-dlya-avtoservisa.1": "Auto Shop Bot: Booking & Repair Status, from $100",
+  "bot-dlya-avtoservisa.2": "Telegram bot for auto shops: books diagnostics, sends estimates for approval, and notifies when the car is ready. From $100 in 5–7 days.",
   "bot-dlya-avtoservisa.3": "Will the bot give an exact repair quote?",
   "bot-dlya-avtoservisa.4": "No, and it shouldn't. It quotes diagnostics and standard services from your price list; a mechanic gives the exact estimate after inspection.",
   "bot-dlya-avtoservisa.5": "Do we need a computer in the bay?",
@@ -369,8 +369,8 @@ export const en: Record<string, string> = {
   "bot-dlya-avtoservisa.36": "Bot messages when service is due",
 
   // bot-dlya-fitnes-kluba
-  "bot-dlya-fitnes-kluba.1": "Fitness Club & Studio Bot, from $300",
-  "bot-dlya-fitnes-kluba.2": "Telegram bot for gyms, yoga, and dance studios: class schedules, bookings, remaining passes, and win-back messages. From $300.",
+  "bot-dlya-fitnes-kluba.1": "Fitness Club & Studio Bot, from $100",
+  "bot-dlya-fitnes-kluba.2": "Telegram bot for gyms, yoga, and dance studios: class schedules, bookings, remaining passes, and win-back messages. From $100.",
   "bot-dlya-fitnes-kluba.3": "Do we still need a CRM?",
   "bot-dlya-fitnes-kluba.4": "A small studio can run on a spreadsheet + bot. If you already have a CRM, the bot becomes its client-facing front end.",
   "bot-dlya-fitnes-kluba.5": "Can we deduct a pass for late cancellations?",
@@ -425,8 +425,8 @@ export const en: Record<string, string> = {
   "bot-dlya-fitnes-kluba.54": "Next day the bot offers a membership",
 
   // bot-dlya-internet-magazina
-  "bot-dlya-internet-magazina.1": "Online Store Bot, from $300",
-  "bot-dlya-internet-magazina.2": "Telegram bot for e-commerce: helps pick products, answers shipping and return questions, and shows order status. From $300.",
+  "bot-dlya-internet-magazina.1": "Online Store Bot, from $100",
+  "bot-dlya-internet-magazina.2": "Telegram bot for e-commerce: helps pick products, answers shipping and return questions, and shows order status. From $100.",
   "bot-dlya-internet-magazina.3": "Why is a bot better than website live chat?",
   "bot-dlya-internet-magazina.4": "The thread isn't lost when the shopper closes the tab. You can reply tomorrow and they'll actually see it.",
   "bot-dlya-internet-magazina.5": "Can you connect it to my store?",
@@ -484,7 +484,7 @@ export const en: Record<string, string> = {
 
   // bot-dlya-max
   "bot-dlya-max.1": "Turnkey MAX Messenger Bot: Who Can Use It & Pricing",
-  "bot-dlya-max.2": "MAX messenger bot development: eligibility, moderation, and migration from Telegram. From $300 in 5–7 days.",
+  "bot-dlya-max.2": "MAX messenger bot development: eligibility, moderation, and migration from Telegram. From $100 in 5–7 days.",
   "bot-dlya-max.3": "Can I connect if my business isn't in Russia?",
   "bot-dlya-max.4": "As of December 2026, no: the platform works with Russian companies, sole proprietors, and self-employed individuals. Rules change, so we check before starting.",
   "bot-dlya-max.5": "Who owns the bot account?",
@@ -492,7 +492,7 @@ export const en: Record<string, string> = {
   "bot-dlya-max.7": "Will we have to shut down our Telegram bot?",
   "bot-dlya-max.8": "No. Both can run together and send leads to the same place.",
   "bot-dlya-max.9": "How much does migration cost?",
-  "bot-dlya-max.10": "Depends on the flow. A simple lead bot fits in $300; I'll review complex ones first.",
+  "bot-dlya-max.10": "Depends on the flow. A simple lead bot fits in $100; I'll review complex ones first.",
   "bot-dlya-max.11": "What if moderation rejects it?",
   "bot-dlya-max.12": "We fix the flagged issue and resubmit.",
   "bot-dlya-max.13": "/ MAX Messenger Bot",
@@ -542,8 +542,8 @@ export const en: Record<string, string> = {
   "bot-dlya-max.57": "Edit once, works everywhere",
 
   // bot-dlya-nedvizhimosti
-  "bot-dlya-nedvizhimosti.1": "Real Estate Agency & Realtor Bot, from $500",
-  "bot-dlya-nedvizhimosti.2": "Telegram bot for real estate: qualifies inquiries, matches listings from your database, books viewings, and hands off to a realtor. From $500.",
+  "bot-dlya-nedvizhimosti.1": "Real Estate Agency & Realtor Bot, from $100",
+  "bot-dlya-nedvizhimosti.2": "Telegram bot for real estate: qualifies inquiries, matches listings from your database, books viewings, and hands off to a realtor. From $100.",
   "bot-dlya-nedvizhimosti.3": "Why does pricing start at $500?",
   "bot-dlya-nedvizhimosti.4": "This requires a listing database, filters, and a viewing calendar. If you only need an intake form without matching, a $300 bot is enough.",
   "bot-dlya-nedvizhimosti.5": "Where does the bot pull listings from?",
@@ -602,8 +602,8 @@ export const en: Record<string, string> = {
   "bot-dlya-nedvizhimosti.58": "Clear count of how many people viewed the listing",
 
   // bot-dlya-onlayn-shkoly
-  "bot-dlya-onlayn-shkoly.1": "Online School & Course Bot, from $300",
-  "bot-dlya-onlayn-shkoly.2": "Telegram bot for online schools: explains courses, books trial lessons, delivers materials, and sends class reminders. From $300.",
+  "bot-dlya-onlayn-shkoly.1": "Online School & Course Bot, from $100",
+  "bot-dlya-onlayn-shkoly.2": "Telegram bot for online schools: explains courses, books trial lessons, delivers materials, and sends class reminders. From $100.",
   "bot-dlya-onlayn-shkoly.3": "We already have an LMS—why add a bot?",
   "bot-dlya-onlayn-shkoly.4": "Students open an LMS once a week, but check Telegram all day. The bot reminds them and brings them back to class.",
   "bot-dlya-onlayn-shkoly.5": "Can AI grade homework?",
@@ -660,8 +660,8 @@ export const en: Record<string, string> = {
   "bot-dlya-onlayn-shkoly.56": "All materials one tap away",
 
   // bot-dlya-otelya
-  "bot-dlya-otelya.1": "Hotel & Guesthouse Bot, from $300",
-  "bot-dlya-otelya.2": "Telegram bot for hotels: answers guest questions, shows rooms and rates, takes direct bookings, and upsells services. From $300 in 5–7 days.",
+  "bot-dlya-otelya.1": "Hotel & Guesthouse Bot, from $100",
+  "bot-dlya-otelya.2": "Telegram bot for hotels: answers guest questions, shows rooms and rates, takes direct bookings, and upsells services. From $100 in 5–7 days.",
   "bot-dlya-otelya.3": "Does it sync with Booking.com and OTAs?",
   "bot-dlya-otelya.4": "Usually not directly—that's what a channel manager does. If yours has an API, the bot pulls availability from it.",
   "bot-dlya-otelya.5": "What if I only have five rooms?",
@@ -717,8 +717,8 @@ export const en: Record<string, string> = {
   "bot-dlya-otelya.55": "Guest messages the bot, staff sees it right away",
 
   // bot-dlya-restorana
-  "bot-dlya-restorana.1": "Restaurant Bot: Table Bookings & Pre-Orders, from $300",
-  "bot-dlya-restorana.2": "Telegram bot for restaurants and cafes: books tables, takes pre-orders, shows the menu, and collects feedback. From $300 in 5–7 days.",
+  "bot-dlya-restorana.1": "Restaurant Bot: Table Bookings & Pre-Orders, from $100",
+  "bot-dlya-restorana.2": "Telegram bot for restaurants and cafes: books tables, takes pre-orders, shows the menu, and collects feedback. From $100 in 5–7 days.",
   "bot-dlya-restorana.3": "Will this replace delivery apps?",
   "bot-dlya-restorana.4": "No. High-volume delivery needs POS and courier dispatch in one system. A bot shines for table bookings, pickup, and pre-orders.",
   "bot-dlya-restorana.5": "Can it connect to our POS?",
@@ -774,8 +774,8 @@ export const en: Record<string, string> = {
   "bot-dlya-restorana.55": "Guest builds the order, you approve the total",
 
   // bot-dlya-salona-krasoty
-  "bot-dlya-salona-krasoty.1": "Beauty Salon Booking Bot, Telegram, from $300",
-  "bot-dlya-salona-krasoty.2": "Telegram bot for beauty salons: shows open slots, books with the right stylist, and sends visit reminders. From $300 in 5–7 days.",
+  "bot-dlya-salona-krasoty.1": "Beauty Salon Booking Bot, Telegram, from $100",
+  "bot-dlya-salona-krasoty.2": "Telegram bot for beauty salons: shows open slots, books with the right stylist, and sends visit reminders. From $100 in 5–7 days.",
   "bot-dlya-salona-krasoty.3": "We already use a booking app—will this replace it?",
   "bot-dlya-salona-krasoty.4": "Not necessarily. If your app has an open API, the bot pulls availability from it. If not, we connect a spreadsheet.",
   "bot-dlya-salona-krasoty.5": "Can we require a deposit?",
@@ -813,8 +813,8 @@ export const en: Record<string, string> = {
   "bot-dlya-salona-krasoty.37": "Reminder arrives right on time",
 
   // bot-dlya-stomatologii
-  "bot-dlya-stomatologii.1": "Dental Clinic Bot: Booking & Pricing, from $300",
-  "bot-dlya-stomatologii.2": "Telegram bot for dental clinics: quotes prices from your fee schedule, books appointments, and sends reminders. From $300 in 5–7 days.",
+  "bot-dlya-stomatologii.1": "Dental Clinic Bot: Booking & Pricing, from $100",
+  "bot-dlya-stomatologii.2": "Telegram bot for dental clinics: quotes prices from your fee schedule, books appointments, and sends reminders. From $100 in 5–7 days.",
   "bot-dlya-stomatologii.3": "Will the bot give medical advice?",
   "bot-dlya-stomatologii.4": "No. By rule, it only covers services and prices, and hands anything medical to a doctor or front desk.",
   "bot-dlya-stomatologii.5": "How do you handle patient data?",
@@ -852,8 +852,8 @@ export const en: Record<string, string> = {
   "bot-dlya-stomatologii.37": "Bot reminds about routine checkups",
 
   // bot-dlya-turagentstva
-  "bot-dlya-turagentstva.1": "Turnkey Travel Agency Telegram Bot, from $300",
-  "bot-dlya-turagentstva.2": "Telegram bot for travel agencies and tours: answers on dates, prices, and spots, collects bookings, and sends ready leads. From $300 in 5–7 days.",
+  "bot-dlya-turagentstva.1": "Turnkey Travel Agency Telegram Bot, from $100",
+  "bot-dlya-turagentstva.2": "Telegram bot for travel agencies and tours: answers on dates, prices, and spots, collects bookings, and sends ready leads. From $100 in 5–7 days.",
   "bot-dlya-turagentstva.3": "Can the bot take deposits?",
   "bot-dlya-turagentstva.4": "Yes, if your payment provider supports it. Otherwise the bot sends payment details and a manager confirms. Payment integration is scoped separately.",
   "bot-dlya-turagentstva.5": "Does it work on WhatsApp?",
@@ -892,7 +892,7 @@ export const en: Record<string, string> = {
 
   // bot-dlya-uborki-i-remonta
   "bot-dlya-uborki-i-remonta.1": "Cleaning, Repair & Field Service Bot",
-  "bot-dlya-uborki-i-remonta.2": "Telegram bot for cleaning, repairs, and field techs: estimates price ranges, collects photos and addresses, and schedules visits. From $300.",
+  "bot-dlya-uborki-i-remonta.2": "Telegram bot for cleaning, repairs, and field techs: estimates price ranges, collects photos and addresses, and schedules visits. From $100.",
   "bot-dlya-uborki-i-remonta.3": "Will the bot quote an exact price?",
   "bot-dlya-uborki-i-remonta.4": "It gives a range and states clearly that the tech confirms the final price. Fewer arguments on site.",
   "bot-dlya-uborki-i-remonta.5": "How do technicians get jobs?",
@@ -950,8 +950,8 @@ export const en: Record<string, string> = {
   "bot-dlya-uborki-i-remonta.57": "A month later the bot offers another clean",
 
   // bot-dlya-vetkliniki-i-gruminga
-  "bot-dlya-vetkliniki-i-gruminga.1": "Vet Clinic & Grooming Bot, from $300",
-  "bot-dlya-vetkliniki-i-gruminga.2": "Telegram bot for vet clinics and grooming salons: pet bookings, vaccine and grooming reminders, and visit prep. From $300.",
+  "bot-dlya-vetkliniki-i-gruminga.1": "Vet Clinic & Grooming Bot, from $100",
+  "bot-dlya-vetkliniki-i-gruminga.2": "Telegram bot for vet clinics and grooming salons: pet bookings, vaccine and grooming reminders, and visit prep. From $100.",
   "bot-dlya-vetkliniki-i-gruminga.3": "Will the bot advise on poisoning or emergencies?",
   "bot-dlya-vetkliniki-i-gruminga.4": "No. On red-flag symptoms, it immediately gives the on-call vet's number and 24/7 clinic address. You can't treat over chat.",
   "bot-dlya-vetkliniki-i-gruminga.5": "Can one owner track multiple pets?",
@@ -1008,8 +1008,8 @@ export const en: Record<string, string> = {
   "bot-dlya-vetkliniki-i-gruminga.56": "Owner gets them in chat and shares them",
 
   // bot-dlya-yurista
-  "bot-dlya-yurista.1": "Lawyer & Consultant Bot, from $300",
-  "bot-dlya-yurista.2": "Telegram bot for lawyers, accountants, and consultants: gathers case details and documents, books consultations. From $300 in 5–7 days.",
+  "bot-dlya-yurista.1": "Lawyer & Consultant Bot, from $100",
+  "bot-dlya-yurista.2": "Telegram bot for lawyers, accountants, and consultants: gathers case details and documents, books consultations. From $100 in 5–7 days.",
   "bot-dlya-yurista.3": "Will the bot give legal advice?",
   "bot-dlya-yurista.4": "No. It gathers intake details and explains how you work. Legal judgment stays strictly with you.",
   "bot-dlya-yurista.5": "How confidential is this?",
@@ -1065,7 +1065,7 @@ export const en: Record<string, string> = {
   "bot-dlya-yurista.55": "Bot delivers them to channel subscribers",
 
   // bot-po-zakonu-152-fz
-  "bot-po-zakonu-152-fz.1": "Compliant Bot: Personal Data & Russia's 152-FZ, from $150",
+  "bot-po-zakonu-152-fz.1": "Compliant Bot: Personal Data & Russia's 152-FZ, from $100",
   "bot-po-zakonu-152-fz.2": "Bot and website audit: where the database sits, consent and notifications, what goes to AI. Why a server in Kazakhstan doesn't solve it.",
   "bot-po-zakonu-152-fz.3": "What are the fines in Russia?",
   "bot-po-zakonu-152-fz.4": "As of December 2026, storing Russian citizens' data abroad on collection carries fines of 1–6M RUB for companies and sole proprietors, higher for repeat offenses. Missing Roskomnadzor notification is 100–300k RUB. Exact amounts depend on the case—ask a lawyer.",
@@ -1130,8 +1130,8 @@ export const en: Record<string, string> = {
   "bot-po-zakonu-152-fz.63": "Separate, at your lawyer's rate.",
 
   // ezhednevnye-otchety-i-ekonomiya
-  "ezhednevnye-otchety-i-ekonomiya.1": "Daily Business Reports in Telegram, from $300",
-  "ezhednevnye-otchety-i-ekonomiya.2": "Automated daily digest: revenue, leads, ad spend, hours saved. Delivered to your messenger morning and night. From $300.",
+  "ezhednevnye-otchety-i-ekonomiya.1": "Daily Business Reports in Telegram, from $100",
+  "ezhednevnye-otchety-i-ekonomiya.2": "Automated daily digest: revenue, leads, ad spend, hours saved. Delivered to your messenger morning and night. From $100.",
   "ezhednevnye-otchety-i-ekonomiya.3": "How do you calculate savings?",
   "ezhednevnye-otchety-i-ekonomiya.4": "We take how long a task used to take, subtract how long it takes now with review, multiply by hourly cost, and subtract expenses. If it's negative, the report shows negative.",
   "ezhednevnye-otchety-i-ekonomiya.5": "Where does the \"before\" baseline come from?",
@@ -1195,8 +1195,8 @@ export const en: Record<string, string> = {
   "ezhednevnye-otchety-i-ekonomiya.63": "If it has an API or export.",
 
   // ii-assistent-dlya-sayta
-  "ii-assistent-dlya-sayta.1": "Turnkey AI Website Assistant, from $400",
-  "ii-assistent-dlya-sayta.2": "AI assistant for your website: answers visitors from your docs, collects contacts, and hands off to a human when unsure. From $400 in 5–10 days.",
+  "ii-assistent-dlya-sayta.1": "Turnkey AI Website Assistant, from $100",
+  "ii-assistent-dlya-sayta.2": "AI assistant for your website: answers visitors from your docs, collects contacts, and hands off to a human when unsure. From $100 in 5–10 days.",
   "ii-assistent-dlya-sayta.3": "AI makes mistakes—how do you handle that?",
   "ii-assistent-dlya-sayta.4": "It does. That's why it only answers from your knowledge base, cites the source, and pulls prices and terms from an approved list. We test it on your real questions before launch.",
   "ii-assistent-dlya-sayta.5": "Per-reply model usage plus server. I set a hard monthly cap so your bill never spikes unexpectedly.",
@@ -1256,8 +1256,8 @@ export const en: Record<string, string> = {
   "ii-assistent-dlya-sayta.59": "Contact and transcript go straight to your rep.",
 
   // ii-sotrudniki
-  "ii-sotrudniki.1": "AI Employees for Business Instead of Hiring, from $400",
-  "ii-sotrudniki.2": "AI front desk, lead manager, support, and analyst for your business: what they handle, what stays human, and what it saves. From $400.",
+  "ii-sotrudniki.1": "AI Employees for Business Instead of Hiring, from $100",
+  "ii-sotrudniki.2": "AI front desk, lead manager, support, and analyst for your business: what they handle, what stays human, and what it saves. From $100.",
   "ii-sotrudniki.3": "Can it fully replace a staff member?",
   "ii-sotrudniki.4": "An entire role rarely; most of the routine work often. The honest setup: AI handles repetitive tasks, one person reviews and handles edge cases. Don't lay anyone off before testing in production.",
   "ii-sotrudniki.5": "Who is responsible if AI makes a mistake?",
@@ -1323,7 +1323,7 @@ export const en: Record<string, string> = {
 
   // home
   "home.1": "Telegram Bots & Websites for Business, Botsmith",
-  "home.2": "I build Telegram bots, AI assistants, and 3D websites for business. Bots from $300 in 5–7 days. Free demo on your data first.",
+  "home.2": "I build Telegram bots, AI assistants, and 3D websites for business. Bots from $100 in 5–7 days. Free demo on your data first.",
   "home.3": "Telegram bots and websites for business",
   "home.4": "Free demo on your data in 1–2 days.",
   "home.5": "Telegram bots, AI assistants, websites, and automation for business.",
@@ -1561,8 +1561,8 @@ export const en: Record<string, string> = {
   "resheniya.7": "Tell me what you do. If you don't need a bot, I'll say so.",
 
   // sayt-s-3d-i-animaciey
-  "sayt-s-3d-i-animaciey.1": "Turnkey 3D & Animated Website, from $400",
-  "sayt-s-3d-i-animaciey.2": "Landing page with 3D scenes, smooth transitions, and a lead form. Fast on mobile, built for search. From $400 in 5–10 days.",
+  "sayt-s-3d-i-animaciey.1": "Turnkey 3D & Animated Website, from $100",
+  "sayt-s-3d-i-animaciey.2": "Landing page with 3D scenes, smooth transitions, and a lead form. Fast on mobile, built for search. From $100 in 5–10 days.",
   "sayt-s-3d-i-animaciey.3": "Won't 3D slow the site down?",
   "sayt-s-3d-i-animaciey.4": "Text renders immediately; 3D loads right behind it. On older devices, quality scales down automatically.",
   "sayt-s-3d-i-animaciey.5": "A quick overview of your business, prices, and photos if you have them. I'll handle the copy and 3D scenes.",
@@ -1653,12 +1653,12 @@ export const en: Record<string, string> = {
   "skolko-stoit-telegram-bot.43": "AI Assistant",
   "skolko-stoit-telegram-bot.44": "Understands free text, answers from your materials.",
   "skolko-stoit-telegram-bot.45": "Bot + Website bundle",
-  "skolko-stoit-telegram-bot.46": "from $700",
+  "skolko-stoit-telegram-bot.46": "from $100",
   "skolko-stoit-telegram-bot.47": "Priced as two deliverables, zero bundle markup.",
 
   // uskorenie-sayta
-  "uskorenie-sayta.1": "Website Speed Optimization: Cache, CDN & Reverse Proxy, from $150",
-  "uskorenie-sayta.2": "Speed up your site: reverse proxy, caching, CDN, image compression, edge hosting. Measured before and after. From $150.",
+  "uskorenie-sayta.1": "Website Speed Optimization: Cache, CDN & Reverse Proxy, from $100",
+  "uskorenie-sayta.2": "Speed up your site: reverse proxy, caching, CDN, image compression, edge hosting. Measured before and after. From $100.",
   "uskorenie-sayta.3": "Will a proxy help open blocked websites?",
   "uskorenie-sayta.4": "No, different thing. Here the proxy sits in front of your site to speed it up. I don't set up censorship-bypass proxies—advertising those is fined in Russia.",
   "uskorenie-sayta.5": "How much faster will it get?",
@@ -1723,7 +1723,7 @@ export const en: Record<string, string> = {
 
   // vnedrenie-ii-v-biznes
   "vnedrenie-ii-v-biznes.1": "AI Adoption for Business: Where to Start & What It Costs",
-  "vnedrenie-ii-v-biznes.2": "Process audit, prioritized AI roadmap, ROI math, and a 2–3 week pilot. Zero buzzwords. Audit from $150.",
+  "vnedrenie-ii-v-biznes.2": "Process audit, prioritized AI roadmap, ROI math, and a 2–3 week pilot. Zero buzzwords. Audit from $100.",
   "vnedrenie-ii-v-biznes.3": "What do I get from the audit?",
   "vnedrenie-ii-v-biznes.4": "A process table with hours spent, risk level, automation cost, and payback period. It's yours to keep even if you build with someone else.",
   "vnedrenie-ii-v-biznes.5": "Do we need to train staff?",
@@ -1848,8 +1848,8 @@ export const en: Record<string, string> = {
   "zashchita-i-nastroyka-serverov.63": "With verification and a rollback plan.",
 
   // zayavki-v-crm-i-telegram
-  "zayavki-v-crm-i-telegram.1": "Website Leads to CRM, Sheet & Telegram, from $200",
-  "zayavki-v-crm-i-telegram.2": "Lead routing: website, messengers, marketplaces, and email in one place. Instant Telegram alerts, synced to CRM or spreadsheet. From $200 in 2–5 days.",
+  "zayavki-v-crm-i-telegram.1": "Website Leads to CRM, Sheet & Telegram, from $100",
+  "zayavki-v-crm-i-telegram.2": "Lead routing: website, messengers, marketplaces, and email in one place. Instant Telegram alerts, synced to CRM or spreadsheet. From $100 in 2–5 days.",
   "zayavki-v-crm-i-telegram.3": "Do I even need a CRM?",
   "zayavki-v-crm-i-telegram.4": "If you get under 20 leads a week and have one rep, a spreadsheet is enough. A CRM makes sense once you have more people and stages.",
   "zayavki-v-crm-i-telegram.5": "Which CRMs do you work with?",
