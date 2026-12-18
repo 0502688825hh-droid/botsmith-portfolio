@@ -1,5 +1,5 @@
 {
-  "ready": ["ru", "en"],
+  "ready": ["ru", "en", "vi"],
   "all": {
     "ru": { "name": "Русский", "loc": "ru_RU" },
     "en": { "name": "English", "loc": "en_US" },

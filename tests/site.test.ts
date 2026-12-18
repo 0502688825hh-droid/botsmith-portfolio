@@ -25,7 +25,7 @@ describe("new site", () => {
         expect(html, page).not.toMatch(/\{\{/);
         expect(html).toContain(`<html lang="${lang}"`);
         expect(html.match(/<h1[\s>]/g)?.length, page).toBe(1);
-        expect(html).toMatch(/<link rel="canonical" href="https:\/\/[^"]+\/(ru|en)/);
+        expect(html).toMatch(new RegExp(`<link rel="canonical" href="https://[^"]+/${lang}`));
         expect(html).toContain('hreflang="x-default"');
         expect(html).toContain('type="application/ld+json"');
         for (const m of html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)) JSON.parse(m[1]);
