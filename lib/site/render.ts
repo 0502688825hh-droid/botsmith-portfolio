@@ -1,16 +1,22 @@
 import { en } from "@/content/site/en";
 import { ru } from "@/content/site/ru";
+import { vi } from "@/content/site/vi";
+import { de } from "@/content/site/de";
+import { es } from "@/content/site/es";
+import LANGS_CFG from "@/content/site/langs.json";
 import { SITE_ORIGIN } from "./config";
 import { PAGES } from "./pages.gen";
 
-export type SiteLang = "ru" | "en";
-export const SITE_LANGS: readonly SiteLang[] = ["ru", "en"];
-export const isSiteLang = (v: string): v is SiteLang => v === "ru" || v === "en";
+/** Языки включаются в content/site/langs.json ("ready"), когда перевод готов. */
+export type SiteLang = "ru" | "en" | "vi" | "de" | "es";
+export const SITE_LANGS = LANGS_CFG.ready as readonly SiteLang[];
+export const isSiteLang = (v: string): v is SiteLang => (SITE_LANGS as readonly string[]).includes(v);
+const LOC = LANGS_CFG.all as Record<string, { name: string; loc: string }>;
 
 /** Slugs of the 27 solution pages plus the catalog (without home and 404). */
 export const SITE_SLUGS = Object.keys(PAGES).filter((s) => s !== "home" && s !== "404");
 
-const DICTS: Record<SiteLang, Record<string, string>> = { ru, en };
+const DICTS: Record<SiteLang, Record<string, string>> = { ru, en, vi, de, es };
 
 const escHtml = (s: string) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
 const escAttr = (s: string) => escHtml(s).replace(/"/g, "&quot;");
@@ -19,9 +25,8 @@ const escJson = (s: string) => JSON.stringify(s).slice(1, -1).replace(/</g, "\\u
 function hreflang(path: string) {
   const p = path ? "/" + path : "";
   return (
-    `<link rel="alternate" hreflang="ru" href="${SITE_ORIGIN}/ru${p}">` +
-    `<link rel="alternate" hreflang="en" href="${SITE_ORIGIN}/en${p}">` +
-    `<link rel="alternate" hreflang="x-default" href="${SITE_ORIGIN}/ru${p}">`
+    SITE_LANGS.map((l) => `<link rel="alternate" hreflang="${l}" href="${SITE_ORIGIN}/${l}${p}">`).join("") +
+    `<link rel="alternate" hreflang="x-default" href="${SITE_ORIGIN}/en${p}">`
   );
 }
 
@@ -44,7 +49,7 @@ export function renderSitePage(page: string, lang: SiteLang): string {
     .replace(/\{\{O\}\}/g, SITE_ORIGIN)
     .replace(/\{\{L\}\}/g, lang)
     .replace(/\{\{LANG\}\}/g, lang)
-    .replace(/\{\{LOC\}\}/g, lang === "ru" ? "ru_RU" : "en_US");
+    .replace(/\{\{LOC\}\}/g, LOC[lang].loc);
 }
 
 export function htmlResponse(html: string, status = 200) {

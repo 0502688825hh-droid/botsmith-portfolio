@@ -10,7 +10,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     SITE_LANGS.map((lang) => ({
       url: `${SITE_ORIGIN}/${lang}${p}`,
       lastModified: UPDATED,
-      alternates: { languages: { ru: `${SITE_ORIGIN}/ru${p}`, en: `${SITE_ORIGIN}/en${p}` } },
+      alternates: { languages: Object.fromEntries(SITE_LANGS.map((l) => [l, `${SITE_ORIGIN}/${l}${p}`])) },
     })),
   );
 }

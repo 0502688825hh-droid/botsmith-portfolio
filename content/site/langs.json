@@ -1,0 +1,10 @@
+{
+  "ready": ["ru", "en"],
+  "all": {
+    "ru": { "name": "Русский", "loc": "ru_RU" },
+    "en": { "name": "English", "loc": "en_US" },
+    "vi": { "name": "Tiếng Việt", "loc": "vi_VN" },
+    "de": { "name": "Deutsch", "loc": "de_DE" },
+    "es": { "name": "Español", "loc": "es_ES" }
+  }
+}

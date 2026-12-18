@@ -6,7 +6,11 @@ import path from "node:path";
 
 const ROOT = path.resolve(import.meta.dirname, "../..");
 const SRC = path.join(ROOT, "docs/new-design/site");
-const pairs = JSON.parse(fs.readFileSync(path.join(ROOT, "content/site/js-en.json"), "utf8"));
+const CFG = JSON.parse(fs.readFileSync(path.join(ROOT, "content/site/langs.json"), "utf8"));
+// другие языки: content/site/js-<язык>.json, собираются только готовые (langs.json → ready)
+const OTHER = CFG.ready.filter((l) => l !== "ru");
+const PAIRS = Object.fromEntries(OTHER.map((l) => [l, JSON.parse(fs.readFileSync(path.join(ROOT, `content/site/js-${l}.json`), "utf8"))]));
+const SWITCH = JSON.stringify(CFG.ready.map((l) => [l, CFG.all[l].name]));
 let missing = 0;
 const ruPairs = JSON.parse(fs.readFileSync(path.join(ROOT, "content/site/js-ru.json"), "utf8"));
 const FILES = ["chat.js", "ui.js", "home.js"];
@@ -19,10 +23,11 @@ for (const f of FILES) {
     if (!src.includes(from)) { console.error(`[${f}] ru not found: ${from.slice(0, 80)}`); missing++; continue; }
     src = src.split(from).join(`\u0000${ruPairs[f].findIndex((p) => p[0] === from)}\u0000`);
   }
-  src = src.replace(/\u0000(\d+)\u0000/g, (_, i) => ruPairs[f][i][1]);
+  src = src.replace(/\u0000(\d+)\u0000/g, (_, i) => ruPairs[f][i][1]).split("'__LANGS__'").join(SWITCH);
   fs.mkdirSync(path.join(ROOT, "public/nd/ru"), { recursive: true });
-  fs.mkdirSync(path.join(ROOT, "public/nd/en"), { recursive: true });
   fs.writeFileSync(path.join(ROOT, "public/nd/ru", f), src);
+  for (const L of OTHER) {
+  const pairs = PAIRS[L];
   let en = src;
   for (const [from, to] of (pairs[f] ?? []).filter((p) => p[1]).sort((a, b) => b[0].length - a[0].length)) {
     if (!en.includes(from)) {
@@ -33,8 +38,10 @@ for (const f of FILES) {
     const safe = /['"`]/.test(from) ? to : to.replace(/'/g, "\u2019").replace(/"([^"]*)"/g, "\u201c$1\u201d").replace(/"/g, "\u201d");
     en = en.split(from).join(safe);
   }
-  fs.writeFileSync(path.join(ROOT, "public/nd/en", f), en);
+  fs.mkdirSync(path.join(ROOT, "public/nd", L), { recursive: true });
+  fs.writeFileSync(path.join(ROOT, "public/nd", L, f), en);
   const left = (en.match(/[А-Яа-яЁё]+/g) ?? []).length;
-  console.log(`${f}: ${(pairs[f] ?? []).length} replacements, cyrillic words left in en: ${left}`);
+  console.log(`${L}/${f}: ${(pairs[f] ?? []).length} replacements, cyrillic words left: ${left}`);
+  }
 }
 if (missing) process.exit(1);
