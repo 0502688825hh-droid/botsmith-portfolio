@@ -1,5 +1,11 @@
 {
 const $=i=>document.getElementById(i),calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+window.bsDesk={items:[
+{t:'Чат-боты',x:'Telegram, WhatsApp, VK, MAX. Берут заявки и оплату 24/7',p:'от $100 · 5–7 дней',u:'/'+document.documentElement.lang+'/skolko-stoit-telegram-bot'},
+{t:'Поиск клиентов и реклама',x:'Ищет заказы в каналах и чатах, реклама и SEO',p:'от $100',u:'/'+document.documentElement.lang+'/resheniya'},
+{t:'Аналитика WB и Ozon',x:'Реклама, цены и остатки в одной сводке в Telegram',p:'от $110',u:'/'+document.documentElement.lang+'/analitika-wildberries-ozon'},
+{t:'Сайты с 3D',x:'Лендинги и сайты под ключ, как этот',p:'от $110',u:'/'+document.documentElement.lang+'/sayt-s-3d-i-animaciey'}],
+chips:[['ИИ-сотрудники','отвечают за вас','#7c4dff',-2.2,2.6,.2],['CRM и заявки','ничего не теряется','#16a34a',2.3,2.9,-1.2],['Автоматизация','рутина без людей','#f59e0b',.9,3.1,-1.6]]};
 const S=[
 {tab:'Боты',word:'БОТЫ',t:'Бот, который сам берёт заявки',x:'Отвечает клиентам в Telegram, называет цены и свободные даты, а вам присылает готовую заявку.',s:[['Цена','от $300'],['Срок','5–7 дней'],['На связи','24/7']],acc:'#1f66f2',on:'#fff',deep:'#020b22',glow:'#2d7dff'},
 {tab:'Радар',word:'РАДАР',t:'Радар, который ищет клиентов',x:'Следит за Telegram-каналами, форумами и сайтами, убирает спам и присылает вам только живые заказы.',s:[['Цена','от $300'],['Срок','5–7 дней'],['Источников','3 вида']],acc:'#d3221b',on:'#fff',deep:'#1c0204',glow:'#ff3022'},
@@ -12,7 +18,7 @@ const count=el=>{const f=el.textContent,t0=performance.now();if(calm)return;cons
 const paint=i=>{const s=S[i],r=document.documentElement.style;r.setProperty('--acc',s.acc);r.setProperty('--on',s.on);r.setProperty('--deep',s.deep);
  document.querySelectorAll('[data-i]').forEach(b=>b.setAttribute('aria-current',b.dataset.i==i));$('copy').classList.add('out');
  setTimeout(()=>{$('ti').textContent=s.t;$('tx').textContent=s.x;$('st').innerHTML=s.s.map(a=>`<div><span>${a[0]}</span><strong>${a[1]}</strong></div>`).join('');$('st').querySelectorAll('strong').forEach(count);$('copy').classList.remove('out')},calm?0:380)};
-const go=(i,d)=>{i=(i+S.length)%S.length;if(tr<1&&G&&!calm){queued=[i,d];return}if(i===cur)return;dir=d;nxt=i;paint(i);if(G&&!calm){tr=0;G.enter(i)}else{cur=i;if(G)G.still()}};
+const go=(i,d)=>{if(window.bsDesk)return;i=(i+S.length)%S.length;if(tr<1&&G&&!calm){queued=[i,d];return}if(i===cur)return;dir=d;nxt=i;paint(i);if(G&&!calm){tr=0;G.enter(i)}else{cur=i;if(G)G.still()}};
 $('tabs').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;b.dataset.d?go(nxt+ +b.dataset.d,+b.dataset.d):go(+b.dataset.i,+b.dataset.i<nxt?-1:1)});
 addEventListener('keydown',e=>{if(scrollY>innerHeight*.5||/log|text/i.test(e.target.id))return;if(e.key==='ArrowRight')go(nxt+1,1);if(e.key==='ArrowLeft')go(nxt-1,-1)});
 let sx=null,sy=0;const H=$('hero'),fab=$('fab');H.addEventListener('pointerdown',e=>{sx=e.clientX;sy=e.clientY});addEventListener('pointerup',e=>{if(sx===null)return;const d=e.clientX-sx;if(Math.abs(d)>50&&Math.abs(d)>Math.abs(e.clientY-sy)*1.4)go(nxt-Math.sign(d),-Math.sign(d));sx=null});addEventListener('pointercancel',()=>sx=null);
@@ -97,6 +103,18 @@ const z=cl((x+9)/39+.02+u*.03);tgm.setDrawRange(0,Math.floor(400*z)*60);cv3.getP
 // 6. финал: всё вместе
 {const g=new T.Group(),q=new T.Group();g.add(q);A.slice(0,4).forEach(f=>f(2.2,1));const put=(i,x,y,z,s,ry)=>{const o=gs[i].clone(true);o.position.set(x,y,z);o.scale.setScalar(s);o.rotation.y=ry;q.add(o);return o};
 const ra1=put(1,.35,0,-1.7,1.1,.2),p=put(0,-.95,0,.95,.62,.35),l=put(3,1.25,0,.9,.66,-.1),b=put(2,2.5,0,-1.3,.66,-.1);p.children[1].visible=p.children[2].visible=false;gs.push(g);A.push((t,e)=>{q.rotation.y=-.25+Math.sin(t*.3)*.16+(1-ST.e)*.9;q.scale.setScalar(wide?.76:.7);q.position.x=wide?.12:-.1;p.position.y=.08+Math.sin(t)*.04})}
+
+// 3D-стол мастера: раскладка предметов (x,y,z,масштаб,поворот)
+const DK=!!window.bsDesk,DL=window.__DL=[{x:-.85,y:0,z:.8,s:.5,r:-.05},{x:2.4,y:0,z:-.6,s:.22,r:-.4},{x:2.2,y:0,z:-2.4,s:.3,r:-.3},{x:.4,y:0,z:-.8,s:.6,r:.2}].map(o=>({...o,h:0}));let DH=-1;
+const DX=new T.Group(),DXc=[];scene.add(DX);if(DK)$("tabs").style.display="none";
+const DXa=(t,e)=>DXc.forEach((c,k)=>{c.position.y=c.userData.y+Math.sin(t*.8+k*2)*.05;c.rotation.y=-.2+Math.sin(t*.4+k)*.1;c.scale.setScalar(.55*e)});
+if(DK){(window.bsDesk.chips||[]).forEach((c,k)=>{const o=card(c[0],c[1],c[2]);o.userData.y=c[4];o.position.set(c[3],c[4],c[5]);DX.add(o);DXc.push(o)})}
+if(DK&&matchMedia('(hover:hover)').matches||DK){const rc0=new T.Raycaster(),v2=new T.Vector2(),tip=document.createElement('a'),D=window.bsDesk.items;tip.className='dtip';tip.hidden=true;$('hero').append(tip);
+const hit=e=>{const r=cv.getBoundingClientRect();v2.set((e.clientX-r.left)/r.width*2-1,-(e.clientY-r.top)/r.height*2+1);rc0.setFromCamera(v2,cam);let b=-1,bd=1e9;for(let k=0;k<4;k++){const h=rc0.intersectObject(gs[k],true)[0];if(h&&h.distance<bd){bd=h.distance;b=k}}return b};
+const show=(k,e)=>{DH=k;cv.style.cursor=k<0?'':'pointer';if(k<0){tip.hidden=true;return}const d=D[k],r=$('hero').getBoundingClientRect();tip.href=d.u;tip.innerHTML='<b>'+d.t+'</b><span>'+d.x+'</span><em>'+d.p+'</em>';tip.hidden=false;tip.style.left=Math.min(r.width-260,e.clientX-r.left+18)+'px';tip.style.top=(e.clientY-r.top+18)+'px';wake()};
+$('hero').addEventListener('pointermove',e=>{if(e.pointerType!=='mouse'||e.target.closest('a,button,#copy'))return;show(hit(e),e)});
+$('hero').addEventListener('pointerleave',()=>show(-1));
+$('hero').addEventListener('click',e=>{if(e.target.closest('a,button,#copy'))return;const k=hit(e);if(k<0){show(-1);return}if(e.pointerType==='mouse'||DH===k){location.href=D[k].u}else show(k,e)})}
 const COL=S.map(s=>[new T.Color(s.glow).convertSRGBToLinear().multiplyScalar(.85),new T.Color(s.deep).convertSRGBToLinear()]);COL[5]=COL[0];
 // фон, пол, слово, отражение
 const bu={g:{value:new T.Color()},d:{value:new T.Color()},o:{value:0},w:{value:1}},GL='uniform vec3 g,d;uniform float o,w;varying vec3 p0;\n#define p vec3(p0.x-o,p0.yz)\n';
@@ -132,9 +150,9 @@ const PN=170,pg=new T.BufferGeometry(),pa=new Float32Array(PN*3),ps=new Float32A
 const PU={t:{value:0},r:{value:1},o:{value:0},g:bu.g},dust=new T.Points(pg,new T.ShaderMaterial({uniforms:PU,transparent:true,depthWrite:false,blending:T.AdditiveBlending,vertexShader:'attribute float s;uniform float t,r,o;varying float a;void main(){vec3 p=position;p.x=mod(p.x-o*.6+sin(t*.2+s*40.)*.5+7.,14.)-7.+o;p.y=mod(p.y+t*(.03+s*.07),4.6);p.z+=cos(t*.17+s*30.)*.4;a=(.25+.75*fract(s*17.))*smoothstep(0.,.5,p.y)*smoothstep(4.6,3.8,p.y);vec4 q=viewMatrix*vec4(p,1.);gl_PointSize=r*(7.+s*26.)/-q.z;gl_Position=projectionMatrix*q;}',fragmentShader:'uniform vec3 g;varying float a;void main(){float d=length(gl_PointCoord-.5);gl_FragColor=vec4((g+.35)*smoothstep(.5,.0,d)*a*.55,1.);}'}));dust.frustumCulled=false;scene.add(dust);
 let Qk=1,slow=0,W=1,Hh=1,wide=true,vw=1;const size=()=>{W=cv.clientWidth;Hh=cv.clientHeight;wide=W>=900;const pr=Math.max(.85,Math.min(devicePixelRatio||1,wide?1.75:2)*Qk),sz=(t,k)=>t.setSize(Math.max(2,W*pr/k|0),Math.max(2,Hh*pr/k|0));sz(rc,1);sz(b1,4);sz(b2,4);FU.e.value.set(1/(W*pr),1/(Hh*pr));PU.r.value=Hh*pr/420;R.setPixelRatio(pr);R.setSize(W,Hh,false);ra.setSize(W*pr,Hh*pr);rb.setSize(W*pr,Hh*pr);U.r.value=W/Hh;const tn=Math.tan(Math.PI*16/180)*2,as=W/Hh,D=wide?Math.max(7.6,5.9/(tn*as)):Math.max(W/Hh>.65?12:9.4,3.75/(tn*as));cam.aspect=as;cam.position.set(0,1.75,D);cam.lookAt(0,1.45,0);cam.setViewOffset(W,Hh,wide?-W*.2:0,wide?Hh*.02:Hh*.2,W,Hh);vw=tn*(D+3)*as;word.forEach(m=>{const k=vw*(wide?.62:as>.65?.6:.96);m.scale.set(k,k,1);m.position.y=wide?2.35:2.9});crSize()};
 const ease=x=>1-(1-x)**3;let px=0,py=0,mx=0,my=0;if(matchMedia('(hover:hover)').matches)addEventListener('pointermove',e=>{mx=e.clientX/W-.5;my=e.clientY/Hh-.5});
-const age=S.map(()=>-9);const draw=(i,t,to)=>{gs.forEach((g,k)=>{g.visible=refl[k].h.visible=k===i;if(word[k])word[k].visible=k===i});A[i](t,calm?1:ease(Math.min(1,Math.max(0,(t-(age[i]??-9))/1.5))));
+const age=S.map(()=>-9);const draw=(i,t,to)=>{const dk=i===0&&DK;gs.forEach((g,k)=>{g.visible=refl[k].h.visible=k===i||dk&&k<4;if(word[k])word[k].visible=k===i});if(DX)DX.visible=dk;const e0=calm?1:ease(Math.min(1,Math.max(0,(t-(age[i]??-9))/1.5)));if(dk){for(let k=0;k<4;k++){A[k](t,e0);const L=DL[k],g=gs[k],hv=DH===k?1:0;L.h+=(hv-L.h)*.15;g.position.set(L.x,L.y+L.h*.08,L.z);g.scale.setScalar(L.s*(1+L.h*.06));g.rotation.y+=L.r}DXa(t,e0)}else A[i](t,e0);
 const sx=i===4?ST.x:0;bu.g.value.copy(i===4?ST.g:COL[i][0]);if(i===4)bu.g.value.multiplyScalar(.85);bu.d.value.copy(i===4?ST.d:COL[i][1]);rim.color.copy(bu.g.value);bu.o.value=sx;bu.w.value=i===4?.35:1;PU.t.value=t;PU.o.value=sx;sky.position.x=flo.position.x=sx;rim.position.x=2.6+sx+Math.sin(t*.6)*1.2;key.position.x=-3+sx;key.target.position.x=sx;key.target.updateMatrixWorld();cam.position.x=px*.9+sx;cam.position.y=1.75-py*.5;cam.lookAt(px*.1+sx,1.45,0);
-const f=refl[i];f.a.forEach((o,k)=>{f.b[k].position.copy(o.position);f.b[k].quaternion.copy(o.quaternion);f.b[k].scale.copy(o.scale)});if(word[i])word[i].position.x=Math.sin(t*.25)*.12-px*.5;
+(dk?refl.slice(0,4):[refl[i]]).forEach(f=>f.a.forEach((o,k)=>{f.b[k].position.copy(o.position);f.b[k].quaternion.copy(o.quaternion);f.b[k].scale.copy(o.scale)}));if(word[i])word[i].position.x=Math.sin(t*.25)*.12-px*.5;
 R.setRenderTarget(to);R.clear();R.render(scene,cam)};
 let last=0,T0=0,run=true,raf=0;const E=$('story'),Z=$('contact'),pos=()=>{const v=innerHeight,s=E.getBoundingClientRect(),z=Z.getBoundingClientRect();return{h:cl((v*.82-s.top)/(v*.72)),q:cl(-s.top/(s.height-v)),s:s.bottom>0,z:z.top<v,e:cl((v-z.top)/v)}};
 const frame=t=>{const o=pos();px+=(mx-px)*.06;py+=(my-py)*.06;ST.q+=(o.q-ST.q)*(calm?1:.14);ST.e=o.e;let a=cur,b=-1,m=0,d=dir;if(!o.s&&o.z)a=5;else if(o.h>=1||calm&&o.h>.5)a=4;else if(o.h>0){b=4;m=calm?0:o.h;d=1;if(!m)b=-1}else if(tr<1){b=nxt;m=tr}

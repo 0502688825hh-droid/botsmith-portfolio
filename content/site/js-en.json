@@ -1,1108 +1,1164 @@
 {
- "chat.js": [
-  [
-   "Туры",
-   "Tours"
-  ],
-  [
-   "Экскурсии у моря",
-   "Sea Tours"
-  ],
-  [
-   "Э",
-   "S"
-  ],
-  [
-   "Здравствуйте! Помогу выбрать экскурсию и забронировать место.",
-   "Hi! I can help you pick a tour and book your spot."
-  ],
-  [
-   "Прогулка по островам, $45 с человека",
-   "Island boat trip, $45 per person"
-  ],
-  [
-   "Есть места?",
-   "Any spots left?"
-  ],
-  [
-   "Завтра осталось 4 места, послезавтра 9. Выезд в 7:30 прямо от отеля.",
-   "4 spots left tomorrow, 9 the day after. Pickup at 7:30 AM right from your hotel."
-  ],
-  [
-   "Что входит?",
-   "What's included?"
-  ],
-  [
-   "Трансфер, лодка, обед, маска с трубкой и гид на русском. Доплат на месте нет.",
-   "Transfer, boat, lunch, snorkel gear, and an English-speaking guide. No extra fees."
-  ],
-  [
-   "А если дождь?",
-   "What if it rains?"
-  ],
-  [
-   "Если капитан отменит выход, перенесём на другой день или вернём оплату целиком.",
-   "If the captain cancels due to weather, we'll reschedule or give a full refund."
-  ],
-  [
-   "Сколько стоит?",
-   "How much is it?"
-  ],
-  [
-   "$45 с человека, детям до 10 лет $25. За двоих взрослых выйдет $90.",
-   "$45 per person, $25 for kids under 10. For two adults, that's $90."
-  ],
-  [
-   "Завтра",
-   "Tomorrow"
-  ],
-  [
-   "Послезавтра",
-   "Day after"
-  ],
-  [
-   "Острова, 2 места",
-   "Islands, 2 spots"
-  ],
-  [
-   "Салон",
-   "Salon"
-  ],
-  [
-   "Салон «Линия»",
-   "Line Salon"
-  ],
-  [
-   "Л",
-   "L"
-  ],
-  [
-   "Здравствуйте! Подскажу цену и запишу к мастеру.",
-   "Hi! I can share prices and book your appointment."
-  ],
-  [
-   "Стрижка",
-   "Haircut"
-  ],
-  [
-   "Стрижка и укладка",
-   "Cut & style"
-  ],
-  [
-   "Окрашивание",
-   "Coloring"
-  ],
-  [
-   "от $60",
-   "from $60"
-  ],
-  [
-   "Есть окно сегодня?",
-   "Any openings today?"
-  ],
-  [
-   "Сегодня свободно в 16:00 у Марии и в 18:30 у Ольги.",
-   "Today we have 4:00 PM with Maria and 6:30 PM with Olga."
-  ],
-  [
-   "К кому лучше?",
-   "Who should I book?"
-  ],
-  [
-   "На короткие стрижки чаще идут к Марии, на окрашивание к Ольге. Прислать их работы?",
-   "Maria specializes in short cuts, Olga in coloring. Want to see their work?"
-  ],
-  [
-   "Можно перенести?",
-   "Can I reschedule?"
-  ],
-  [
-   "Конечно. Напишите не позже чем за 3 часа, и я предложу другое время.",
-   "Of course. Just message at least 3 hours ahead and I'll find another slot."
-  ],
-  [
-   "Сколько по времени?",
-   "How long does it take?"
-  ],
-  [
-   "Стрижка занимает около часа, с укладкой полтора.",
-   "A haircut takes about an hour, or 90 minutes with styling."
-  ],
-  [
-   "Сегодня, 16:00",
-   "Today, 4:00 PM"
-  ],
-  [
-   "Сегодня, 18:30",
-   "Today, 6:30 PM"
-  ],
-  [
-   "Автосервис",
-   "Auto Shop"
-  ],
-  [
-   "Автосервис «Подъёмник»",
-   "Lift Auto Service"
-  ],
-  [
-   "П",
-   "L"
-  ],
-  [
-   "Здравствуйте! Что случилось с машиной? Опишите как есть.",
-   "Hi! What's going on with your car? Describe the issue."
-  ],
-  [
-   "Диагностика",
-   "Diagnostics"
-  ],
-  [
-   "Замена масла",
-   "Oil change"
-  ],
-  [
-   "Колодки, ось",
-   "Brake pads, axle"
-  ],
-  [
-   "Стучит подвеска",
-   "Suspension knocking"
-  ],
-  [
-   "Начнём с диагностики: 40 минут, $15. Если чините у нас, она бесплатно.",
-   "We'll start with diagnostics: 40 minutes, $15. Free if you repair with us."
-  ],
-  [
-   "Когда можно приехать?",
-   "When can I come in?"
-  ],
-  [
-   "Завтра свободны 10:00 и 15:00. Подъёмник закрепим за вами.",
-   "Tomorrow we have 10:00 AM and 3:00 PM open. We'll reserve a bay for you."
-  ],
-  [
-   "Как узнать, что готово?",
-   "How will I know it's ready?"
-  ],
-  [
-   "Напишу сюда: сначала смету, потом «готово». Без вашего «да» лишнего не делаем.",
-   "I'll message here: first the estimate, then when it's done. Nothing extra without your OK."
-  ],
-  [
-   "Есть гарантия?",
-   "Is there a warranty?"
-  ],
-  [
-   "Да, на работы 6 месяцев. Условия придут вместе с заказ-нарядом.",
-   "Yes, 6 months on labor. Terms come with your work order."
-  ],
-  [
-   "Завтра, 10:00",
-   "Tomorrow, 10:00 AM"
-  ],
-  [
-   "Завтра, 15:00",
-   "Tomorrow, 3:00 PM"
-  ],
-  [
-   "Диагностика подвески",
-   "Suspension diagnostics"
-  ],
-  [
-   "Стоматология",
-   "Dental"
-  ],
-  [
-   "Стоматология «Восемь»",
-   "Eight Dental"
-  ],
-  [
-   "В",
-   "E"
-  ],
-  [
-   "Здравствуйте! Подскажу цены и запишу на приём.",
-   "Hi! I can share prices and book your visit."
-  ],
-  [
-   "Осмотр",
-   "Checkup"
-  ],
-  [
-   "Чистка",
-   "Cleaning"
-  ],
-  [
-   "Лечение кариеса",
-   "Cavity filling"
-  ],
-  [
-   "от $70",
-   "from $70"
-  ],
-  [
-   "Что входит в чистку?",
-   "What's in a cleaning?"
-  ],
-  [
-   "Ультразвук, полировка и осмотр. Около 50 минут.",
-   "Ultrasonic scaling, polishing, and a checkup. Takes about 50 minutes."
-  ],
-  [
-   "Есть время в субботу?",
-   "Anything open Saturday?"
-  ],
-  [
-   "В субботу свободны 11:00 и 13:30.",
-   "Saturday has 11:00 AM and 1:30 PM open."
-  ],
-  [
-   "Болит зуб",
-   "Toothache"
-  ],
-  [
-   "Лучше показать врачу как можно скорее. Запишу на ближайшее время или позову администратора.",
-   "Best to see a dentist soon. I can book the earliest slot or connect you with the front desk."
-  ],
-  [
-   "Можно с ребёнком?",
-   "Do you see kids?"
-  ],
-  [
-   "Да, принимаем с 4 лет. Для первого раза есть короткий приём-знакомство.",
-   "Yes, from age 4. We offer a short intro visit for first-timers."
-  ],
-  [
-   "Суббота, 11:00",
-   "Saturday, 11:00 AM"
-  ],
-  [
-   "Суббота, 13:30",
-   "Saturday, 1:30 PM"
-  ],
-  [
-   "Профессиональная чистка",
-   "Professional cleaning"
-  ],
-  [
-   "Чей телефон",
-   "Phone owner"
-  ],
-  [
-   "Переписка с ботом",
-   "Chat with bot"
-  ],
-  [
-   "Напишите боту",
-   "Message the bot"
-  ],
-  [
-   "Сообщение боту",
-   "Message to bot"
-  ],
-  [
-   "Отправить",
-   "Send"
-  ],
-  [
-   "Закрыть приложение",
-   "Close app"
-  ],
-  [
-   "Оставить заявку",
-   "Submit request"
-  ],
-  [
-   "Забронировать",
-   "Book now"
-  ],
-  [
-   "печатает…",
-   "typing…"
-  ],
-  [
-   "бот, на связи",
-   "bot, online"
-  ],
-  [
-   "Приятно познакомиться,",
-   "Nice to meet you,"
-  ],
-  [
-   "! Когда удобно?",
-   "! When works for you?"
-  ],
-  [
-   "Готово:",
-   "All set:"
-  ],
-  [
-   ":''}Менеджер сейчас подтвердит.",
-   ":''}A manager will confirm shortly."
-  ],
-  [
-   "С удовольствием. Как вас зовут?",
-   "Gladly. What's your name?"
-  ],
-  [
-   "Анна",
-   "Anna"
-  ],
-  [
-   "Игорь",
-   "Igor"
-  ],
-  [
-   "Здравствуйте! Спросите что угодно или сразу оставьте заявку.",
-   "Hi! Ask anything or submit a request right away."
-  ],
-  [
-   "Пожалуйста! Если появятся вопросы, я здесь.",
-   "You're welcome! If anything else comes up, I'm here."
-  ],
-  [
-   "Точного ответа у меня нет, выдумывать не буду. Передам вопрос менеджеру. Хотите пока оставить заявку?",
-   "I don't have an exact answer and won't guess. I'll pass this to a manager—want to leave a request?"
-  ],
-  [
-   "З",
-   "R"
-  ],
-  [
-   "Новая заявка",
-   "New request"
-  ],
-  [
-   "сейчас",
-   "just now"
-  ],
-  [
-   "Владелец уже получил заявку в свой Telegram.",
-   "The owner already got the request in Telegram."
-  ],
-  [
-   "Услуга",
-   "Service"
-  ],
-  [
-   "Когда",
-   "When"
-  ],
-  [
-   "Сумма",
-   "Total"
-  ],
-  [
-   "Откуда",
-   "Source"
-  ],
-  [
-   "Чат с ботом,",
-   "Bot chat,"
-  ],
-  [
-   "Подтверждено",
-   "Confirmed"
-  ],
-  [
-   "Подтвердить",
-   "Confirm"
-  ],
-  [
-   "Все заявки разобраны",
-   "All requests handled"
-  ],
-  [
-   ". Напомню заранее.",
-   ". I'll remind you ahead of time."
-  ],
-  [
-   "Сегодня",
-   "Today"
-  ],
-  [
-   "Здесь появится заявка",
-   "Your request will appear here"
-  ],
-  [
-   "/бол(ит|ь)|остр/i",
-   "/pain|hurt|acute|ache|бол(ит|ь)|остр/i"
-  ],
-  [
-   "/вход|включ|обед|трансфер/i",
-   "/includ|lunch|transfer|pickup|вход|включ|обед|трансфер/i"
-  ],
-  [
-   "/гаранти/i",
-   "/warrant|guarant|гаранти/i"
-  ],
-  [
-   "/готов|статус|узна/i",
-   "/ready|status|done|update|готов|статус|узна/i"
-  ],
-  [
-   "/дожд|погод|шторм|отмен|возврат/i",
-   "/rain|weather|storm|cancel|refund|дожд|погод|шторм|отмен|возврат/i"
-  ],
-  [
-   "/долго|минут|час/i",
-   "/long|minute|hour|time does|долго|минут|час/i"
-  ],
-  [
-   "/запис|заброн|брон|заявк|бер[уёе]|давай|хочу/i",
-   "/book|reserv|sign me|take it|let.?s|want|i.?ll take|deal|запис|заброн|брон|заявк|бер[уёе]|давай|хочу/i"
-  ],
-  [
-   "/когда|приех|свобод|завтра|врем/i",
-   "/when|come|free|tomorrow|time|slot|когда|приех|свобод|завтра|врем/i"
-  ],
-  [
-   "/мастер|кому|лучше/i",
-   "/master|stylist|who|best|recommend|мастер|кому|лучше/i"
-  ],
-  [
-   "/мест|свобод|завтра|сегодня|дат/i",
-   "/spot|seat|place|free|tomorrow|today|date|availab|мест|свобод|завтра|сегодня|дат/i"
-  ],
-  [
-   "/окн|свобод|сегодня|завтра|врем/i",
-   "/opening|slot|free|today|tomorrow|time|availab|окн|свобод|сегодня|завтра|врем/i"
-  ],
-  [
-   "/перен|отмен/i",
-   "/resched|cancel|move|перен|отмен/i"
-  ],
-  [
-   "/привет|здрав|добр/i",
-   "/hi\\b|hello|hey|good (morning|afternoon|evening)|привет|здрав|добр/i"
-  ],
-  [
-   "/реб[её]н|дет/i",
-   "/kid|child|baby|famil|реб[её]н|дет/i"
-  ],
-  [
-   "/спасибо|благодар/i",
-   "/thank|thx|спасибо|благодар/i"
-  ],
-  [
-   "/сто(ит|имость)|цен|сколько|двоих/i",
-   "/cost|price|how much|for two|rate|сто(ит|имость)|цен|сколько|двоих/i"
-  ],
-  [
-   "/стол|номер|скутер|показ/i",
-   "/table|room|scooter|bike|viewing|show|стол|номер|скутер|показ/i"
-  ],
-  [
-   "/стуч|подвеск|скрип|шум/i",
-   "/knock|suspension|squeak|noise|rattl|стуч|подвеск|скрип|шум/i"
-  ],
-  [
-   "/суббот|свобод|врем|завтра/i",
-   "/saturday|weekend|free|time|tomorrow|суббот|свобод|врем|завтра/i"
-  ],
-  [
-   "/чистк|вход/i",
-   "/clean|includ|чистк|вход/i"
-  ],
-  [
-   "toLocaleTimeString('ru'",
-   "toLocaleTimeString('en-GB'"
-  ],
-  [
-   "toLocaleDateString('ru'",
-   "toLocaleDateString('en-GB'"
+  "chat.js": [
+    [
+      "Туры",
+      "Tours"
+    ],
+    [
+      "Экскурсии у моря",
+      "Sea Tours"
+    ],
+    [
+      "Э",
+      "S"
+    ],
+    [
+      "Здравствуйте! Помогу выбрать экскурсию и забронировать место.",
+      "Hi! I can help you pick a tour and book your spot."
+    ],
+    [
+      "Прогулка по островам, $45 с человека",
+      "Island boat trip, $45 per person"
+    ],
+    [
+      "Есть места?",
+      "Any spots left?"
+    ],
+    [
+      "Завтра осталось 4 места, послезавтра 9. Выезд в 7:30 прямо от отеля.",
+      "4 spots left tomorrow, 9 the day after. Pickup at 7:30 AM right from your hotel."
+    ],
+    [
+      "Что входит?",
+      "What's included?"
+    ],
+    [
+      "Трансфер, лодка, обед, маска с трубкой и гид на русском. Доплат на месте нет.",
+      "Transfer, boat, lunch, snorkel gear, and an English-speaking guide. No extra fees."
+    ],
+    [
+      "А если дождь?",
+      "What if it rains?"
+    ],
+    [
+      "Если капитан отменит выход, перенесём на другой день или вернём оплату целиком.",
+      "If the captain cancels due to weather, we'll reschedule or give a full refund."
+    ],
+    [
+      "Сколько стоит?",
+      "How much is it?"
+    ],
+    [
+      "$45 с человека, детям до 10 лет $25. За двоих взрослых выйдет $90.",
+      "$45 per person, $25 for kids under 10. For two adults, that's $90."
+    ],
+    [
+      "Завтра",
+      "Tomorrow"
+    ],
+    [
+      "Послезавтра",
+      "Day after"
+    ],
+    [
+      "Острова, 2 места",
+      "Islands, 2 spots"
+    ],
+    [
+      "Салон",
+      "Salon"
+    ],
+    [
+      "Салон «Линия»",
+      "Line Salon"
+    ],
+    [
+      "Л",
+      "L"
+    ],
+    [
+      "Здравствуйте! Подскажу цену и запишу к мастеру.",
+      "Hi! I can share prices and book your appointment."
+    ],
+    [
+      "Стрижка",
+      "Haircut"
+    ],
+    [
+      "Стрижка и укладка",
+      "Cut & style"
+    ],
+    [
+      "Окрашивание",
+      "Coloring"
+    ],
+    [
+      "от $60",
+      "from $60"
+    ],
+    [
+      "Есть окно сегодня?",
+      "Any openings today?"
+    ],
+    [
+      "Сегодня свободно в 16:00 у Марии и в 18:30 у Ольги.",
+      "Today we have 4:00 PM with Maria and 6:30 PM with Olga."
+    ],
+    [
+      "К кому лучше?",
+      "Who should I book?"
+    ],
+    [
+      "На короткие стрижки чаще идут к Марии, на окрашивание к Ольге. Прислать их работы?",
+      "Maria specializes in short cuts, Olga in coloring. Want to see their work?"
+    ],
+    [
+      "Можно перенести?",
+      "Can I reschedule?"
+    ],
+    [
+      "Конечно. Напишите не позже чем за 3 часа, и я предложу другое время.",
+      "Of course. Just message at least 3 hours ahead and I'll find another slot."
+    ],
+    [
+      "Сколько по времени?",
+      "How long does it take?"
+    ],
+    [
+      "Стрижка занимает около часа, с укладкой полтора.",
+      "A haircut takes about an hour, or 90 minutes with styling."
+    ],
+    [
+      "Сегодня, 16:00",
+      "Today, 4:00 PM"
+    ],
+    [
+      "Сегодня, 18:30",
+      "Today, 6:30 PM"
+    ],
+    [
+      "Автосервис",
+      "Auto Shop"
+    ],
+    [
+      "Автосервис «Подъёмник»",
+      "Lift Auto Service"
+    ],
+    [
+      "П",
+      "L"
+    ],
+    [
+      "Здравствуйте! Что случилось с машиной? Опишите как есть.",
+      "Hi! What's going on with your car? Describe the issue."
+    ],
+    [
+      "Диагностика",
+      "Diagnostics"
+    ],
+    [
+      "Замена масла",
+      "Oil change"
+    ],
+    [
+      "Колодки, ось",
+      "Brake pads, axle"
+    ],
+    [
+      "Стучит подвеска",
+      "Suspension knocking"
+    ],
+    [
+      "Начнём с диагностики: 40 минут, $15. Если чините у нас, она бесплатно.",
+      "We'll start with diagnostics: 40 minutes, $15. Free if you repair with us."
+    ],
+    [
+      "Когда можно приехать?",
+      "When can I come in?"
+    ],
+    [
+      "Завтра свободны 10:00 и 15:00. Подъёмник закрепим за вами.",
+      "Tomorrow we have 10:00 AM and 3:00 PM open. We'll reserve a bay for you."
+    ],
+    [
+      "Как узнать, что готово?",
+      "How will I know it's ready?"
+    ],
+    [
+      "Напишу сюда: сначала смету, потом «готово». Без вашего «да» лишнего не делаем.",
+      "I'll message here: first the estimate, then when it's done. Nothing extra without your OK."
+    ],
+    [
+      "Есть гарантия?",
+      "Is there a warranty?"
+    ],
+    [
+      "Да, на работы 6 месяцев. Условия придут вместе с заказ-нарядом.",
+      "Yes, 6 months on labor. Terms come with your work order."
+    ],
+    [
+      "Завтра, 10:00",
+      "Tomorrow, 10:00 AM"
+    ],
+    [
+      "Завтра, 15:00",
+      "Tomorrow, 3:00 PM"
+    ],
+    [
+      "Диагностика подвески",
+      "Suspension diagnostics"
+    ],
+    [
+      "Стоматология",
+      "Dental"
+    ],
+    [
+      "Стоматология «Восемь»",
+      "Eight Dental"
+    ],
+    [
+      "В",
+      "E"
+    ],
+    [
+      "Здравствуйте! Подскажу цены и запишу на приём.",
+      "Hi! I can share prices and book your visit."
+    ],
+    [
+      "Осмотр",
+      "Checkup"
+    ],
+    [
+      "Чистка",
+      "Cleaning"
+    ],
+    [
+      "Лечение кариеса",
+      "Cavity filling"
+    ],
+    [
+      "от $70",
+      "from $70"
+    ],
+    [
+      "Что входит в чистку?",
+      "What's in a cleaning?"
+    ],
+    [
+      "Ультразвук, полировка и осмотр. Около 50 минут.",
+      "Ultrasonic scaling, polishing, and a checkup. Takes about 50 minutes."
+    ],
+    [
+      "Есть время в субботу?",
+      "Anything open Saturday?"
+    ],
+    [
+      "В субботу свободны 11:00 и 13:30.",
+      "Saturday has 11:00 AM and 1:30 PM open."
+    ],
+    [
+      "Болит зуб",
+      "Toothache"
+    ],
+    [
+      "Лучше показать врачу как можно скорее. Запишу на ближайшее время или позову администратора.",
+      "Best to see a dentist soon. I can book the earliest slot or connect you with the front desk."
+    ],
+    [
+      "Можно с ребёнком?",
+      "Do you see kids?"
+    ],
+    [
+      "Да, принимаем с 4 лет. Для первого раза есть короткий приём-знакомство.",
+      "Yes, from age 4. We offer a short intro visit for first-timers."
+    ],
+    [
+      "Суббота, 11:00",
+      "Saturday, 11:00 AM"
+    ],
+    [
+      "Суббота, 13:30",
+      "Saturday, 1:30 PM"
+    ],
+    [
+      "Профессиональная чистка",
+      "Professional cleaning"
+    ],
+    [
+      "Чей телефон",
+      "Phone owner"
+    ],
+    [
+      "Переписка с ботом",
+      "Chat with bot"
+    ],
+    [
+      "Напишите боту",
+      "Message the bot"
+    ],
+    [
+      "Сообщение боту",
+      "Message to bot"
+    ],
+    [
+      "Отправить",
+      "Send"
+    ],
+    [
+      "Закрыть приложение",
+      "Close app"
+    ],
+    [
+      "Оставить заявку",
+      "Submit request"
+    ],
+    [
+      "Забронировать",
+      "Book now"
+    ],
+    [
+      "печатает…",
+      "typing…"
+    ],
+    [
+      "бот, на связи",
+      "bot, online"
+    ],
+    [
+      "Приятно познакомиться,",
+      "Nice to meet you,"
+    ],
+    [
+      "! Когда удобно?",
+      "! When works for you?"
+    ],
+    [
+      "Готово:",
+      "All set:"
+    ],
+    [
+      ":''}Менеджер сейчас подтвердит.",
+      ":''}A manager will confirm shortly."
+    ],
+    [
+      "С удовольствием. Как вас зовут?",
+      "Gladly. What's your name?"
+    ],
+    [
+      "Анна",
+      "Anna"
+    ],
+    [
+      "Игорь",
+      "Igor"
+    ],
+    [
+      "Здравствуйте! Спросите что угодно или сразу оставьте заявку.",
+      "Hi! Ask anything or submit a request right away."
+    ],
+    [
+      "Пожалуйста! Если появятся вопросы, я здесь.",
+      "You're welcome! If anything else comes up, I'm here."
+    ],
+    [
+      "Точного ответа у меня нет, выдумывать не буду. Передам вопрос менеджеру. Хотите пока оставить заявку?",
+      "I don't have an exact answer and won't guess. I'll pass this to a manager—want to leave a request?"
+    ],
+    [
+      "З",
+      "R"
+    ],
+    [
+      "Новая заявка",
+      "New request"
+    ],
+    [
+      "сейчас",
+      "just now"
+    ],
+    [
+      "Владелец уже получил заявку в свой Telegram.",
+      "The owner already got the request in Telegram."
+    ],
+    [
+      "Услуга",
+      "Service"
+    ],
+    [
+      "Когда",
+      "When"
+    ],
+    [
+      "Сумма",
+      "Total"
+    ],
+    [
+      "Откуда",
+      "Source"
+    ],
+    [
+      "Чат с ботом,",
+      "Bot chat,"
+    ],
+    [
+      "Подтверждено",
+      "Confirmed"
+    ],
+    [
+      "Подтвердить",
+      "Confirm"
+    ],
+    [
+      "Все заявки разобраны",
+      "All requests handled"
+    ],
+    [
+      ". Напомню заранее.",
+      ". I'll remind you ahead of time."
+    ],
+    [
+      "Сегодня",
+      "Today"
+    ],
+    [
+      "Здесь появится заявка",
+      "Your request will appear here"
+    ],
+    [
+      "/бол(ит|ь)|остр/i",
+      "/pain|hurt|acute|ache|бол(ит|ь)|остр/i"
+    ],
+    [
+      "/вход|включ|обед|трансфер/i",
+      "/includ|lunch|transfer|pickup|вход|включ|обед|трансфер/i"
+    ],
+    [
+      "/гаранти/i",
+      "/warrant|guarant|гаранти/i"
+    ],
+    [
+      "/готов|статус|узна/i",
+      "/ready|status|done|update|готов|статус|узна/i"
+    ],
+    [
+      "/дожд|погод|шторм|отмен|возврат/i",
+      "/rain|weather|storm|cancel|refund|дожд|погод|шторм|отмен|возврат/i"
+    ],
+    [
+      "/долго|минут|час/i",
+      "/long|minute|hour|time does|долго|минут|час/i"
+    ],
+    [
+      "/запис|заброн|брон|заявк|бер[уёе]|давай|хочу/i",
+      "/book|reserv|sign me|take it|let.?s|want|i.?ll take|deal|запис|заброн|брон|заявк|бер[уёе]|давай|хочу/i"
+    ],
+    [
+      "/когда|приех|свобод|завтра|врем/i",
+      "/when|come|free|tomorrow|time|slot|когда|приех|свобод|завтра|врем/i"
+    ],
+    [
+      "/мастер|кому|лучше/i",
+      "/master|stylist|who|best|recommend|мастер|кому|лучше/i"
+    ],
+    [
+      "/мест|свобод|завтра|сегодня|дат/i",
+      "/spot|seat|place|free|tomorrow|today|date|availab|мест|свобод|завтра|сегодня|дат/i"
+    ],
+    [
+      "/окн|свобод|сегодня|завтра|врем/i",
+      "/opening|slot|free|today|tomorrow|time|availab|окн|свобод|сегодня|завтра|врем/i"
+    ],
+    [
+      "/перен|отмен/i",
+      "/resched|cancel|move|перен|отмен/i"
+    ],
+    [
+      "/привет|здрав|добр/i",
+      "/hi\\b|hello|hey|good (morning|afternoon|evening)|привет|здрав|добр/i"
+    ],
+    [
+      "/реб[её]н|дет/i",
+      "/kid|child|baby|famil|реб[её]н|дет/i"
+    ],
+    [
+      "/спасибо|благодар/i",
+      "/thank|thx|спасибо|благодар/i"
+    ],
+    [
+      "/сто(ит|имость)|цен|сколько|двоих/i",
+      "/cost|price|how much|for two|rate|сто(ит|имость)|цен|сколько|двоих/i"
+    ],
+    [
+      "/стол|номер|скутер|показ/i",
+      "/table|room|scooter|bike|viewing|show|стол|номер|скутер|показ/i"
+    ],
+    [
+      "/стуч|подвеск|скрип|шум/i",
+      "/knock|suspension|squeak|noise|rattl|стуч|подвеск|скрип|шум/i"
+    ],
+    [
+      "/суббот|свобод|врем|завтра/i",
+      "/saturday|weekend|free|time|tomorrow|суббот|свобод|врем|завтра/i"
+    ],
+    [
+      "/чистк|вход/i",
+      "/clean|includ|чистк|вход/i"
+    ],
+    [
+      "toLocaleTimeString('ru'",
+      "toLocaleTimeString('en-GB'"
+    ],
+    [
+      "toLocaleDateString('ru'",
+      "toLocaleDateString('en-GB'"
+    ]
+  ],
+  "ui.js": [
+    [
+      "Сообщений в день",
+      "Messages per day"
+    ],
+    [
+      "Минут на один ответ",
+      "Minutes per reply"
+    ],
+    [
+      "Из них повторяются",
+      "Repeat questions"
+    ],
+    [
+      "Час вашего времени",
+      "Your hourly rate"
+    ],
+    [
+      "часов в месяц вернётся вам",
+      "hours a month back to you"
+    ],
+    [
+      "Это расчёт по вашим цифрам, а не обещание.",
+      "This is an estimate from your numbers, not a guarantee."
+    ],
+    [
+      "Сейчас",
+      "Now"
+    ],
+    [
+      "С ботом",
+      "With bot"
+    ],
+    [
+      "ч в месяц",
+      "hrs/mo"
+    ],
+    [
+      "В деньгах это около $",
+      "In value, that's about $"
+    ],
+    [
+      "в месяц. Вложение от $",
+      "/mo. Starting from $"
+    ],
+    [
+      "окупится примерно за",
+      "it pays back in about"
+    ],
+    [
+      "Закрыть",
+      "Close"
+    ],
+    [
+      "Администратор",
+      "Front Desk"
+    ],
+    [
+      "отвечает и записывает",
+      "replies and books"
+    ],
+    [
+      "Вам остаётся: встретить гостя и решить спорное",
+      "You handle: greeting guests and edge cases"
+    ],
+    [
+      "Менеджер заявок",
+      "Lead Manager"
+    ],
+    [
+      "выясняет и напоминает",
+      "qualifies and follows up"
+    ],
+    [
+      "Вам остаётся: переговоры и скидки",
+      "You handle: negotiations and discounts"
+    ],
+    [
+      "Поддержка",
+      "Support"
+    ],
+    [
+      "решает частые вопросы",
+      "handles FAQs"
+    ],
+    [
+      "Вам остаётся: жалобы и исключения",
+      "You handle: complaints and exceptions"
+    ],
+    [
+      "Маркетолог",
+      "Marketer"
+    ],
+    [
+      "готовит тексты и карточки",
+      "drafts copy and listings"
+    ],
+    [
+      "Вам остаётся: идея и последнее слово",
+      "You handle: direction and final sign-off"
+    ],
+    [
+      "Аналитик",
+      "Analyst"
+    ],
+    [
+      "собирает цифры",
+      "pulls numbers"
+    ],
+    [
+      "Вам остаётся: решения",
+      "You handle: decisions"
+    ],
+    [
+      "Помощник бухгалтера",
+      "Bookkeeper"
+    ],
+    [
+      "счета, акты, сверка",
+      "invoices, acts, reconciliation"
+    ],
+    [
+      "Вам остаётся: проверка и налоги",
+      "You handle: review and taxes"
+    ],
+    [
+      "Рекрутер",
+      "Recruiter"
+    ],
+    [
+      "отбирает и назначает",
+      "screens and schedules"
+    ],
+    [
+      "Вам остаётся: собеседование и выбор",
+      "You handle: interviews and hiring"
+    ],
+    [
+      "Ассистент",
+      "Assistant"
+    ],
+    [
+      "почта, встречи, задачи",
+      "email, meetings, tasks"
+    ],
+    [
+      "Вам остаётся: важное",
+      "You handle: priorities"
+    ],
+    [
+      "задач в день по",
+      "tasks a day at"
+    ],
+    [
+      "мин",
+      "min"
+    ],
+    [
+      "ч",
+      "h"
+    ],
+    [
+      "Россия",
+      "Russia"
+    ],
+    [
+      "Казахстан",
+      "Kazakhstan"
+    ],
+    [
+      "Другая страна",
+      "Other country"
+    ],
+    [
+      "Клиент",
+      "Client"
+    ],
+    [
+      "Бот",
+      "Bot"
+    ],
+    [
+      "База",
+      "Database"
+    ],
+    [
+      "Модель ИИ",
+      "AI Model"
+    ],
+    [
+      "Европа",
+      "Europe"
+    ],
+    [
+      "База стоит правильно",
+      "Database location is compliant"
+    ],
+    [
+      "Данные россиян при сборе попадают в базу в России. Остаются согласие, уведомление Роскомнадзора и порядок в доступах.",
+      "Russian citizens' data is stored in Russia on collection. You still need consent, Roskomnadzor notification, and proper access controls."
+    ],
+    [
+      "Так нельзя",
+      "Not compliant"
+    ],
+    [
+      "Данные россиян при сборе попадают в базу за границей. На декабрь 2026 года компаниям и ИП за это грозит от 1 до 6 млн ₽, повторно больше. Базу переносим в Россию.",
+      "Russian citizens' data goes straight to a foreign database. As of December 2026, fines for companies and sole proprietors run 1–6M RUB, higher for repeat offenses. We move the database to Russia."
+    ],
+    [
+      "Данные граждан Казахстана лежат внутри страны. Дальше согласие и защита доступа.",
+      "Kazakhstan citizens' data stays inside the country. Next are consent and access protection."
+    ],
+    [
+      "Нужно проверить",
+      "Needs review"
+    ],
+    [
+      "Казахстан тоже требует хранить данные своих граждан внутри страны. Скорее всего, базу придётся перенести, уточняем с местным юристом.",
+      "Kazakhstan also requires storing citizens' data locally. We'll likely need to move the database and confirm with local counsel."
+    ],
+    [
+      "Зависит от страны",
+      "Depends on country"
+    ],
+    [
+      "Правила везде разные. Начинаем со страны клиентов, а место для базы выбираем после.",
+      "Rules vary by country. We start with where your clients are and pick the database region from there."
+    ],
+    [
+      "собирает заявку",
+      "collects request"
+    ],
+    [
+      "видит имя и телефон",
+      "sees name & phone"
+    ],
+    [
+      "видит «Клиент 17»",
+      "sees \"Client 17\""
+    ],
+    [
+      "Вдобавок имена и телефоны уходят в модель ИИ. Если она за границей, это отдельные обязанности. Заменяем личное метками до отправки.",
+      "Names and phones are also sent to the AI model. If it's hosted abroad, extra rules apply. We mask personal details with tokens before sending."
+    ],
+    [
+      "В модель ИИ уходят только метки, настоящие имена остаются в базе.",
+      "Only tokens go to the AI model; real names stay in your database."
+    ],
+    [
+      "'пару дней'",
+      "'a couple of days'"
+    ],
+    [
+      "(n(w)%10==1&&n(w)!=11?'день':n(w)%10>1&&n(w)%10<5&&(n(w)<10||n(w)>20)?'дня':'дней')",
+      "(n(w)==1?'day':'days')"
+    ],
+    [
+      "' нед'",
+      "' weeks'"
+    ],
+    [
+      "' мес'",
+      "' months'"
+    ],
+    [
+      "toLocaleString('ru'",
+      "toLocaleString('en'"
+    ]
+  ],
+  "home.js": [
+    [
+      "Боты и ИИ",
+      "Bots & AI"
+    ],
+    [
+      "Цена",
+      "Price"
+    ],
+    [
+      "от $100",
+      "from $100"
+    ],
+    [
+      "Срок",
+      "Timeline"
+    ],
+    [
+      "5–7 дней",
+      "5–7 days"
+    ],
+    [
+      "На связи",
+      "Online"
+    ],
+    [
+      "Маркетинг",
+      "Marketing"
+    ],
+    [
+      "РОСТ",
+      "GROWTH"
+    ],
+    [
+      "Маркетинг и поиск клиентов",
+      "Marketing and lead generation"
+    ],
+    [
+      "Реклама, SEO, рассылки и радар заказов. Новые клиенты каждый день.",
+      "Ads, SEO, mailings and an order radar. New customers every day."
+    ],
+    [
+      "Каналов",
+      "Channels"
+    ],
+    [
+      "10+",
+      "10+"
+    ],
+    [
+      "CRM",
+      "CRM"
+    ],
+    [
+      "CRM",
+      "CRM"
+    ],
+    [
+      "Автоматизация и CRM для всех отделов",
+      "Automation and CRM for every department"
+    ],
+    [
+      "Все отделы: заявки в CRM, документы и отчёт в Telegram сами.",
+      "Every department: leads in CRM, documents and reports in Telegram."
+    ],
+    [
+      "от $110",
+      "from $110"
+    ],
+    [
+      "7–10 дней",
+      "7–10 days"
+    ],
+    [
+      "Отделов",
+      "Departments"
+    ],
+    [
+      "все",
+      "all"
+    ],
+    [
+      "Сайты",
+      "Sites"
+    ],
+    [
+      "САЙТЫ",
+      "SITES"
+    ],
+    [
+      "Сайты и приложения",
+      "Websites and apps"
+    ],
+    [
+      "Лендинги, магазины и приложения. С 3D, как эта страница.",
+      "Landing pages, stores and apps. With 3D, like this page."
+    ],
+    [
+      "5–10 дней",
+      "5–10 days"
+    ],
+    [
+      "Демо",
+      "Demo"
+    ],
+    [
+      "1–2 дня",
+      "1–2 days"
+    ],
+    [
+      "Б",
+      "T"
+    ],
+    [
+      "Бот турагентства",
+      "Travel Agency Bot"
+    ],
+    [
+      "на связи",
+      "online"
+    ],
+    [
+      "Есть места",
+      "Any spots"
+    ],
+    [
+      "на завтра?",
+      "for tomorrow?"
+    ],
+    [
+      "Да, осталось 4.",
+      "Yes, 4 left."
+    ],
+    [
+      "*$45 с человека,",
+      "*$45 per person,"
+    ],
+    [
+      "обед включён",
+      "lunch included"
+    ],
+    [
+      "Берём, нас двое",
+      "Book it, 2 of us"
+    ],
+    [
+      "Как вас зовут?",
+      "What's your name?"
+    ],
+    [
+      "Анна",
+      "Anna"
+    ],
+    [
+      "*Готово, записал!",
+      "*All set, booked!"
+    ],
+    [
+      "Выезд в 7:30",
+      "Pickup at 7:30"
+    ],
+    [
+      "Сообщение",
+      "Message"
+    ],
+    [
+      "Новая заявка",
+      "New lead"
+    ],
+    [
+      "Анна, 2 места",
+      "Anna, 2 spots"
+    ],
+    [
+      "Оплачено",
+      "Paid"
+    ],
+    [
+      "бронь закреплена",
+      "booking confirmed"
+    ],
+    [
+      "Нужен бот",
+      "Need a bot"
+    ],
+    [
+      "бюджет подходит",
+      "budget fits"
+    ],
+    [
+      "Ищут сайт",
+      "Looking for a site"
+    ],
+    [
+      "2 минуты назад",
+      "2 minutes ago"
+    ],
+    [
+      "Сводка готова",
+      "Digest ready"
+    ],
+    [
+      "прибыль по товарам",
+      "profit by SKU"
+    ],
+    [
+      "Марево",
+      "Haze"
+    ],
+    [
+      "Даты и цены",
+      "Dates & prices"
+    ],
+    [
+      "Рассвет",
+      "Sunrise"
+    ],
+    [
+      "в дюнах",
+      "in the dunes"
+    ],
+    [
+      "Выезд в 4:30",
+      "Pickup at 4:30"
+    ],
+    [
+      "Забронировать",
+      "Book now"
+    ],
+    [
+      "Нас двое",
+      "2 of us"
+    ],
+    [
+      "Ответил сразу",
+      "Replied instantly"
+    ],
+    [
+      "цена и даты",
+      "price & dates"
+    ],
+    [
+      "Игорь",
+      "Igor"
+    ],
+    [
+      "20 дек",
+      "Dec 20"
+    ],
+    [
+      "Марта",
+      "Marta"
+    ],
+    [
+      "Олег",
+      "Oleg"
+    ],
+    [
+      "21 дек",
+      "Dec 21"
+    ],
+    [
+      "Ли",
+      "Lee"
+    ],
+    [
+      "Имя",
+      "Name"
+    ],
+    [
+      "Дата",
+      "Date"
+    ],
+    [
+      "Сумма",
+      "Amount"
+    ],
+    [
+      "завтра",
+      "tomorrow"
+    ],
+    [
+      "Анна, 2 места на завтра",
+      "Anna, 2 spots for tomorrow"
+    ],
+    [
+      "Отель у моря, $90",
+      "Sea Hotel, $90"
+    ],
+    [
+      "Подтвердить",
+      "Confirm"
+    ],
+    [
+      "Бот",
+      "Bot"
+    ],
+    [
+      "3D недоступно",
+      "3D unavailable"
+    ],
+    [
+      "aria-label=\"Назад\"",
+      "aria-label=\"Back\""
+    ],
+    [
+      "aria-label=\"Вперёд\"",
+      "aria-label=\"Next\""
+    ],
+    [
+      "Сайты, боты и автоматизация в одних руках",
+      "Websites, bots and automation in one pair of hands"
+    ],
+    [
+      "Я Михаил, студия Botsmith. Всё, что на столе, делаю под ключ. Наведите на предмет, покажу цену.",
+      "I'm Mikhail, Botsmith studio. I build everything on this desk, turnkey. Hover an item to see the price."
+    ],
+    [
+      "Telegram, WhatsApp, VK, MAX. Берут заявки и оплату 24/7",
+      "Telegram, WhatsApp, VK, MAX. Take leads and payments 24/7"
+    ],
+    [
+      "Поиск клиентов и реклама",
+      "Client search and ads"
+    ],
+    [
+      "Ищет заказы в каналах и чатах, реклама и SEO",
+      "Finds orders in channels and chats, ads and SEO"
+    ],
+    [
+      "Аналитика WB и Ozon",
+      "WB and Ozon analytics"
+    ],
+    [
+      "Реклама, цены и остатки в одной сводке в Telegram",
+      "Ads, prices and stock in one Telegram report"
+    ],
+    [
+      "Сайты с 3D",
+      "Websites with 3D"
+    ],
+    [
+      "Лендинги и сайты под ключ, как этот",
+      "Turnkey landing pages and sites, like this one"
+    ],
+    [
+      "от $100 · 5–7 дней",
+      "from $100 · 5–7 days"
+    ],
+    [
+      "ИИ-сотрудники",
+      "AI employees"
+    ],
+    [
+      "отвечают за вас",
+      "answer for you"
+    ],
+    [
+      "CRM и заявки",
+      "CRM and leads"
+    ],
+    [
+      "ничего не теряется",
+      "nothing gets lost"
+    ],
+    [
+      "Автоматизация",
+      "Automation"
+    ],
+    [
+      "рутина без людей",
+      "routine without people"
+    ],
+    [
+      "Чат-боты",
+      "Chat bots"
+    ]
   ]
- ],
- "ui.js": [
-  [
-   "Сообщений в день",
-   "Messages per day"
-  ],
-  [
-   "Минут на один ответ",
-   "Minutes per reply"
-  ],
-  [
-   "Из них повторяются",
-   "Repeat questions"
-  ],
-  [
-   "Час вашего времени",
-   "Your hourly rate"
-  ],
-  [
-   "часов в месяц вернётся вам",
-   "hours a month back to you"
-  ],
-  [
-   "Это расчёт по вашим цифрам, а не обещание.",
-   "This is an estimate from your numbers, not a guarantee."
-  ],
-  [
-   "Сейчас",
-   "Now"
-  ],
-  [
-   "С ботом",
-   "With bot"
-  ],
-  [
-   "ч в месяц",
-   "hrs/mo"
-  ],
-  [
-   "В деньгах это около $",
-   "In value, that's about $"
-  ],
-  [
-   "в месяц. Вложение от $",
-   "/mo. Starting from $"
-  ],
-  [
-   "окупится примерно за",
-   "it pays back in about"
-  ],
-  [
-   "Закрыть",
-   "Close"
-  ],
-  [
-   "Администратор",
-   "Front Desk"
-  ],
-  [
-   "отвечает и записывает",
-   "replies and books"
-  ],
-  [
-   "Вам остаётся: встретить гостя и решить спорное",
-   "You handle: greeting guests and edge cases"
-  ],
-  [
-   "Менеджер заявок",
-   "Lead Manager"
-  ],
-  [
-   "выясняет и напоминает",
-   "qualifies and follows up"
-  ],
-  [
-   "Вам остаётся: переговоры и скидки",
-   "You handle: negotiations and discounts"
-  ],
-  [
-   "Поддержка",
-   "Support"
-  ],
-  [
-   "решает частые вопросы",
-   "handles FAQs"
-  ],
-  [
-   "Вам остаётся: жалобы и исключения",
-   "You handle: complaints and exceptions"
-  ],
-  [
-   "Маркетолог",
-   "Marketer"
-  ],
-  [
-   "готовит тексты и карточки",
-   "drafts copy and listings"
-  ],
-  [
-   "Вам остаётся: идея и последнее слово",
-   "You handle: direction and final sign-off"
-  ],
-  [
-   "Аналитик",
-   "Analyst"
-  ],
-  [
-   "собирает цифры",
-   "pulls numbers"
-  ],
-  [
-   "Вам остаётся: решения",
-   "You handle: decisions"
-  ],
-  [
-   "Помощник бухгалтера",
-   "Bookkeeper"
-  ],
-  [
-   "счета, акты, сверка",
-   "invoices, acts, reconciliation"
-  ],
-  [
-   "Вам остаётся: проверка и налоги",
-   "You handle: review and taxes"
-  ],
-  [
-   "Рекрутер",
-   "Recruiter"
-  ],
-  [
-   "отбирает и назначает",
-   "screens and schedules"
-  ],
-  [
-   "Вам остаётся: собеседование и выбор",
-   "You handle: interviews and hiring"
-  ],
-  [
-   "Ассистент",
-   "Assistant"
-  ],
-  [
-   "почта, встречи, задачи",
-   "email, meetings, tasks"
-  ],
-  [
-   "Вам остаётся: важное",
-   "You handle: priorities"
-  ],
-  [
-   "задач в день по",
-   "tasks a day at"
-  ],
-  [
-   "мин",
-   "min"
-  ],
-  [
-   "ч",
-   "h"
-  ],
-  [
-   "Россия",
-   "Russia"
-  ],
-  [
-   "Казахстан",
-   "Kazakhstan"
-  ],
-  [
-   "Другая страна",
-   "Other country"
-  ],
-  [
-   "Клиент",
-   "Client"
-  ],
-  [
-   "Бот",
-   "Bot"
-  ],
-  [
-   "База",
-   "Database"
-  ],
-  [
-   "Модель ИИ",
-   "AI Model"
-  ],
-  [
-   "Европа",
-   "Europe"
-  ],
-  [
-   "База стоит правильно",
-   "Database location is compliant"
-  ],
-  [
-   "Данные россиян при сборе попадают в базу в России. Остаются согласие, уведомление Роскомнадзора и порядок в доступах.",
-   "Russian citizens' data is stored in Russia on collection. You still need consent, Roskomnadzor notification, and proper access controls."
-  ],
-  [
-   "Так нельзя",
-   "Not compliant"
-  ],
-  [
-   "Данные россиян при сборе попадают в базу за границей. На декабрь 2026 года компаниям и ИП за это грозит от 1 до 6 млн ₽, повторно больше. Базу переносим в Россию.",
-   "Russian citizens' data goes straight to a foreign database. As of December 2026, fines for companies and sole proprietors run 1–6M RUB, higher for repeat offenses. We move the database to Russia."
-  ],
-  [
-   "Данные граждан Казахстана лежат внутри страны. Дальше согласие и защита доступа.",
-   "Kazakhstan citizens' data stays inside the country. Next are consent and access protection."
-  ],
-  [
-   "Нужно проверить",
-   "Needs review"
-  ],
-  [
-   "Казахстан тоже требует хранить данные своих граждан внутри страны. Скорее всего, базу придётся перенести, уточняем с местным юристом.",
-   "Kazakhstan also requires storing citizens' data locally. We'll likely need to move the database and confirm with local counsel."
-  ],
-  [
-   "Зависит от страны",
-   "Depends on country"
-  ],
-  [
-   "Правила везде разные. Начинаем со страны клиентов, а место для базы выбираем после.",
-   "Rules vary by country. We start with where your clients are and pick the database region from there."
-  ],
-  [
-   "собирает заявку",
-   "collects request"
-  ],
-  [
-   "видит имя и телефон",
-   "sees name & phone"
-  ],
-  [
-   "видит «Клиент 17»",
-   "sees \"Client 17\""
-  ],
-  [
-   "Вдобавок имена и телефоны уходят в модель ИИ. Если она за границей, это отдельные обязанности. Заменяем личное метками до отправки.",
-   "Names and phones are also sent to the AI model. If it's hosted abroad, extra rules apply. We mask personal details with tokens before sending."
-  ],
-  [
-   "В модель ИИ уходят только метки, настоящие имена остаются в базе.",
-   "Only tokens go to the AI model; real names stay in your database."
-  ],
-  [
-   "'пару дней'",
-   "'a couple of days'"
-  ],
-  [
-   "(n(w)%10==1&&n(w)!=11?'день':n(w)%10>1&&n(w)%10<5&&(n(w)<10||n(w)>20)?'дня':'дней')",
-   "(n(w)==1?'day':'days')"
-  ],
-  [
-   "' нед'",
-   "' weeks'"
-  ],
-  [
-   "' мес'",
-   "' months'"
-  ],
-  [
-   "toLocaleString('ru'",
-   "toLocaleString('en'"
-  ]
- ],
- "home.js": [
-  [
-   "Боты и ИИ",
-   "Bots & AI"
-  ],
-  [
-   "БОТЫ+ИИ",
-   "BOTS+AI"
-  ],
-  [
-   "Боты и ИИ, которые работают за вас",
-   "Bots and AI that work for you"
-  ],
-  [
-   "Telegram, WhatsApp, VK, MAX и ИИ-сотрудники. Берут заявки и оплату круглосуточно.",
-   "Telegram, WhatsApp, VK, MAX and AI employees. They take leads and payments 24/7."
-  ],
-  [
-   "Цена",
-   "Price"
-  ],
-  [
-   "от $100",
-   "from $100"
-  ],
-  [
-   "Срок",
-   "Timeline"
-  ],
-  [
-   "5–7 дней",
-   "5–7 days"
-  ],
-  [
-   "На связи",
-   "Online"
-  ],
-  [
-   "Маркетинг",
-   "Marketing"
-  ],
-  [
-   "РОСТ",
-   "GROWTH"
-  ],
-  [
-   "Маркетинг и поиск клиентов",
-   "Marketing and lead generation"
-  ],
-  [
-   "Реклама, SEO, рассылки и радар заказов. Новые клиенты каждый день.",
-   "Ads, SEO, mailings and an order radar. New customers every day."
-  ],
-  [
-   "Каналов",
-   "Channels"
-  ],
-  [
-   "10+",
-   "10+"
-  ],
-  [
-   "CRM",
-   "CRM"
-  ],
-  [
-   "CRM",
-   "CRM"
-  ],
-  [
-   "Автоматизация и CRM для всех отделов",
-   "Automation and CRM for every department"
-  ],
-  [
-   "Все отделы: заявки в CRM, документы и отчёт в Telegram сами.",
-   "Every department: leads in CRM, documents and reports in Telegram."
-  ],
-  [
-   "от $110",
-   "from $110"
-  ],
-  [
-   "7–10 дней",
-   "7–10 days"
-  ],
-  [
-   "Отделов",
-   "Departments"
-  ],
-  [
-   "все",
-   "all"
-  ],
-  [
-   "Сайты",
-   "Sites"
-  ],
-  [
-   "САЙТЫ",
-   "SITES"
-  ],
-  [
-   "Сайты и приложения",
-   "Websites and apps"
-  ],
-  [
-   "Лендинги, магазины и приложения. С 3D, как эта страница.",
-   "Landing pages, stores and apps. With 3D, like this page."
-  ],
-  [
-   "5–10 дней",
-   "5–10 days"
-  ],
-  [
-   "Демо",
-   "Demo"
-  ],
-  [
-   "1–2 дня",
-   "1–2 days"
-  ],
-  [
-   "Б",
-   "T"
-  ],
-  [
-   "Бот турагентства",
-   "Travel Agency Bot"
-  ],
-  [
-   "на связи",
-   "online"
-  ],
-  [
-   "Есть места",
-   "Any spots"
-  ],
-  [
-   "на завтра?",
-   "for tomorrow?"
-  ],
-  [
-   "Да, осталось 4.",
-   "Yes, 4 left."
-  ],
-  [
-   "*$45 с человека,",
-   "*$45 per person,"
-  ],
-  [
-   "обед включён",
-   "lunch included"
-  ],
-  [
-   "Берём, нас двое",
-   "Book it, 2 of us"
-  ],
-  [
-   "Как вас зовут?",
-   "What's your name?"
-  ],
-  [
-   "Анна",
-   "Anna"
-  ],
-  [
-   "*Готово, записал!",
-   "*All set, booked!"
-  ],
-  [
-   "Выезд в 7:30",
-   "Pickup at 7:30"
-  ],
-  [
-   "Сообщение",
-   "Message"
-  ],
-  [
-   "Новая заявка",
-   "New lead"
-  ],
-  [
-   "Анна, 2 места",
-   "Anna, 2 spots"
-  ],
-  [
-   "Оплачено",
-   "Paid"
-  ],
-  [
-   "бронь закреплена",
-   "booking confirmed"
-  ],
-  [
-   "Нужен бот",
-   "Need a bot"
-  ],
-  [
-   "бюджет подходит",
-   "budget fits"
-  ],
-  [
-   "Ищут сайт",
-   "Looking for a site"
-  ],
-  [
-   "2 минуты назад",
-   "2 minutes ago"
-  ],
-  [
-   "Сводка готова",
-   "Digest ready"
-  ],
-  [
-   "прибыль по товарам",
-   "profit by SKU"
-  ],
-  [
-   "Марево",
-   "Haze"
-  ],
-  [
-   "Даты и цены",
-   "Dates & prices"
-  ],
-  [
-   "Рассвет",
-   "Sunrise"
-  ],
-  [
-   "в дюнах",
-   "in the dunes"
-  ],
-  [
-   "Выезд в 4:30",
-   "Pickup at 4:30"
-  ],
-  [
-   "Забронировать",
-   "Book now"
-  ],
-  [
-   "Нас двое",
-   "2 of us"
-  ],
-  [
-   "Ответил сразу",
-   "Replied instantly"
-  ],
-  [
-   "цена и даты",
-   "price & dates"
-  ],
-  [
-   "Игорь",
-   "Igor"
-  ],
-  [
-   "20 дек",
-   "Dec 20"
-  ],
-  [
-   "Марта",
-   "Marta"
-  ],
-  [
-   "Олег",
-   "Oleg"
-  ],
-  [
-   "21 дек",
-   "Dec 21"
-  ],
-  [
-   "Ли",
-   "Lee"
-  ],
-  [
-   "Имя",
-   "Name"
-  ],
-  [
-   "Дата",
-   "Date"
-  ],
-  [
-   "Сумма",
-   "Amount"
-  ],
-  [
-   "завтра",
-   "tomorrow"
-  ],
-  [
-   "Анна, 2 места на завтра",
-   "Anna, 2 spots for tomorrow"
-  ],
-  [
-   "Отель у моря, $90",
-   "Sea Hotel, $90"
-  ],
-  [
-   "Подтвердить",
-   "Confirm"
-  ],
-  [
-   "Бот",
-   "Bot"
-  ],
-  [
-   "3D недоступно",
-   "3D unavailable"
-  ],
-  [
-   "aria-label=\"Назад\"",
-   "aria-label=\"Back\""
-  ],
-  [
-   "aria-label=\"Вперёд\"",
-   "aria-label=\"Next\""
-  ]
- ]
 }
