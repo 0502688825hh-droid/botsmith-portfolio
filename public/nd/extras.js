@@ -42,3 +42,28 @@
     c.addEventListener('pointerleave', () => { c.style.setProperty('--rx', '0deg'); c.style.setProperty('--ry', '0deg'); });
   });
 })();
+
+// Логотип Botsmith: буквы разъезжаются от курсора, снизу плашка
+(() => {
+  let a = [...document.querySelectorAll('nav a, nav b')].find((x) => x.textContent.trim() === 'Botsmith');
+  if (!a) return;
+  if (a.tagName === 'B') { const l = document.createElement('a'); l.href = '/' + (document.documentElement.lang || 'ru'); l.className = a.className; l.textContent = 'Botsmith'; a.replaceWith(l); a = l; }
+  if (!matchMedia('(hover:hover)').matches) return;
+  const en = document.documentElement.lang === 'en';
+  a.classList.add('bslogo');
+  a.innerHTML = [...'Botsmith'].map((c) => `<span class="l">${c}</span>`).join('') +
+    (en ? '<span class="tip"><b>Bot + smith = bot blacksmith</b>I forge websites, bots and automation. One person instead of an IT department.</span>'
+        : '<span class="tip"><b>Bot + smith = кузнец ботов</b>Кую сайты, ботов и автоматизацию. Один человек вместо IT-отдела.</span>');
+  const ls = [...a.querySelectorAll('.l')];
+  const calm = matchMedia('(prefers-reduced-motion:reduce)').matches;
+  a.addEventListener('pointermove', (e) => {
+    a.classList.add('on');
+    if (calm) return;
+    ls.forEach((l) => {
+      const r = l.getBoundingClientRect(), d = r.left + r.width / 2 - e.clientX;
+      const k = Math.sign(d) * Math.max(0, 1 - Math.abs(d) / 90);
+      l.style.transform = `translate(${k * 16}px,${-Math.abs(k) * 3}px) rotate(${k * 8}deg)`;
+    });
+  });
+  a.addEventListener('pointerleave', () => { a.classList.remove('on'); ls.forEach((l) => (l.style.transform = '')); });
+})();

@@ -59,3 +59,16 @@ footer{padding:44px max(4vw,18px) 34px;font-size:16px;color:#c3c7cc}footer .fc{d
 .dtip{position:absolute;z-index:5;width:240px;padding:14px 16px;border-radius:16px;background:rgba(10,14,28,.72);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid rgba(255,255,255,.14);color:#fff;text-decoration:none;display:flex;flex-direction:column;gap:4px;pointer-events:none;box-shadow:0 20px 50px rgba(0,0,0,.35)}
 .dtip b{font:700 15px Unbounded,sans-serif}.dtip span{font:400 13px/1.35 "Golos Text",sans-serif;opacity:.8}.dtip em{font:600 13px "Golos Text",sans-serif;font-style:normal;color:#8fb8ff}
 .dtip[hidden]{display:none}
+.dchips{position:absolute;inset:0;pointer-events:none;z-index:2}
+.dchip{position:absolute;left:var(--x);top:var(--y);display:grid;grid-template-columns:auto 1fr;column-gap:10px;align-items:center;padding:10px 14px;border-radius:14px;background:rgba(255,255,255,.94);color:#0b1020;box-shadow:0 14px 40px rgba(0,10,40,.3);animation:dfl 6s ease-in-out var(--d) infinite}
+.dchip i{grid-row:span 2;width:26px;height:26px;border-radius:50%}
+.dchip b{font:700 13px Unbounded,sans-serif}.dchip span{font:400 12px "Golos Text",sans-serif;opacity:.6}
+@keyframes dfl{50%{transform:translateY(-8px)}}
+@media (max-width:759px){.dchip{padding:7px 10px;transform:scale(.8);transform-origin:0 0;animation:none}.dchip:nth-child(1){left:6%;top:12%}.dchip:nth-child(2){left:auto;right:4%;top:9%}.dchip:nth-child(3){display:none}}
+@media (prefers-reduced-motion:reduce){.dchip{animation:none}}
+.bslogo{margin-right:auto;font-weight:700;position:relative;display:inline-flex;text-decoration:none;color:inherit}
+.bslogo .l{display:inline-block;transition:transform .5s cubic-bezier(.2,.8,.2,1)}
+.bslogo .tip{position:absolute;left:-6px;top:calc(100% + 12px);width:260px;transform:translateY(-6px) scale(.96);transform-origin:0 0;opacity:0;pointer-events:none;padding:12px 14px;border-radius:14px;background:rgba(10,14,28,.85);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid rgba(255,255,255,.14);color:#fff;font:400 13px/1.4 "Golos Text",sans-serif;transition:opacity .35s,transform .45s cubic-bezier(.2,.8,.2,1);z-index:50}
+.bslogo .tip b{display:block;font:700 13px Unbounded,sans-serif;margin-bottom:4px}
+.bslogo.on .tip{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.bslogo .l,.bslogo .tip{transition:none}}
