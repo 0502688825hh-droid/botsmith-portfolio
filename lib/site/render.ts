@@ -8,7 +8,7 @@ import { SITE_ORIGIN } from "./config";
 import { PAGES } from "./pages.gen";
 
 // Коды подтверждения владения сайтом (Google Search Console, Яндекс.Вебмастер). Публичные, не секрет.
-const VERIFY = '<meta name="google-site-verification" content="1tJTq1oU_HZJvTg9HmnN2bJZ4K8OsDnyLi6U8jKxlek">';
+const VERIFY = '<meta name="google-site-verification" content="1tJTq1oU_HZJvTg9HmnN2bJZ4K8OsDnyLi6U8jKxlek"><meta name="yandex-verification" content="6531edd22602deb8">';
 
 /** Языки включаются в content/site/langs.json ("ready"), когда перевод готов. */
 export type SiteLang = "ru" | "en" | "vi" | "de" | "es";
