@@ -7,6 +7,9 @@ import LANGS_CFG from "@/content/site/langs.json";
 import { SITE_ORIGIN } from "./config";
 import { PAGES } from "./pages.gen";
 
+// Коды подтверждения владения сайтом (Google Search Console, Яндекс.Вебмастер). Публичные, не секрет.
+const VERIFY = '<meta name="google-site-verification" content="1tJTq1oU_HZJvTg9HmnN2bJZ4K8OsDnyLi6U8jKxlek">';
+
 /** Языки включаются в content/site/langs.json ("ready"), когда перевод готов. */
 export type SiteLang = "ru" | "en" | "vi" | "de" | "es";
 export const SITE_LANGS = LANGS_CFG.ready as readonly SiteLang[];
@@ -49,7 +52,8 @@ export function renderSitePage(page: string, lang: SiteLang): string {
     .replace(/\{\{O\}\}/g, SITE_ORIGIN)
     .replace(/\{\{L\}\}/g, lang)
     .replace(/\{\{LANG\}\}/g, lang)
-    .replace(/\{\{LOC\}\}/g, LOC[lang].loc);
+    .replace(/\{\{LOC\}\}/g, LOC[lang].loc)
+    .replace('<meta charset="utf-8">', '<meta charset="utf-8">' + VERIFY);
 }
 
 export function htmlResponse(html: string, status = 200) {
