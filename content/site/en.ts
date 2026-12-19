@@ -1408,7 +1408,7 @@ export const en: Record<string, string> = {
   "home.84": "You just confirm",
   "home.85": "One tap in Telegram and the booking is locked in. The bot handled the rest.",
   "home.86": "Running in production",
-  "home.87": "Three of my own projects. Screenshots from live systems, personal data hidden.",
+  "home.87": "My own products plus a bot built for a client. Screenshots come from live systems; personal data and the client's name are hidden.",
   "home.88": "Leads arrive on their own, straight to Telegram",
   "home.89": "Dev leads are scattered across dozens of channels, forums, and sites. By the time you find one by hand, someone else already replied.",
   "home.90": "The system scans sources, filters out job posts and spam, scores the lead, and sends it with buttons: reply, send to CRM, snooze. It now finds over 100 orders a day.",
@@ -2230,4 +2230,9 @@ export const en: Record<string, string> = {
   "svc.12.6": "Project specification",
   "svc.12.6p": "from $50",
   // svc-end
+  "home.dj1": "Bot for a law firm",
+  "home.dj2": "Leads for lawyers, no calls, nothing lost",
+  "home.dj3": "People come from channel posts asking about frozen bank accounts or bankruptcy, and lawyers spend time on first questions and lose those who never got through.",
+  "home.dj4": "In a minute the bot asks the right questions for the topic, collects consent and a phone number, and lawyers get a ready card with a “Taken” button. Plus a nudge for unfinished requests and a Monday report.",
+  "home.dj5": "Law firm bot screens: client questionnaire and lead card in the team chat",
 };

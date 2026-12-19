@@ -53,6 +53,8 @@ export function renderSitePage(page: string, lang: SiteLang): string {
     .replace(/\{\{L\}\}/g, lang)
     .replace(/\{\{LANG\}\}/g, lang)
     .replace(/\{\{LOC\}\}/g, LOC[lang].loc)
+    // Блок про 152-ФЗ и хранение данных в РФ нужен только русской версии
+    .replace(/<section class="band" id="safe"[\s\S]*?<\/section>\n?/, (m) => (lang === "ru" ? m : ""))
     .replace('<meta charset="utf-8">', '<meta charset="utf-8">' + VERIFY);
 }
 

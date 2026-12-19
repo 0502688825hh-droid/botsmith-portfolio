@@ -1408,7 +1408,7 @@ export const es: Record<string, string> = {
   "home.84": "Solo le queda confirmar",
   "home.85": "Un botón en Telegram y la reserva queda cerrada. El resto ya lo hizo el bot.",
   "home.86": "Funcionando ahora mismo",
-  "home.87": "Tres proyectos propios. Capturas de sistemas reales, con datos personales ocultos.",
+  "home.87": "Proyectos propios y un bot hecho para un cliente. Capturas de sistemas reales; datos personales y nombre del cliente ocultos.",
   "home.88": "Los pedidos llegan solos, directo a Telegram",
   "home.89": "Los encargos de desarrollo están repartidos en decenas de canales, foros y webs. Mientras busca a mano, otros ya respondieron.",
   "home.90": "El sistema recorre las fuentes solo, quita ofertas de empleo y spam, evalúa el pedido y lo envía con botones: responder, al CRM, posponer. Ahora son más de 100 pedidos al día.",
@@ -2230,4 +2230,9 @@ export const es: Record<string, string> = {
   "svc.12.6": "Especificación técnica de proyecto",
   "svc.12.6p": "desde $50",
   // svc-end
+  "home.dj1": "Bot para un despacho de abogados",
+  "home.dj2": "Solicitudes para abogados sin llamadas ni pérdidas",
+  "home.dj3": "La gente llega desde publicaciones del canal preguntando por cuentas bloqueadas o quiebras, y los abogados pierden tiempo en preguntas iniciales y en quienes no logran comunicarse.",
+  "home.dj4": "En un minuto el bot hace las preguntas adecuadas, recoge el consentimiento y el teléfono, y los abogados reciben una tarjeta lista con el botón “Lo tomo”. Además, un recordatorio para solicitudes sin terminar y un informe cada lunes.",
+  "home.dj5": "Pantallas del bot para abogados: cuestionario del cliente y tarjeta de solicitud en el chat del equipo",
 };

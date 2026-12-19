@@ -1408,7 +1408,7 @@ export const de: Record<string, string> = {
   "home.84": "Sie bestätigen nur noch",
   "home.85": "Ein Tipp in Telegram, und die Buchung ist fest. Den Rest hat der Bot erledigt.",
   "home.86": "Läuft im Live-Betrieb",
-  "home.87": "Drei eigene Projekte. Screenshots aus laufenden Systemen, persönliche Daten unkenntlich gemacht.",
+  "home.87": "Eigene Projekte und ein Bot für einen Kunden. Screenshots aus Live-Systemen, persönliche Daten und Kundenname sind ausgeblendet.",
   "home.88": "Aufträge kommen von selbst, direkt in Telegram",
   "home.89": "Entwicklungsaufträge sind über Dutzende Kanäle, Foren und Websites verstreut. Bis man einen von Hand findet, hat schon jemand anders geantwortet.",
   "home.90": "Das System scannt Quellen, filtert Stellenanzeigen und Spam heraus, bewertet die Anfrage und schickt sie mit Buttons: antworten, ins CRM, zurückstellen. Inzwischen findet es über 100 Aufträge pro Tag.",
@@ -2230,4 +2230,9 @@ export const de: Record<string, string> = {
   "svc.12.6": "Lastenheft / Projektspezifikation",
   "svc.12.6p": "ab $50",
   // svc-end
+  "home.dj1": "Bot für eine Anwaltskanzlei",
+  "home.dj2": "Anfragen für Anwälte ohne Anrufe und Verluste",
+  "home.dj3": "Interessenten kommen über Kanal-Posts mit Fragen zu gesperrten Konten oder Insolvenz, und die Anwälte verlieren Zeit mit Erstfragen und Leute, die nicht durchkommen.",
+  "home.dj4": "Der Bot stellt in einer Minute die passenden Fragen, holt Einwilligung und Telefonnummer ein, und die Anwälte bekommen eine fertige Karte mit „Übernommen“-Button. Dazu eine Erinnerung bei abgebrochenen Anfragen und ein Montagsbericht.",
+  "home.dj5": "Screens des Kanzlei-Bots: Fragebogen und Anfragekarte im Team-Chat",
 };

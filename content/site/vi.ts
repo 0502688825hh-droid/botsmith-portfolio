@@ -1408,7 +1408,7 @@ export const vi: Record<string, string> = {
   "home.84": "Bạn chỉ việc bấm xác nhận",
   "home.85": "Một nút bấm trong Telegram là giữ chỗ xong. Phần còn lại bot đã làm hết.",
   "home.86": "Đang chạy thực tế",
-  "home.87": "Ba dự án của chính tôi. Ảnh chụp từ hệ thống đang chạy thật, thông tin cá nhân đã được che.",
+  "home.87": "Dự án của riêng tôi và một bot làm cho khách hàng. Ảnh chụp từ hệ thống thật, dữ liệu cá nhân và tên khách hàng đã được ẩn.",
   "home.88": "Đơn hàng tự tìm tới, thẳng vào Telegram",
   "home.89": "Đơn hàng lập trình nằm rải rác ở hàng chục kênh, diễn đàn và website. Tự đi tìm bằng tay thì người khác đã nhận lời trước rồi.",
   "home.90": "Hệ thống tự quét nguồn, lọc tin tuyển dụng và spam, chấm điểm yêu cầu rồi gửi kèm nút: trả lời, đẩy vào CRM, hoãn. Hiện tìm hơn 100 đơn mỗi ngày.",
@@ -2231,4 +2231,9 @@ export const vi: Record<string, string> = {
   "svc.12.6": "Soạn tài liệu đặc tả kỹ thuật cho dự án",
   "svc.12.6p": "từ $50",
   // svc-end
+  "home.dj1": "Bot cho công ty luật",
+  "home.dj2": "Khách hàng đến tay luật sư, không cần gọi, không bỏ sót",
+  "home.dj3": "Khách đến từ bài đăng trên kênh với câu hỏi về tài khoản bị phong tỏa hay phá sản, còn luật sư mất thời gian hỏi han ban đầu và bỏ lỡ người không gọi được.",
+  "home.dj4": "Trong một phút bot hỏi đúng câu theo chủ đề, lấy đồng ý và số điện thoại, luật sư nhận thẻ yêu cầu có nút “Nhận xử lý”. Thêm nhắc nhở cho người chưa hoàn tất và báo cáo mỗi thứ Hai.",
+  "home.dj5": "Màn hình bot cho công ty luật: bảng hỏi khách hàng và thẻ yêu cầu trong nhóm",
 };
