@@ -67,3 +67,28 @@
   });
   a.addEventListener('pointerleave', () => { a.classList.remove('on'); ls.forEach((l) => (l.style.transform = '')); });
 })();
+
+// Кейсы: картинка поворачивается за курсором (только мышь, без лишней нагрузки)
+(() => {
+  if (!matchMedia("(hover:hover) and (pointer:fine)").matches || matchMedia("(prefers-reduced-motion:reduce)").matches) return;
+  document.querySelectorAll("#work .shot").forEach((s) => {
+    const img = s.querySelector("img");
+    if (!img) return;
+    let raf = 0;
+    s.addEventListener("pointermove", (e) => {
+      if (raf) return;
+      raf = requestAnimationFrame(() => {
+        raf = 0;
+        const r = s.getBoundingClientRect();
+        img.style.setProperty("--mx", (((e.clientX - r.left) / r.width) * 2 - 1).toFixed(3));
+        img.style.setProperty("--my", (((e.clientY - r.top) / r.height) * 2 - 1).toFixed(3));
+        s.classList.add("on");
+      });
+    });
+    s.addEventListener("pointerleave", () => {
+      s.classList.remove("on");
+      img.style.setProperty("--mx", "0");
+      img.style.setProperty("--my", "0");
+    });
+  });
+})();
