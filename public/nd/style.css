@@ -72,3 +72,5 @@ footer{padding:44px max(4vw,18px) 34px;font-size:16px;color:#c3c7cc}footer .fc{d
 .bslogo .tip b{display:block;font:700 13px Unbounded,sans-serif;margin-bottom:4px}
 .bslogo.on .tip{opacity:1;transform:none}
 @media (prefers-reduced-motion:reduce){.bslogo .l,.bslogo .tip{transition:none}}
+/* мобильный: текст первого экрана не тонет в 3D */
+@media (max-width:759px){#hero .copy::before{content:"";position:absolute;inset:-28px -24px -12px;z-index:-1;background:linear-gradient(180deg,rgba(3,6,18,0) 0,rgba(3,6,18,.72) 70px);pointer-events:none}#hero .copy h1,#hero .copy p{text-shadow:0 1px 12px rgba(0,0,0,.55)}}

@@ -3,6 +3,15 @@ import LANGS_CFG from "@/content/site/langs.json";
 
 // "/" → язык браузера, если он готов (langs.json), русскоязычные СНГ → "/ru", иначе "/en".
 export function proxy(request: NextRequest) {
+  // www.botsmithstudio.com/... → botsmithstudio.com/... (один адрес для поисковиков)
+  const host = request.headers.get("host") ?? "";
+  if (host.startsWith("www.")) {
+    const u = request.nextUrl.clone();
+    u.host = host.slice(4);
+    u.port = "";
+    return NextResponse.redirect(u, 308);
+  }
+  if (request.nextUrl.pathname !== "/") return NextResponse.next();
   const accept = request.headers.get("accept-language") ?? "";
   const primary = accept.split(",")[0]?.trim().toLowerCase() ?? "";
   const code = primary.slice(0, 2);
@@ -12,4 +21,4 @@ export function proxy(request: NextRequest) {
   return NextResponse.redirect(url);
 }
 
-export const config = { matcher: ["/"] };
+export const config = { matcher: ["/((?!_next/|nd/|api/|favicon).*)"] };

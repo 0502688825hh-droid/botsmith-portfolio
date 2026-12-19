@@ -1323,7 +1323,7 @@ export const es: Record<string, string> = {
 
   // home
   "home.1": "Sitios web, bots, IA y automatización para empresas, Botsmith",
-  "home.2": "Hago de todo para empresas: sitios web, apps, bots, IA, automatización de áreas, CRM, marketing y marketplaces. +120 servicios, bot desde $100, web desde $110. Primero demo gratis.",
+  "home.2": "Sitios web, bots, IA y automatización llave en mano. +120 servicios, bot desde $100, web desde $110. Primero demo gratis.",
   "home.3": "Sitios web, bots, IA y automatización para empresas",
   "home.4": "+120 servicios con y sin IA. Demo gratuita con sus datos en 1–2 días.",
   "home.5": "Sitios web, aplicaciones web y móviles, bots, implementación de IA, automatización de áreas, CRM, marketing, marketplaces, servidores y diseño para empresas.",

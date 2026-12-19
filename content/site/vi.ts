@@ -1323,7 +1323,7 @@ export const vi: Record<string, string> = {
 
   // home
   "home.1": "Website, bot, AI và tự động hóa cho doanh nghiệp, Botsmith",
-  "home.2": "Làm mọi thứ cho doanh nghiệp: website, ứng dụng, bot, AI, tự động hóa bộ phận, CRM, marketing và sàn TMĐT. 120+ dịch vụ, bot từ $100, website từ $110. Demo miễn phí trước.",
+  "home.2": "Website, bot, AI và tự động hóa trọn gói. 120+ dịch vụ, bot từ $100, website từ $110. Demo miễn phí trước.",
   "home.3": "Website, bot, AI và tự động hóa cho doanh nghiệp",
   "home.4": "120+ dịch vụ có AI và không AI. Demo miễn phí trên dữ liệu của bạn trong 1–2 ngày.",
   "home.5": "Website, ứng dụng web và di động, bot, AI, tự động hóa bộ phận, CRM, marketing, sàn TMĐT, máy chủ và thiết kế cho doanh nghiệp.",

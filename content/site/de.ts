@@ -1323,7 +1323,7 @@ export const de: Record<string, string> = {
 
   // home
   "home.1": "Websites, Bots, KI und Automatisierung für Unternehmen, Botsmith",
-  "home.2": "Alles für Ihr Unternehmen: Websites, Apps, Bots, KI, Abteilungs-Automatisierung, CRM, Marketing und Marktplätze. 120+ Leistungen, Bots ab $100, Websites ab $110. Zuerst kostenlose Demo.",
+  "home.2": "Websites, Bots, KI und Automatisierung aus einer Hand. 120+ Leistungen, Bots ab $100, Websites ab $110. Erst gratis Demo.",
   "home.3": "Websites, Bots, KI und Automatisierung für Unternehmen",
   "home.4": "120+ Leistungen, mit und ohne KI. Kostenlose Demo mit Ihren Daten in 1–2 Tagen.",
   "home.5": "Websites, Web- und Mobile-Apps, Bots, KI, Abteilungs-Automatisierung, CRM, Marketing, Marktplätze, Server und Design für Unternehmen.",
