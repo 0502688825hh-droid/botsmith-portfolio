@@ -5,6 +5,14 @@ import LANGS_CFG from "@/content/site/langs.json";
 export function proxy(request: NextRequest) {
   // www.botsmithstudio.com/... → botsmithstudio.com/... (один адрес для поисковиков)
   const host = request.headers.get("host") ?? "";
+  // Боевой сайт на *.vercel.app → основной домен (превью-сборки не трогаем)
+  if (host.endsWith(".vercel.app") && process.env.VERCEL_ENV === "production") {
+    const u = request.nextUrl.clone();
+    u.protocol = "https:";
+    u.host = "botsmithstudio.com";
+    u.port = "";
+    return NextResponse.redirect(u, 308);
+  }
   if (host.startsWith("www.")) {
     const u = request.nextUrl.clone();
     u.host = host.slice(4);
